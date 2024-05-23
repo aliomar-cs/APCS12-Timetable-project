@@ -3,7 +3,7 @@ import java.util.*;
 
 public class SystemManager {
 	
-	public Student createStudent (int id, HashMap<String, Integer[]> courses) {
+	public Student createStudent (int id, HashMap<String, Boolean> courses) {
 		return new Student(id, courses);
 	} // createStudent
 	

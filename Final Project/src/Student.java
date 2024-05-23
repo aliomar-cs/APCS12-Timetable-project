@@ -2,10 +2,10 @@ import java.util.*;
 
 public class Student {
 	private int id;
-	private HashMap<String, Integer[]> courses = new HashMap<String, Integer[]>();
+	private HashMap<String, Boolean> courses = new HashMap<String, Boolean>();
 	private String timetable;
 	
-	public Student (int id, HashMap<String, Integer[]> courses) {
+	public Student (int id, HashMap<String, Boolean> courses) {
 		this.id = id;
 		this.courses = courses;
 	} // Student
