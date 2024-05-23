@@ -16,7 +16,7 @@ public class Courses {
 	@Override
 	public String toString() {
 		return this.course + ", worth " + this.credits + ", can fit " + this.size + " students. The course number is: " + this.number + " and there will be " + this.numClasses + " blocks.";
-	}
+	} // toString
 	
 
-}
+} // Courses
