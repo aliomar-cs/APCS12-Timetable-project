@@ -8,25 +8,29 @@ public class TestDriver {
 	public static void main(String[] args) throws IOException {
 		
 		ArrayList<Student> students = new ArrayList<Student>();
-		ArrayList<String> courses = new ArrayList<String>();
+		ArrayList<Courses> courses = new ArrayList<Courses>();
 		
 		BufferedReader in = new BufferedReader(new FileReader("src/Final Project Data/Course Information (tally).csv"));
 		String[] lines = in.lines().toArray(String[]::new);
 		
+		int num = 0;
 		for(int i = 5; i < lines.length; i++) {
 			String [] temp = lines[i].split(",");
 			for(int j = 0; j < temp.length; j++) {
 				if(j == 1 && temp[j] != "" && (temp[j].contains("M") || temp[j].contains("A") || temp[j].contains("X"))) {
-					courses.add(temp[j]);
+					int creds = 4;
+					if(temp[2].contains("AP")) {
+						creds = 8;
+					}
+					courses.add(new Courses(temp[1], creds, Integer.parseInt(temp[11]), Integer.parseInt(temp[13]), num));
+					num++;
 				} // if
 			} // for j
 		} // for i
 		
-		FileWriter writer = new FileWriter("output.txt"); 
-		for(String str: courses) {
-		  writer.write(str + System.lineSeparator());
+		for(Courses course: courses) {
+			System.out.println(course);
 		}
-		writer.close();
 		
 		in = new BufferedReader(new FileReader("src/Final Project Data/cleanedstudentrequests.csv"));
 		lines = in.lines().toArray(String[]::new);
@@ -57,12 +61,6 @@ public class TestDriver {
 			studentCourses.add(temp);
 			temp = "";
 		} // for each
-		
-		/*
-		 * FileWriter writer = new FileWriter("output.txt"); for(String str:
-		 * studentCourses) { writer.write(str + System.lineSeparator()); }
-		 * writer.close();
-		 */
 		
 		SystemManager sm = new SystemManager();
 		sm.initRules();
