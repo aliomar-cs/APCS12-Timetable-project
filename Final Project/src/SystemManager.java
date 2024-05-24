@@ -6,6 +6,15 @@ import java.util.*;
 public class SystemManager {
 
 	private static final int LAST_ID = 1869;
+	private ArrayList<Courses> courses;
+	private ArrayList<Student> students;
+	
+	public SystemManager() throws IOException {
+		initRules();
+		courses = initCourses();
+		students = initStudents();
+	}
+	
 
 	public Student createStudent(int id, HashMap<String, Boolean> courses) {
 		return new Student(id, courses);
@@ -29,11 +38,11 @@ public class SystemManager {
 
 	}
 
-	public void initRules() throws IOException {
+	private void initRules() throws IOException {
 		Rules.initialize();
 	}
 
-	public ArrayList<Courses> initCourses() throws IOException {
+	private ArrayList<Courses> initCourses() throws IOException {
 		ArrayList<Courses> courses = new ArrayList<Courses>();
 
 		BufferedReader in = new BufferedReader(new FileReader("src/Final Project Data/Course Information (tally).csv"));
@@ -59,7 +68,7 @@ public class SystemManager {
 		return courses;
 	} // initCourses
 
-	public ArrayList<Student> initStudents() throws IOException {
+	private ArrayList<Student> initStudents() throws IOException {
 		ArrayList<Student> students = new ArrayList<Student>();
 
 		BufferedReader in = new BufferedReader(new FileReader("src/Final Project Data/cleanedstudentrequests.csv"));
