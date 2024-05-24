@@ -115,5 +115,33 @@ public class SystemManager {
 
 		return students;
 	} // initStudents
-
+	
+	
+	// Returns the percent of course requests fulfilled
+	public double percentSatisfied() {
+		int requests = 0; // number of courses requested
+		int fills = 0; // number of requests satisfied
+		
+		for (Student i : students) {
+			
+			// HashMap for each loop copied from StackOverflow
+			for (Map.Entry<String, Boolean> entry : i.getCourses().entrySet()) {
+				
+				// If the student wants this course
+				if (entry.getValue()) {
+					requests++;
+					
+					if (/* Condition that checks if this student is in this course */) {
+						fills++;
+					}
+				}
+				
+			}
+		}
+		
+		return (double) fills / requests * 100;
+	}
+	
+	// Returns the percent of students with all course requests fulfilled
+	
 } // SystemManager
