@@ -11,6 +11,8 @@ public class Student {
 		this.courses = courses;
 	} // Student
 	
-	
+	public HashMap<String, Boolean> getCourses() {
+		return courses;
+	}
 	
 }
