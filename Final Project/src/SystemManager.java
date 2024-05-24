@@ -6,15 +6,6 @@ import java.util.*;
 public class SystemManager {
 
 	private static final int LAST_ID = 1869;
-	private ArrayList<Courses> courses;
-	private ArrayList<Student> students;
-	
-	public SystemManager() throws IOException {
-		initRules();
-		courses = initCourses();
-		students = initStudents();
-	}
-	
 
 	public Student createStudent(int id, HashMap<String, Boolean> courses) {
 		return new Student(id, courses);
@@ -38,11 +29,11 @@ public class SystemManager {
 
 	}
 
-	private void initRules() throws IOException {
+	public void initRules() throws IOException {
 		Rules.initialize();
 	}
 
-	private ArrayList<Courses> initCourses() throws IOException {
+	public ArrayList<Courses> initCourses() throws IOException {
 		ArrayList<Courses> courses = new ArrayList<Courses>();
 
 		BufferedReader in = new BufferedReader(new FileReader("src/Final Project Data/Course Information (tally).csv"));
@@ -58,17 +49,29 @@ public class SystemManager {
 					if (temp[2].contains("AP")) {
 						creds = 8;
 					}
-					courses.add(
-							new Courses(temp[1], creds, Integer.parseInt(temp[11]), Integer.parseInt(temp[13]), num));
-					num++;
+					if(Integer.parseInt(temp[13]) > 0) {
+						courses.add(
+								new Courses(temp[1], creds, Integer.parseInt(temp[11]), Integer.parseInt(temp[7]), Integer.parseInt(temp[8]),Integer.parseInt(temp[13]), num));
+						num++;
+					} // if
 				} // if
 			} // for j
 		} // for i
+		
+		int count = 0;
+		for(Courses course:courses) {
+			System.out.println(course);
+			if(course.getNumClasses() == 1) {
+				count++;
+			}
+		} // for each
+		
+		System.out.println(count);
 
 		return courses;
 	} // initCourses
 
-	private ArrayList<Student> initStudents() throws IOException {
+	public ArrayList<Student> initStudents() throws IOException {
 		ArrayList<Student> students = new ArrayList<Student>();
 
 		BufferedReader in = new BufferedReader(new FileReader("src/Final Project Data/cleanedstudentrequests.csv"));
@@ -115,33 +118,5 @@ public class SystemManager {
 
 		return students;
 	} // initStudents
-	
-	
-	// Returns the percent of course requests fulfilled
-	public double percentSatisfied() {
-		int requests = 0; // number of courses requested
-		int fills = 0; // number of requests satisfied
-		
-		for (Student i : students) {
-			
-			// HashMap for each loop copied from StackOverflow
-			for (Map.Entry<String, Boolean> entry : i.getCourses().entrySet()) {
-				
-				// If the student wants this course
-				if (entry.getValue()) {
-					requests++;
-					
-					if (/* Condition that checks if this student is in this course */) {
-						fills++;
-					}
-				}
-				
-			}
-		}
-		
-		return (double) fills / requests * 100;
-	}
-	
-	// Returns the percent of students with all course requests fulfilled
-	
+
 } // SystemManager
