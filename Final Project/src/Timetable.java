@@ -1,8 +1,9 @@
 public class Timetable {
-	int [][] timetable;
+	
+	boolean [][] timetable;
 	
 	public Timetable(int numCourses) {
-		this.timetable = new int [8][numCourses];
+		this.timetable = new boolean [8][numCourses];
 	} // Timetable
 	
 	public void initialize() {
