@@ -9,7 +9,28 @@ public class Student {
 		this.id = id;
 		this.courses = courses;
 	} // Student
-	
-	
-	
-}
+
+	public int getId() {
+		return id;
+	}
+
+	public HashMap<String, Boolean> getCourses() {
+		return courses;
+	}
+
+	public String getTimetable() {
+		return timetable;
+	}
+
+	public void setId(int id) {
+		this.id = id;
+	}
+
+	public void setCourses(HashMap<String, Boolean> courses) {
+		this.courses = courses;
+	}
+
+	public void setTimetable(String timetable) {
+		this.timetable = timetable;
+	}
+} // Student
