@@ -5,8 +5,8 @@ import java.io.BufferedReader;
 import java.util.HashMap;
 
 public class Timetable {
-	String [][] timeTable;
-	ArrayList<Courses> courses = new ArrayList<Courses>();
+	private boolean [][] timeTable; // // in the format [block][courses]
+	private ArrayList<Courses> courses = new ArrayList<Courses>();
 	
 	public Timetable(ArrayList<Courses> courses) {
 		this.courses = courses;
