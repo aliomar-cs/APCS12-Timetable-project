@@ -1,3 +1,5 @@
+import java.util.*;
+
 public class Courses {
 	private String course;
 	private int credits;
@@ -16,9 +18,27 @@ public class Courses {
 		this.alternative = alternative;
 		this.total = this.requested + this.alternative;
 		this.numClasses = numClasses;
-		this.number = number;
+		this.number = number; // course number from 0 to the amount of courses - 1
 	} // Courses
-
+	
+	public int compareStudents(Courses o, ArrayList<Student> students) {
+		int studentOverlap = 0;
+		
+		for(int i = 0; i < students.size(); i++) {
+			for(Map.Entry<String, Boolean> entry: students.get(i).getCourses().entrySet()) {
+				for(Map.Entry<String, Boolean> entry2: students.get(i).getCourses().entrySet()) {
+					if(entry.getKey().equals(course) && entry2.getKey().equals(o)) {
+						if(!entry.getValue() && !entry2.getValue()) {
+							studentOverlap++;
+						} // if
+					} // if
+				} // for each
+			} // for each
+		} // for i
+		
+		return studentOverlap;
+	} // compareStudents
+	
 	public String getCourse() {
 		return course;
 	}
