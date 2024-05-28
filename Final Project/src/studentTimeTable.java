@@ -1,27 +1,48 @@
-import java.util.ArrayList;
+import java.util.*;
+import java.io.*;
 
 public class studentTimeTable {
-	String [] timeTable;
-	ArrayList<Student> students = new ArrayList<Student>();
-	ArrayList<Courses> courses = new ArrayList<Courses>();
+	private HashMap<String, Integer> timetable;
+	private ArrayList<Student> students = new ArrayList<Student>();
+	private ArrayList<Courses> courses = new ArrayList<Courses>();
+	private Timetable  = // get timetable
 	
 	public studentTimeTable(int numCourses, ArrayList<Student> students, ArrayList<Courses> courses) {
-		this.timeTable = new String [8];
+		this.timetable = new HashMap<String, Integer>();
 		this.students = students;
+		this.courses = courses;
 	} // Timetable
 	
 	public void initialize() {
 		
-		
-		
-		for(int i = 0; i < timeTable.length; i++) {
-			for(int k = 0; k < students.size(); k++) {
-				for(int p = 0; p < students.get(k).getCourses().size(); p++) {
-					if(students.get(k).getCourses().get(p).equals(courses.get(j).getCourse()) ) {
+		for(Student student : students) {
+			boolean checkAlternatives = false;
+			for(String studentCourse : student.getCourses().keySet()) {
+				if(!checkAlternatives) {
+					if(!student.getCourses().get(studentCourse)) {
+						Courses temp = null;
+						for(Courses course : courses) {
+							if(course.getCourse().equals(studentCourse)) {
+								temp = course;
+								break;
+							} // if
+						} // for each
+						
+						if(temp.getNumEnrolled() < temp.getSize()) {
+							for(int block:) {
+								
+							}
+							timetable.put(studentCourse, );
+						}
 						
 					} // if
-				} // for p
-			} // for k
-		} // for i
+				} else {
+					
+				}
+				
+				
+			} // for
+		} // for each
+		
 	} // initialize
 }

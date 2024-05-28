@@ -6,22 +6,24 @@ import java.util.*;
 public class SystemManager {
 
 	private static final int LAST_ID = 1869;
+	private ArrayList<Student> students;
+	private ArrayList<Courses> courses;
+	private Timetable timetable;
+	
+	public SystemManager() throws IOException {
+		students = initStudents();
+		courses = initCourses();
+		timetable = createTable();
+		initRules();
+	}
 
+	
 	public Student createStudent(int id, HashMap<String, Boolean> courses) {
 		return new Student(id, courses);
 	} // createStudent
 
-	public Timetable createTable(String[] courses) {
-		Timetable table = new Timetable(courses.length);
-
-		table.initialize();
-
-		return table;
-
-	}
-
-	public Timetable createTable(ArrayList<String> courses) {
-		Timetable table = new Timetable(courses.size());
+	public Timetable createTable() throws IOException {
+		Timetable table = new Timetable(courses,students);
 
 		table.initialize();
 
@@ -58,6 +60,7 @@ public class SystemManager {
 			} // for j
 		} // for i
 		
+		/*
 		int count = 0;
 		for(Courses course:courses) {
 			System.out.println(course);
@@ -65,8 +68,9 @@ public class SystemManager {
 				count++;
 			}
 		} // for each
+		*/
 		
-		System.out.println(count);
+		//System.out.println(count);
 
 		return courses;
 	} // initCourses
@@ -118,5 +122,69 @@ public class SystemManager {
 
 		return students;
 	} // initStudents
-
+	
+	public void printTable() {
+		System.out.println(timetable);
+	}
+	
+	// Returns the percent of course requests fulfilled
+		public double percentSatisfied() {
+			int requests = 0; // number of courses requested
+			int fills = 0; // number of requests satisfied
+			
+			for (Student i : students) {
+				
+				// HashMap for each loop copied from StackOverflow
+				// Loops over all courses this student requested
+				for (Map.Entry<String, Boolean> entry : i.getCourses().entrySet()) {
+					
+					requests++;
+					
+					// If this course is not an alternate and the student got it
+					if (!entry.getValue() && true /* Replace with condition that checks if this student is in this course */) {
+						fills++;
+					} // if
+					
+				} // for
+			} // for
+			
+			return (double) fills / requests * 100;
+		}
+		
+		// Returns the percent of students with n or more course requests fulfilled
+		// n = minimum number of requested courses a student must get to be considered satisfied.
+		// Precondition: 0 <= n <= 8
+		public double percentStudentsSatisfied(int n) {
+			int studentNum = 0; // number of students
+			int satisfied = 0; // number of students satisfied
+			
+			for (Student i : students) {
+				
+				// Skip students who did not request 8 courses for this dataset
+				if (i.getCourses().size() != 8) {
+					break;
+				} // if
+				
+				studentNum++;
+				int fills = 0; // number of requested courses this student got
+				
+				// HashMap for each loop copied from StackOverflow
+				// Loops over all courses this student requested
+				for (Map.Entry<String, Boolean> entry : i.getCourses().entrySet()) {
+					
+					// If this course is not an alternate and the student got it
+					if (!entry.getValue() && true /* Replace with condition that checks if this student is in this course */) {
+						fills++;
+					} // if
+					
+				} // for
+				
+				if (fills >= n) {
+					satisfied++;
+				} // if
+			} // for
+			
+			return (double) satisfied / studentNum * 100;
+		}
+		
 } // SystemManager
