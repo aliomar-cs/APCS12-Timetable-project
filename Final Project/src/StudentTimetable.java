@@ -1,11 +1,11 @@
 import java.util.ArrayList;
 
-public class studentTimeTable {
+public class StudentTimetable {
 	String [] timeTable;
 	ArrayList<Student> students = new ArrayList<Student>();
 	ArrayList<Courses> courses = new ArrayList<Courses>();
 	
-	public studentTimeTable(int numCourses, ArrayList<Student> students, ArrayList<Courses> courses) {
+	public StudentTimetable(int numCourses, ArrayList<Student> students, ArrayList<Courses> courses) {
 		this.timeTable = new String [8];
 		this.students = students;
 	} // Timetable
