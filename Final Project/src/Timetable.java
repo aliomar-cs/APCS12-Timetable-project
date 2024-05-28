@@ -45,6 +45,10 @@ public class Timetable {
 			} // else
 			
 			currentBlock++;
+
+			if(currentBlock == 9) {
+				currentBlock = 1;
+			} // if
 			
 		} // i
 		
