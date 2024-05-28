@@ -6,7 +6,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 public class Timetable {
-	private static HashMap<String, ArrayList<Integer>> timetable;
+	private static HashMap<String, ArrayList<Integer>> timetable; // Course name, blocks this course is in (numbered 1-8)
 	private ArrayList<Courses> courses;
 	private ArrayList<Student> students;
 	
