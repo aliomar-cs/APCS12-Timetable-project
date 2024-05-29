@@ -108,6 +108,10 @@ public class Courses {
 	public int getNumEnrolled() {
 		return this.numEnrolled;
 	}
+	
+	public void setNumEnrolled(int num) {
+		this.numEnrolled = num;
+	}
 
 	@Override
 	public String toString() {

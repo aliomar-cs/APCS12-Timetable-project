@@ -6,7 +6,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 public class Timetable {
-	private static HashMap<String, ArrayList<Integer>> timetable;
+	private HashMap<String, ArrayList<Integer>> timetable;
 	private ArrayList<Courses> courses;
 	private ArrayList<Student> students;
 	
@@ -16,7 +16,17 @@ public class Timetable {
 		this.students = students;
 	} // Timetable
 	
-	public void initialize() throws IOException{
+	public HashMap<String, ArrayList<Integer>> initializePreMade() throws IOException{
+		
+		//------------------------------------------------------------------------
+		// this is where the csv or txt file with the timetable we already made
+		// will be read in and saved in the timetable hashmap in order to
+		// improve efficiency
+		//------------------------------------------------------------------------
+		
+	} // initializePreMade
+	
+	public HashMap<String, ArrayList<Integer>> initialize() throws IOException{
 		
 		Rules rules = new Rules();
 		
@@ -39,10 +49,13 @@ public class Timetable {
 				} // if
 			} // for j
 			
+			// not sure what was happening here, we will have to come back to this and
+			// see if we can figure it out. i think we were trying to incorporate the block
+			// rules but we'll do that after we get our timetables working without the rules
 			if(rules.getBlockRules().containsKey(courses.get(minCourse).getCourse())) {
 				if(timetable.containsKey(courses.get(minCourse).getCourse())) {
 					
-				}
+				} // if
 			} // if
 			
 			if(timetable.containsKey(courses.get(minCourse).getCourse())) {
@@ -61,6 +74,7 @@ public class Timetable {
 			
 		} // i
 		
+		return this.timetable;
 		
 	} // initialize
 	
@@ -71,8 +85,13 @@ public class Timetable {
 	public String toString() {
 		String output = "";
 		int count = 1;
+		
 		for(Map.Entry<String, ArrayList<Integer>> entry: timetable.entrySet()) {
-			output += entry.getKey() + " in block " + entry.getValue() + ", " + count + "\n";
+			String blocks = "";
+			for(int block:entry.getValue()) {
+				blocks += block + ", ";
+			} // for
+			output += entry.getKey() + ", " + blocks + count + "\n";
 			count++;
 		} // for
 		

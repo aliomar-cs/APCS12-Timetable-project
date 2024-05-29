@@ -3,12 +3,12 @@ import java.util.*;
 public class Student {
 	private int id;
 	private HashMap<String, Boolean> courses = new HashMap<String, Boolean>();
-	private String [] timetable;
+	private studentTimeTable studentTable;
 	
 	public Student (int id, HashMap<String, Boolean> courses) {
 		this.id = id;
 		this.courses = courses;
-		this.timetable = new String [8];
+		studentTable = new studentTimeTable(this);
 	} // Student
 
 	public int getId() {
@@ -19,8 +19,8 @@ public class Student {
 		return courses;
 	}
 
-	public String[] getTimetable() {
-		return timetable;
+	public studentTimeTable getStudentTimetable() {
+		return studentTable;
 	}
 
 	public void setId(int id) {
@@ -31,7 +31,16 @@ public class Student {
 		this.courses = courses;
 	}
 
-	public void setTimetable(String [] timetable) {
-		this.timetable = timetable;
+	public void setTimetable(studentTimeTable timetable) {
+		this.studentTable = timetable;
 	}
+	
+	public void createTable(Timetable blocksTable, ArrayList<Courses> courses) {
+		studentTable.createStudentTable(blocksTable, courses);
+	}
+	
+	public void printStudentTable() {
+		System.out.println(studentTable);
+	}
+	
 } // Student
