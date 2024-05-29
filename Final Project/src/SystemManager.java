@@ -26,9 +26,8 @@ public class SystemManager {
 
 		table.initializePreMade(); // initializes the pre made table. switch back to tables.initialize() after the
 									// timetable class has been modified
-
+		
 		return table;
-
 	}
 
 	public void initRules() throws IOException {
@@ -118,68 +117,8 @@ public class SystemManager {
 		return students;
 	} // initStudents
 
-	// Prints the master timetable in tabular form
 	public void printTable() {
-		
-		@SuppressWarnings("unchecked")
-		ArrayList<String>[] formattedCourses = (ArrayList<String>[]) new ArrayList[8];
-		HashMap<String, ArrayList<Integer>> table = timetable.getTable();
-		boolean hasCourses = true;
-		boolean[] hasBlock = new boolean[8];
-		
-		// Initialize formattedCourses
-		for (int i = 0; i < 8; i++) {
-			formattedCourses[i] = new ArrayList<String>();
-		} // for
-		
-		// Put all courses into ArrayList for printing
-		for (Map.Entry<String, ArrayList<Integer>> entry : table.entrySet()) {
-			for (int i : entry.getValue()) {
-				formattedCourses[i - 1].add(entry.getKey());
-			} // for
-		} // for
-		
-		// Print header
-		System.out.printf("%-10.10s|%-10.10s|%-10.10s|%-10.10s|%-10.10s|%-10.10s|%-10.10s|%-10.10s%n"
-				, "S1 A", "S1 B", "S1 C", "S1 D", "S2 A", "S2 B", "S2 C", "S2 D");
-		// %-10.10s meaning:
-		// % to start a thing
-		// - to left align it
-		// 10 to say min 10 characters
-		// other 10 to say max 10 characters
-		// s to say string
-		
-		// Print horizontal rule
-		for (int i = 0; i < 87; i++) {
-			System.out.print("-");
-		} // for
-		System.out.println();
-		
-		// Print courses
-		int i = 0; // i iterates through courses
-		String[] printBlock = new String[8]; // What to print for each block in each column
-		while(hasCourses) {
-			
-			// j iterates through blocks
-			hasCourses = false; // Stops the loop if no more courses are found
-			for (int j = 0; j < 8; j++) {
-				
-				// If there is still a course left in this block's ArrayList
-				if (formattedCourses[j].size() > i) {
-					hasBlock[j] = true;
-					hasCourses = true;
-					printBlock[j] = formattedCourses[j].get(i);
-				} else {
-					printBlock[j] = "";
-				} // else
-			} // for
-			
-			System.out.printf("%-10.10s|%-10.10s|%-10.10s|%-10.10s|%-10.10s|%-10.10s|%-10.10s|%-10.10s%n"
-					, printBlock[0], printBlock[1], printBlock[2], printBlock[3], printBlock[4], printBlock[5], printBlock[6], printBlock[7]);
-			
-			i++;
-		} // while
-		
+		System.out.println(timetable);
 	}
 
 	// Returns the percent of course requests fulfilled
@@ -253,6 +192,7 @@ public class SystemManager {
 
 	public void printStudentTables() {
 		for (Student student : students) {
+			System.out.println(student.getId());
 			student.printStudentTable();
 		} // for each
 	} // printStudentTables

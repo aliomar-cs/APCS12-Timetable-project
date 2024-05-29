@@ -35,8 +35,8 @@ public class Student {
 		this.studentTable = timetable;
 	}
 	
-	public void createTable(Timetable blocksTable, ArrayList<Courses> courses) {
-		studentTable.createStudentTable(blocksTable, courses);
+	public void createTable(Timetable masterTable, ArrayList<Courses> courses) {
+		studentTable.createStudentTable(masterTable, courses);
 	}
 	
 	public void printStudentTable() {

@@ -5,13 +5,16 @@ import java.io.*;
 public class StudentTimetable {
 	private HashMap<String, Integer> studentTable;
 	private Student student;
-
+	
 	public StudentTimetable(Student student) {
 		this.studentTable = new HashMap<String, Integer>();
 		this.student = student;
 	} // Timetable
 
 	public void createStudentTable(Timetable timetable, ArrayList<Courses> courses) {
+		
+		System.out.println(courses);
+		System.out.println(timetable);
 
 		boolean checkAlternatives = false;
 		for (String studentCourse : student.getCourses().keySet()) {
@@ -21,7 +24,7 @@ public class StudentTimetable {
 			// the else statement where you add the students alternatives to their schedule
 			
 			if (!checkAlternatives) {
-				if (!student.getCourses().get(studentCourse)) {
+				//if (!student.getCourses().get(studentCourse)) { // this is an important line that we need to fix ------------------------------------------
 					Courses temp = new Courses();
 					for (Courses course : courses) {
 						if (course.getCourse().equals(studentCourse)) {
@@ -77,7 +80,7 @@ public class StudentTimetable {
 						} // for each
 					} // if
 
-				} // if
+				//} // if
 			} else {
 				// segment where we add alternatives
 			}
