@@ -10,6 +10,18 @@ public class Courses {
 	private int numClasses;
 	private int number; // id of the course
 	private int numEnrolled;
+	
+	public Courses() {
+		this.course = "";
+		this.credits = 0;
+		this.size = 0;
+		this.requested = 0;
+		this.alternative = 0;
+		this.total = 0;
+		this.numClasses = 0;
+		this.number = 0;
+		this.numEnrolled = 0;
+	}
 
 	public Courses(String name, int creds, int size, int requested, int alternative, int numClasses, int number) {
 		this.course = name;

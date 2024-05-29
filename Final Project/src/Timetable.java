@@ -16,7 +16,7 @@ public class Timetable {
 		this.students = students;
 	} // Timetable
 	
-	public HashMap<String, ArrayList<Integer>> initializePreMade() throws IOException{
+	public void initializePreMade() throws IOException{
 		
 		//------------------------------------------------------------------------
 		// this is where the csv or txt file with the timetable we already made
@@ -24,9 +24,21 @@ public class Timetable {
 		// improve efficiency
 		//------------------------------------------------------------------------
 		
+		BufferedReader in = new BufferedReader(new FileReader("src/Final Project Data/masterTable.csv"));
+		String[] lines = in.lines().toArray(String[]::new);
+		
+		for(int i = 0; i < lines.length; i++) {
+			String [] temp = lines[i].split(",");
+			timetable.put(temp[0], new ArrayList<Integer>());
+			for(int j = 1; j < temp.length; j++) {
+				timetable.get(temp[0]).add(Integer.parseInt(temp[j]));
+			} // for 
+		} // for i
+		
+		
 	} // initializePreMade
 	
-	public HashMap<String, ArrayList<Integer>> initialize() throws IOException{
+	public void initialize() throws IOException{
 		
 		Rules rules = new Rules();
 		
@@ -73,8 +85,6 @@ public class Timetable {
 			} // if
 			
 		} // i
-		
-		return this.timetable;
 		
 	} // initialize
 	
