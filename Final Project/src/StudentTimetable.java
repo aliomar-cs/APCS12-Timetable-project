@@ -19,7 +19,7 @@ public class StudentTimetable {
 			// find a way to check if the student has all the courses they requested
 			// if they do, exit the method with the timetable. if they dont, enter
 			// the else statement where you add the students alternatives to their schedule
-
+			
 			if (!checkAlternatives) {
 				if (!student.getCourses().get(studentCourse)) {
 					Courses temp = new Courses();

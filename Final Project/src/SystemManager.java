@@ -24,7 +24,8 @@ public class SystemManager {
 	public Timetable createTable() throws IOException {
 		Timetable table = new Timetable(courses, students);
 
-		table.initializePreMade();
+		table.initializePreMade(); // initializes the pre made table. switch back to tables.initialize() after the
+									// timetable class has been modified
 
 		return table;
 
@@ -183,15 +184,15 @@ public class SystemManager {
 
 		return (double) satisfied / studentNum * 100;
 	} // percentStudentsSatisfied
-	
+
 	public void initializeStudentTables() {
-		for(int i = 0; i < students.size(); i++) {
+		for (int i = 0; i < students.size(); i++) {
 			students.get(i).createTable(timetable, courses);
 		} // for
 	} // for
-	
+
 	public void printStudentTables() {
-		for(Student student : students) {
+		for (Student student : students) {
 			student.printStudentTable();
 		} // for each
 	} // printStudentTables
