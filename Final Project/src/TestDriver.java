@@ -10,6 +10,7 @@ public class TestDriver {
 		//sm.printTable();
 		sm.initializeStudentTables();
 		sm.printStudentTables();
+		//sm.printStudentOne();
 
 	} // main
  
