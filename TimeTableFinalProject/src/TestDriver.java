@@ -8,8 +8,9 @@ public class TestDriver {
 	public static void main(String[] args) throws IOException {
 		SystemManager sm = new SystemManager();
 		sm.printTable();
-		sm.initializeStudentTables();
-		sm.printStudentTables();
+		//sm.initializeStudentTables();
+		//sm.printStudentTables();
+		//sm.printStudentOne();
 
 	} // main
  

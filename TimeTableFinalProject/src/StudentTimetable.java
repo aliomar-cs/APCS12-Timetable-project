@@ -5,23 +5,29 @@ import java.io.*;
 public class StudentTimetable {
 	private HashMap<String, Integer> studentTable;
 	private Student student;
-
+	
 	public StudentTimetable(Student student) {
 		this.studentTable = new HashMap<String, Integer>();
 		this.student = student;
 	} // Timetable
 
 	public void createStudentTable(Timetable timetable, ArrayList<Courses> courses) {
-
+		
+		//System.out.println(courses);
+		//System.out.println(timetable);
+		
 		boolean checkAlternatives = false;
 		for (String studentCourse : student.getCourses().keySet()) {
 
 			// find a way to check if the student has all the courses they requested
 			// if they do, exit the method with the timetable. if they dont, enter
 			// the else statement where you add the students alternatives to their schedule
-
+			
+			//System.out.println(student.getId());
+			//System.out.println(studentCourse);
+			
 			if (!checkAlternatives) {
-				if (!student.getCourses().get(studentCourse)) {
+				//if (!student.getCourses().get(studentCourse)) { // this is an important line that we need to fix ------------------------------------------
 					Courses temp = new Courses();
 					for (Courses course : courses) {
 						if (course.getCourse().equals(studentCourse)) {
@@ -29,6 +35,9 @@ public class StudentTimetable {
 							break;
 						} // if
 					} // for each
+					
+					//System.out.println(temp);
+					//System.out.println();
 
 					// here we need to check if there is space for the student in the course and
 					// then
@@ -38,7 +47,7 @@ public class StudentTimetable {
 					// will
 					// be added to the course in that block
 
-					// Jayden
+					// Jayden----------------------------------------------------------------------
 					// i have not yet implemented a way to determine how many people are in a given
 					// block,
 					// but i have checked to see if one of the classes is full and then checked to
@@ -46,7 +55,7 @@ public class StudentTimetable {
 					// blocks that the course is available in. then i check to see if the student
 					// has a course
 					// in that block already, and if they don't i give them the course
-					if (temp.getNumEnrolled() < temp.getSize()) {
+					if (!temp.getCourse().equals("") && temp.getNumEnrolled() < temp.getSize()) {
 						for (Map.Entry<String, ArrayList<Integer>> checkCourse : timetable.getTimetable().entrySet()) {
 							if (checkCourse.getKey().equals(temp.getCourse())) {
 								boolean hasClass = false;
@@ -55,7 +64,7 @@ public class StudentTimetable {
 									hasClass = false;
 
 									for (Map.Entry<String, Integer> entry : studentTable.entrySet()) {
-										if (entry.getValue() == block) {
+										if (entry.getValue() == tempBlock) {
 											hasClass = true;
 											break;
 										} // if
@@ -77,7 +86,7 @@ public class StudentTimetable {
 						} // for each
 					} // if
 
-				} // if
+				//} // if
 			} else {
 				// segment where we add alternatives
 			}
@@ -94,5 +103,21 @@ public class StudentTimetable {
 
 		return output;
 	} // toString
+
+	public HashMap<String, Integer> getStudentTable() {
+		return studentTable;
+	}
+
+	public void setStudentTable(HashMap<String, Integer> studentTable) {
+		this.studentTable = studentTable;
+	}
+
+	public Student getStudent() {
+		return student;
+	}
+
+	public void setStudent(Student student) {
+		this.student = student;
+	}
 
 } // studentTimeTable

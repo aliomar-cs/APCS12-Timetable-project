@@ -24,10 +24,10 @@ public class SystemManager {
 	public Timetable createTable() throws IOException {
 		Timetable table = new Timetable(courses, students);
 
-		table.initializePreMade();
-
+		//table.initializePreMade(); // initializes the pre made table. switch back to tables.initialize() after the
+									// timetable class has been modified
+		table.initialize();
 		return table;
-
 	}
 
 	public void initRules() throws IOException {
@@ -77,10 +77,11 @@ public class SystemManager {
 
 		ArrayList<String> tempList = new ArrayList<String>();
 
-		for (int i = 1; i < lines.length; i++) {
+		for (int i = 0; i < lines.length; i++) {
 			String[] temp = lines[i].split(",");
 			if (temp[0].equals("ID")) {
 				tempList.add(temp[1]);
+				//System.out.println(temp[1]);
 			} else if (temp[0].equals("Course")) {
 				continue;
 			} else {
@@ -89,29 +90,49 @@ public class SystemManager {
 
 		} // for i
 
-		ArrayList<String> studentCourses = new ArrayList<String>();
-		String temp = "";
-		for (String line : tempList) {
-			try {
-				Integer.parseInt(line);
-			} catch (Exception e) {
-				temp += line + " ";
-				continue;
-			} // catch
-			studentCourses.add(temp);
-			temp = "";
-		} // for each
+		//String temp = "";
+		//for (String line : tempList) {
+		//	try {
+		//		Integer.parseInt(line);
+		//	} catch (Exception e) {
+		//		temp += line + " ";
+		//		continue;
+		//	} // catch
+		//	studentCourses.add(temp);
+		//	temp = "";
+		//} // for each
 
-		for (int i = 1000; i <= LAST_ID; i++) {
-			HashMap<String, Boolean> tempMap = new HashMap<String, Boolean>();
-			for (int j = 0; j < studentCourses.size(); j++) {
-				boolean alternative = false;
-				if (studentCourses.get(j).contains("Y")) {
-					alternative = true;
-				} // if
-				tempMap.put(studentCourses.get(j).split(" ")[0], alternative);
-			} // for j
-			students.add(createStudent(i, tempMap));
+//		for (int i = 1000; i <= LAST_ID; i++) {
+//			HashMap<String, Boolean> tempMap = new HashMap<String, Boolean>();
+//			for (int j = 0; j < studentCourses.size(); j++) {
+//				boolean alternative = false;
+//				if (studentCourses.get(j).contains("Y")) {
+//					alternative = true;
+//				} // if
+//				tempMap.put(studentCourses.get(j).split(" ")[0], alternative);
+//			} // for j
+//			students.add(createStudent(i, tempMap));
+//		} // for i
+		
+		int id = -1;
+		HashMap<String, Boolean> tempMap = new HashMap<String, Boolean>();
+		for(int i = 0; i < tempList.size(); i++) {
+			if((!tempList.get(i).contains("Y") && !tempList.get(i).contains("N")) && i != 0) {
+				students.add(createStudent(id, tempMap));
+				tempMap = new HashMap<String, Boolean>();
+				id = Integer.parseInt(tempList.get(i));
+			} else if (i == 0){
+				id = Integer.parseInt(tempList.get(0));
+			} else if(i == tempList.size() - 1){
+				String [] temp = tempList.get(i).split(" ");
+				boolean isAlternative = temp[1].equals("Y");
+				tempMap.put(temp[0], isAlternative);
+				students.add(createStudent(id, tempMap));
+			} else {
+				String [] temp = tempList.get(i).split(" ");
+				boolean isAlternative = temp[1].equals("Y");
+				tempMap.put(temp[0], isAlternative);
+			} // else
 		} // for i
 
 		return students;
@@ -183,17 +204,28 @@ public class SystemManager {
 
 		return (double) satisfied / studentNum * 100;
 	} // percentStudentsSatisfied
-	
+
 	public void initializeStudentTables() {
-		for(int i = 0; i < students.size(); i++) {
+		for (int i = 0; i < students.size(); i++) {
 			students.get(i).createTable(timetable, courses);
 		} // for
 	} // for
-	
+
 	public void printStudentTables() {
-		for(Student student : students) {
+		int count = 0;
+		for (Student student : students) {
+			System.out.println(student.getId());
 			student.printStudentTable();
+			if(student.getStudentTimetable().getStudentTable().size() == 0) {
+				count++;
+			}
+			System.out.println(count);
+			System.out.println();
 		} // for each
 	} // printStudentTables
+	
+	public void printStudentOne() {
+		System.out.println(students.get(0).getId() + "\n" + students.get(0).getCourses());
+	}
 
 } // SystemManager
