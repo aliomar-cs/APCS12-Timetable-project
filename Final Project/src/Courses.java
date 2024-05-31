@@ -6,9 +6,22 @@ public class Courses {
 	private int size;
 	private int requested;
 	private int alternative;
-	private int total;
+	private int total; // amount of people requesting as alternative and a primary
 	private int numClasses;
-	private int number;
+	private int number; // id of the course
+	private int numEnrolled;
+	
+	public Courses() {
+		this.course = "";
+		this.credits = 0;
+		this.size = 0;
+		this.requested = 0;
+		this.alternative = 0;
+		this.total = 0;
+		this.numClasses = 0;
+		this.number = 0;
+		this.numEnrolled = 0;
+	}
 
 	public Courses(String name, int creds, int size, int requested, int alternative, int numClasses, int number) {
 		this.course = name;
@@ -19,6 +32,7 @@ public class Courses {
 		this.total = this.requested + this.alternative;
 		this.numClasses = numClasses;
 		this.number = number; // course number from 0 to the amount of courses - 1
+		this.numEnrolled = 0;
 	} // Courses
 	
 	public int compareStudents(Courses o, ArrayList<Student> students) {
@@ -101,6 +115,14 @@ public class Courses {
 
 	public void setNumber(int number) {
 		this.number = number;
+	}
+	
+	public int getNumEnrolled() {
+		return this.numEnrolled;
+	}
+	
+	public void setNumEnrolled(int num) {
+		this.numEnrolled = num;
 	}
 
 	@Override
