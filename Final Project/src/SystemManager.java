@@ -288,6 +288,12 @@ public class SystemManager {
 			student.printStudentTable();
 			if(student.getStudentTimetable().getStudentTable().size() == n) {
 				count++;
+				System.out.println("Student with " + n + " courses:\nWants:");
+				for (Map.Entry<String, Boolean> entry : student.getCourses().entrySet()) {
+					System.out.println(entry.getKey() + " Alternate? " + entry.getValue());
+				}
+				System.out.println("In:");
+				student.printStudentTable();
 			}
 			System.out.println(count);
 			System.out.println();

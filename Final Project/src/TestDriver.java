@@ -29,9 +29,12 @@ public class TestDriver {
 		System.out.println("1/8 or above: " + sm.percentStudentsSatisfied(1) + "%");
 		System.out.println("0/8 or above: " + sm.percentStudentsSatisfied(0) + "%");
 		
+		/*
 		for (int i = 8; i >= 1; i--) {
 			System.out.println("Students with " + i + " courses according to Jayden's method: " + studentsWithNCourses[8 - i]);
 		}
+		*/
+		sm.printStudentTables(8);
 		
 		sm.printTable();
 		
