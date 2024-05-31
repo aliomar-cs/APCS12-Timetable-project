@@ -143,7 +143,7 @@ public class SystemManager {
 		
 		@SuppressWarnings("unchecked")
 		ArrayList<String>[] formattedCourses = (ArrayList<String>[]) new ArrayList[8];
-		HashMap<String, ArrayList<Integer>> table = timetable.getTable();
+		HashMap<String, ArrayList<Integer>> table = timetable.getTimetable();
 		boolean hasCourses = true;
 		boolean[] hasBlock = new boolean[8];
 		
@@ -230,7 +230,7 @@ public class SystemManager {
 	// n = minimum number of requested courses a student must get to be considered
 	// satisfied.
 	// Precondition: 0 <= n <= 8
-	public double percentStudentsSatisfied(int n) {
+	public double percentStudentsSatisfied(int n, boolean inclAlts) {
 		int studentNum = 0; // number of students
 		int satisfied = 0; // number of students satisfied
 
@@ -242,8 +242,8 @@ public class SystemManager {
 			// Loops over all courses this student requested
 			for (Map.Entry<String, Boolean> entry : i.getCourses().entrySet()) {
 				
-				// If this course is not an alternate
-				if (!entry.getValue()) {
+				// If this course is not an alternate OR if we should include alternates
+				if (inclAlts || !entry.getValue()) {
 					requests++;
 				} // if
 				
@@ -259,8 +259,8 @@ public class SystemManager {
 			// Loops over all courses this student requested
 			for (Map.Entry<String, Boolean> entry : i.getCourses().entrySet()) {
 				
-				// If this course is not an alternate and the student got it
-				if (!entry.getValue() && i.inCourse(entry.getKey())) {
+				// If this course is not an alternate and the student got it OR if we include alternates
+				if ((inclAlts || !entry.getValue()) && i.inCourse(entry.getKey())) {
 					fills++;
 				} // if
 				
@@ -270,8 +270,9 @@ public class SystemManager {
 				satisfied++;
 			} // if
 		} // for
-		System.out.println("\nTotal Students: " + students.size() + "\tStudents with 8 or more requests: " + studentNum + "\tStudents with "
-		+ n + "/8 or more: " + satisfied);
+		System.out.println("\nTotal Students: " + students.size() + "\tStudents with 8 or more requests"
+		+ (inclAlts ? "including alternates " : "") + ": " + studentNum + "\tStudents with "
+		+ n + "/8 or more " + (inclAlts ? "including alternates " : "") + ": " + satisfied);
 		return (double) satisfied / studentNum * 100;
 	} // percentStudentsSatisfied
 
@@ -301,8 +302,15 @@ public class SystemManager {
 		return count;
 	} // printStudentTables
 	
-	public void printStudentOne() {
-		System.out.println(students.get(0).getId() + "\n" + students.get(0).getCourses());
+	// prints and returns timetable of student with the given id
+	public void printOneStudentTable(int id) {
+		for (Student student : students) {
+			if (student.getId() == id) {
+				System.out.println(student.getId());
+				student.printStudentTable();
+				System.out.println();
+			}
+		} // for each
 	}
 
 } // SystemManager
