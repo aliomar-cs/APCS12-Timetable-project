@@ -2,7 +2,7 @@ import java.util.*;
 
 public class Student {
 	private int id;
-	private HashMap<String, Boolean> courses = new HashMap<String, Boolean>(); // Courses this student wants. Boolean true = alternate, false = not alternate
+	private HashMap<String, Boolean> courses = new HashMap<String, Boolean>(); // Courses this student requested. Boolean true = alternate, false = not alternate
 	private StudentTimetable studentTable;
 	
 	public Student (int id, HashMap<String, Boolean> courses) {
