@@ -38,7 +38,6 @@ public class Timetable {
 	} // initializePreMade
 
 	public void initialize() throws IOException {
-
 		Rules rules = new Rules();
 
 		for (int i = 0; i < 8; i++) {
@@ -134,7 +133,16 @@ public class Timetable {
 			} // if
 			
 		} // i
-
+		
+		// assign alternate courses to blocks that null meaning that no main courses was assigned
+		for(int i = 0; i < students.size(); i++) {
+			for(int j = 0; j < students.get(i).getStudentTimetable().getStudentTable().size(); j++) {
+				if(students.get(i).getStudentTimetable().getStudentTable() == null) {
+					
+				}
+			} // for j
+		} // for i
+		
 	} // initialize
 
 	public HashMap<String, ArrayList<Integer>> getTimetable() {
