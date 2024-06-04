@@ -141,36 +141,22 @@ public class SystemManager {
 	// Prints the master timetable in tabular form
 	public void printTable() {
 		
-		@SuppressWarnings("unchecked")
-		ArrayList<String>[] formattedCourses = (ArrayList<String>[]) new ArrayList[8];
-		HashMap<String, ArrayList<Integer>> table = timetable.getTimetable();
+		ArrayList<Section>[] table = timetable.getTimetable();
 		boolean hasCourses = true;
 		boolean[] hasBlock = new boolean[8];
 		
-		// Initialize formattedCourses
-		for (int i = 0; i < 8; i++) {
-			formattedCourses[i] = new ArrayList<String>();
-		} // for
-		
-		// Put all courses into ArrayList for printing
-		for (Map.Entry<String, ArrayList<Integer>> entry : table.entrySet()) {
-			for (int i : entry.getValue()) {
-				formattedCourses[i - 1].add(entry.getKey());
-			} // for
-		} // for
-		
 		// Print header
-		System.out.printf("%-10.10s|%-10.10s|%-10.10s|%-10.10s|%-10.10s|%-10.10s|%-10.10s|%-10.10s%n"
+		System.out.printf("%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s%n"
 				, "S1 A", "S1 B", "S1 C", "S1 D", "S2 A", "S2 B", "S2 C", "S2 D");
-		// %-10.10s meaning:
+		// %-30.30s meaning:
 		// % to start a thing
 		// - to left align it
-		// 10 to say min 10 characters
-		// other 10 to say max 10 characters
+		// 30 to say min 30 characters
+		// other 30 to say max 30 characters
 		// s to say string
 		
 		// Print horizontal rule
-		for (int i = 0; i < 87; i++) {
+		for (int i = 0; i < 207; i++) { // print (length of each column) * 8 + 7 (lines separating columns) "-"s
 			System.out.print("-");
 		} // for
 		System.out.println();
@@ -185,16 +171,16 @@ public class SystemManager {
 			for (int j = 0; j < 8; j++) {
 				
 				// If there is still a course left in this block's ArrayList
-				if (formattedCourses[j].size() > i) {
+				if (table[j].size() > i) {
 					hasBlock[j] = true;
 					hasCourses = true;
-					printBlock[j] = formattedCourses[j].get(i);
+					printBlock[j] = String.format("%-12.12s%-13.13s", table[j].get(i).getName(), "Students: " + table[j].get(i).getEnrolled());
 				} else {
 					printBlock[j] = "";
 				} // else
 			} // for
 			
-			System.out.printf("%-10.10s|%-10.10s|%-10.10s|%-10.10s|%-10.10s|%-10.10s|%-10.10s|%-10.10s%n"
+			System.out.printf("%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s%n"
 					, printBlock[0], printBlock[1], printBlock[2], printBlock[3], printBlock[4], printBlock[5], printBlock[6], printBlock[7]);
 			
 			i++;

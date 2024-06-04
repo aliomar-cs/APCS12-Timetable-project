@@ -6,14 +6,18 @@ import java.util.HashMap;
 import java.util.Map;
 
 public class Timetable {
-	private HashMap<String, ArrayList<Integer>> timetable;
+	private ArrayList<Section>[] timetable;
 	private ArrayList<Courses> courses;
 	private ArrayList<Student> students;
 
+	@SuppressWarnings("unchecked")
 	public Timetable(ArrayList<Courses> courses, ArrayList<Student> students) {
 		this.courses = courses;
-		this.timetable = new HashMap<String, ArrayList<Integer>>();
 		this.students = students;
+		this.timetable = (ArrayList<Section>[]) new ArrayList[8];
+		for (int i = 0; i < 8; i++) {
+			timetable[i] = new ArrayList<Section>();
+		}
 	} // Timetable
 
 	public void initializePreMade() throws IOException {
@@ -29,9 +33,8 @@ public class Timetable {
 
 		for (int i = 0; i < lines.length; i++) {
 			String[] temp = lines[i].split(", ");
-			timetable.put(temp[0], new ArrayList<Integer>());
 			for (int j = 1; j < temp.length; j++) {
-				timetable.get(temp[0]).add(Integer.parseInt(temp[j]));
+				timetable[Integer.parseInt(temp[i])].add(new Section(temp[j], Integer.parseInt(temp[j].split(" ~")[1])));
 			} // for
 		} // for i
 
@@ -40,12 +43,6 @@ public class Timetable {
 	public void initialize() throws IOException {
 
 		Rules rules = new Rules();
-
-		for (int i = 0; i < 8; i++) {
-			ArrayList<Integer> blocks = new ArrayList<Integer>();
-			blocks.add(i + 1);
-			timetable.put(courses.get(i).getCourse(), blocks);
-		} // for i
 
 		int currentBlock = 1;
 		for (int i = 8; i < courses.size(); i++) {
@@ -66,7 +63,7 @@ public class Timetable {
 			// see if we can figure it out. i think we were trying to incorporate the block
 			// rules but we'll do that after we get our timetables working without the rules
 			if (rules.getBlockRules().containsKey(courses.get(minCourse).getCourse())) {
-				if (timetable.containsKey(courses.get(minCourse).getCourse())) {
+				if (false) {
 
 				} // if
 			} // if
@@ -78,9 +75,9 @@ public class Timetable {
 					if (k == 1) {
 						blocks.add(temp);
 						if (temp > 4) {
-							temp = temp - 4;
+							temp -= 4;
 						} else {
-							temp = temp + 4;
+							temp += 4;
 						} // else
 					}
 					if (k > 1) {
@@ -137,21 +134,19 @@ public class Timetable {
 
 	} // initialize
 
-	public HashMap<String, ArrayList<Integer>> getTimetable() {
-		return this.timetable;
+	public ArrayList<Section>[] getTimetable() {
+		return timetable;
 	}
 
 	public String toString() {
 		String output = "";
-		int count = 1;
-
-		for (Map.Entry<String, ArrayList<Integer>> entry : timetable.entrySet()) {
-			String blocks = "";
-			for (int block : entry.getValue()) {
-				blocks += block + ", ";
+		
+		for (int i = 0; i < 8; i++) {
+			String secs = "";
+			for (Section sec : timetable[i]) {
+				secs += sec + " ~" + sec.getMax() + ", ";
 			} // for
-			output += entry.getKey() + ", " + blocks.substring(0, blocks.length() - 2) + "\n";
-			count++;
+			output += i + ", " + secs.substring(0, secs.length() - 2) + "\n";
 		} // for
 
 		return output;
