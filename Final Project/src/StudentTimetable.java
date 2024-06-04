@@ -3,7 +3,7 @@ import java.util.Map.Entry;
 import java.io.*;
 
 public class StudentTimetable {
-	private HashMap<String, Integer> studentTable;
+	private HashMap<String, Integer> studentTable; // Courses this student is in, with what block they have it in
 	private Student student;
 	
 	public StudentTimetable(Student student) {
@@ -55,6 +55,8 @@ public class StudentTimetable {
 					// blocks that the course is available in. then i check to see if the student
 					// has a course
 					// in that block already, and if they don't i give them the course
+					
+					
 					if (!temp.getCourse().equals("") && temp.getNumEnrolled() < temp.getSize()) {
 						for (Map.Entry<String, ArrayList<Integer>> checkCourse : timetable.getTimetable().entrySet()) {
 							if (checkCourse.getKey().equals(temp.getCourse())) {
@@ -119,5 +121,10 @@ public class StudentTimetable {
 	public void setStudent(Student student) {
 		this.student = student;
 	}
-
+	
+	
+	public boolean inCourse(String name) {
+		return studentTable.containsKey(name);
+	}
+	
 } // studentTimeTable

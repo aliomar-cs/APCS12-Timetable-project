@@ -2,7 +2,7 @@ import java.util.*;
 
 public class Student {
 	private int id;
-	private HashMap<String, Boolean> courses = new HashMap<String, Boolean>();
+	private HashMap<String, Boolean> courses = new HashMap<String, Boolean>(); // Courses this student requested. Boolean true = alternate, false = not alternate
 	private StudentTimetable studentTable;
 	
 	public Student (int id, HashMap<String, Boolean> courses) {
@@ -41,6 +41,11 @@ public class Student {
 	
 	public void printStudentTable() {
 		System.out.println(studentTable);
+	}
+	
+	
+	public boolean inCourse(String name) {
+		return studentTable.inCourse(name);
 	}
 	
 } // Student
