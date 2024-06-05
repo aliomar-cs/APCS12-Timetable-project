@@ -13,87 +13,41 @@ public class StudentTimetable {
 
 	public void createStudentTable(Timetable timetable, ArrayList<Courses> courses) {
 		
-		//System.out.println(courses);
-		//System.out.println(timetable);
+		ArrayList<Section>[] table = timetable.getTimetable();
 		
-		boolean checkAlternatives = false;
-		for (String studentCourse : student.getCourses().keySet()) {
-
-			// find a way to check if the student has all the courses they requested
-			// if they do, exit the method with the timetable. if they dont, enter
-			// the else statement where you add the students alternatives to their schedule
-			
-			//System.out.println(student.getId());
-			//System.out.println(studentCourse);
-			
-			if (!checkAlternatives) {
-				//if (!student.getCourses().get(studentCourse)) { // this is an important line that we need to fix ------------------------------------------
-					Courses temp = new Courses();
-					for (Courses course : courses) {
-						if (course.getCourse().equals(studentCourse)) {
-							temp = course;
-							break;
-						} // if
-					} // for each
-					
-					//System.out.println(temp);
-					//System.out.println();
-
-					// here we need to check if there is space for the student in the course and
-					// then
-					// determine which semester/block has space for the student. if there is space
-					// in
-					// a block and the student does not currently have a course in that block, they
-					// will
-					// be added to the course in that block
-
-					// Jayden----------------------------------------------------------------------
-					// i have not yet implemented a way to determine how many people are in a given
-					// block,
-					// but i have checked to see if one of the classes is full and then checked to
-					// find the
-					// blocks that the course is available in. then i check to see if the student
-					// has a course
-					// in that block already, and if they don't i give them the course
-					if (!temp.getCourse().equals("") && temp.getNumEnrolled() < temp.getSize()) {
-						for (Map.Entry<String, ArrayList<Integer>> checkCourse : timetable.getTimetable().entrySet()) {
-							if (checkCourse.getKey().equals(temp.getCourse())) {
-								boolean hasClass = false;
-								int block = 0;
-								for (int tempBlock : checkCourse.getValue()) {
-									hasClass = false;
-
-									for (Map.Entry<String, Integer> entry : studentTable.entrySet()) {
-										if (entry.getValue() == tempBlock) {
-											hasClass = true;
-											break;
-										} // if
-									} // for each
-									if (!hasClass) {
-										block = tempBlock;
-										break;
-									} // if
-								} // for each
-
-								if (!hasClass) {
-									this.studentTable.put(studentCourse, block);
-									temp.setNumEnrolled(temp.getNumEnrolled() + 1);
-									break;
-								} // if
-
-							} // if
-
-						} // for each
+		// Add non alternate classes
+		for (Map.Entry<String, Boolean> entry : student.getCourses().entrySet()) {
+			for (int i = 0; i < 8; i++) {
+				for (Section j : table[i]) {
+					if (j.getName().equals(entry.getKey()) && j.hasSpace() && !entry.getValue()) {
+						studentTable.put(j.getName(), i + 1);
+						j.addStudent();
+						
+						if (studentTable.size() == 8) {
+							return;
+						}
 					} // if
-
-				//} // if
-			} else {
-				// segment where we add alternatives
-			}
-
+				} // for
+			} // for
 		} // for
-
-	} // initialize
+		
+		// Add alternate classes if needed
+		for (Map.Entry<String, Boolean> entry : student.getCourses().entrySet()) {
+			for (int i = 0; i < 8; i++) {
+				for (Section j : table[i]) {
+					if (j.getName().equals(entry.getKey()) && j.hasSpace() && entry.getValue()) {
+						studentTable.put(j.getName(), i + 1);
+						j.addStudent();
+						
+						if (studentTable.size() == 8) {
+							return;
+						}
+					} // if
+				} // for
+			} // for
+		} // for
+		
+	} // createStudentTable
 
 	public String toString() {
 		String output = "--------------------------------------\n";

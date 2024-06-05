@@ -40,4 +40,9 @@ public class Section {
 		return (double) enrolled / maxCap >= 0.5;
 	}
 	
+	// Returns if this class can fit another student
+	public boolean hasSpace() {
+		return enrolled < maxCap;
+	}
+	
 }

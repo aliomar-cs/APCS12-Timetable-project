@@ -11,7 +11,6 @@ public class TestDriver {
 		
 		SystemManager sm = new SystemManager();
 		sm.initializeStudentTables();
-		//sm.printTable();
 		/*
 		for (int i = 8; i >= 1; i--) {
 			studentsWithNCourses[8 - i] = sm.printStudentTables(i);
@@ -21,7 +20,7 @@ public class TestDriver {
 		//sm.printStudentOne();
 		
 		System.out.println("Requested courses placed: " + sm.percentCoursesSatisfied() + "%");
-		for (int i = 8; i >= 1; i--) {
+		for (int i = 8; i >= 0; i--) {
 			System.out.println(i + "/8: " + sm.percentStudentsSatisfied(i, false) + "%");
 		}
 		System.out.println("8/8 Including Alternates: " + sm.percentStudentsSatisfied(8, true) + "%");

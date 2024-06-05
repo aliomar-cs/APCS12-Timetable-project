@@ -24,8 +24,10 @@ public class SystemManager {
 	public Timetable createTable() throws IOException {
 		Timetable table = new Timetable(courses, students);
 
-		table.initializePreMade(); // initializes the pre made table. switch back to tables.initialize() after the
+		// table.initializePreMade(); // initializes the pre made table. switch back to tables.initialize() after the
 									// timetable class has been modified
+		table.initialize();
+		System.out.println(table);
 		
 		return table;
 	}

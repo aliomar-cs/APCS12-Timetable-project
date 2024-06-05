@@ -41,7 +41,7 @@ public class Courses {
 		for(int i = 0; i < students.size(); i++) {
 			for(Map.Entry<String, Boolean> entry: students.get(i).getCourses().entrySet()) {
 				for(Map.Entry<String, Boolean> entry2: students.get(i).getCourses().entrySet()) {
-					if(entry.getKey().equals(course) && entry2.getKey().equals(o)) {
+					if(entry.getKey().equals(course) && entry2.getKey().equals(course)) {
 						if(!entry.getValue() && !entry2.getValue()) {
 							studentOverlap++;
 						} // if
