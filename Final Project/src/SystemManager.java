@@ -10,24 +10,34 @@ public class SystemManager {
 	private ArrayList<Courses> courses;
 	private Timetable timetable;
 
-	public SystemManager() throws IOException {
+	public SystemManager(boolean preMadeTable) throws IOException {
 		students = initStudents();
 		courses = initCourses();
-		timetable = createTable();
+		timetable = createTable(preMadeTable);
 		initRules();
 	}
 
+	public SystemManager() throws IOException {
+		students = initStudents();
+		courses = initCourses();
+		timetable = createTable(false);
+		initRules();
+	}
+	
 	public Student createStudent(int id, HashMap<String, Boolean> courses) {
 		return new Student(id, courses);
 	} // createStudent
 
-	public Timetable createTable() throws IOException {
+	public Timetable createTable(boolean preMade) throws IOException {
 		Timetable table = new Timetable(courses, students);
-
-		// table.initializePreMade(); // initializes the pre made table. switch back to tables.initialize() after the
-									// timetable class has been modified
-		table.initialize();
-		System.out.println(table);
+		
+		if (preMade) {
+			table.initializePreMade(); // initializes the pre made table. switch back to tables.initialize() after the
+										// timetable class has been modified
+		} else {
+			table.initialize();
+			System.out.println(table);
+		}
 		
 		return table;
 	}
@@ -201,11 +211,14 @@ public class SystemManager {
 			// Loops over all courses this student requested
 			for (Map.Entry<String, Boolean> entry : i.getCourses().entrySet()) {
 				
-				requests++;
-				
-				// If this course is not an alternate and the student got it
-				if (!entry.getValue() && i.inCourse(entry.getKey())) {
-					fills++;
+				// If this course is not an alternate
+				if (!entry.getValue()) {
+					requests++;
+					
+					// if the student got this course
+					if (i.inCourse(entry.getKey())) {
+						fills++;
+					} // if
 				} // if
 
 			} // for
@@ -294,7 +307,6 @@ public class SystemManager {
 	public void printOneStudentTable(int id) {
 		for (Student student : students) {
 			if (student.getId() == id) {
-				System.out.println(student.getId());
 				student.printStudentTable();
 				System.out.println();
 			}

@@ -2,8 +2,6 @@ import java.io.FileReader;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.io.BufferedReader;
-import java.util.HashMap;
-import java.util.Map;
 
 public class Timetable {
 	private ArrayList<Section>[] timetable;
@@ -57,6 +55,7 @@ public class Timetable {
 		
 		// My attempt at least overlap method
 		
+		@SuppressWarnings("unchecked")
 		ArrayList<Courses> removable = (ArrayList<Courses>) courses.clone(); // copy of courses with references to the same objects but allows us
 																			 // to remove entries from it without affecting the courses ArrayList
 		
