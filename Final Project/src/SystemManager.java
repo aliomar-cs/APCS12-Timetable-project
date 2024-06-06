@@ -201,7 +201,8 @@ public class SystemManager {
 	}
 
 	// Returns the percent of course requests fulfilled
-	public double percentCoursesSatisfied() {
+	// Stats including alternates are weird, likely because including alternates means each student is requesting more courses than they can take
+	public double percentCoursesSatisfied(boolean inclAlts) {
 		int requests = 0; // number of courses requested
 		int fills = 0; // number of requests satisfied
 
@@ -211,8 +212,8 @@ public class SystemManager {
 			// Loops over all courses this student requested
 			for (Map.Entry<String, Boolean> entry : i.getCourses().entrySet()) {
 				
-				// If this course is not an alternate
-				if (!entry.getValue()) {
+				// If this course is not an alternate OR we include alternates
+				if (inclAlts || !entry.getValue()) {
 					requests++;
 					
 					// if the student got this course
@@ -223,7 +224,7 @@ public class SystemManager {
 
 			} // for
 		} // for
-
+		
 		return (double) fills / requests * 100;
 	}
 
@@ -272,7 +273,7 @@ public class SystemManager {
 			} // if
 		} // for
 		System.out.println("\nTotal Students: " + students.size() + "\tStudents with 8 or more requests"
-		+ (inclAlts ? "including alternates " : "") + ": " + studentNum + "\tStudents with "
+		+ (inclAlts ? " including alternates " : "") + ": " + studentNum + "\tStudents with "
 		+ n + "/8 or more " + (inclAlts ? "including alternates " : "") + ": " + satisfied);
 		return (double) satisfied / studentNum * 100;
 	} // percentStudentsSatisfied
@@ -311,6 +312,32 @@ public class SystemManager {
 				System.out.println();
 			}
 		} // for each
+	}
+	
+	// prints the total number of slots for students and the number of slots wasted
+	public void printWaste() {
+		int waste = 0;
+		int total = 0;
+		ArrayList<Section>[] table = timetable.getTimetable();
+		
+		for (ArrayList<Section> i : table) {
+			for (Section j : i) {
+				waste += j.getMax() - j.getEnrolled();
+				total += j.getMax();
+			} // for
+		} // for
+		
+		System.out.println("Total slots: " + total);
+		System.out.println("Wasted slots: " + waste);
+	}
+	
+	// prints all students with 8/8 requested courses
+	public void printEights() {
+		for (Student i : students) {
+			if (i.getStudentTimetable().getStudentTable().size() == 8) {
+				System.out.println(i.getStudentTimetable());
+			}
+ 		}
 	}
 
 } // SystemManager

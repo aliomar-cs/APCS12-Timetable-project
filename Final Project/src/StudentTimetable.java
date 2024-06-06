@@ -21,21 +21,17 @@ public class StudentTimetable {
 		// Remove every course in the removableTable that this student does not want
 		for (int i = 0; i < 8; i++) {
 			for (int j = removableTable[i].size() - 1; j >= 0; j--) {
+				boolean exclAlts = student.getCourses().containsKey(removableTable[i].get(j).getName()) // if this student wants this course and has it as an
+						&& student.getCourses().get(removableTable[i].get(j).getName());				// alternate, exclude it
 				
-				// If this course is not contained in the list of courses this student wants (INCLUDING ALTERNATES)
-				if (!student.getCourses().containsKey(removableTable[i].get(j).getName())) {
+				// If this course is not contained in the list of courses this student wants (EXCLUDING ALTERNATES)
+				if (!student.getCourses().containsKey(removableTable[i].get(j).getName()) || exclAlts) {
 					removableTable[i].remove(j);
 				} // if
 			} // for
 		} // for
 		
-		HashMap<String, Integer> tempTable = new HashMap<String, Integer>();
-		int bestTableCapacity = 0;
-		for (int i = 0; i < 8; i++) {
-			for (int j = removableTable[i].size() - 1; j >= 0; j--) {
-				
-			} // for
-		} // for
+		studentTable = recursiveTableMaker(0, removableTable, new HashMap<String, Integer>());
 		
 		/*
 		ArrayList<Section>[] table = timetable.getTimetable();
@@ -64,14 +60,39 @@ public class StudentTimetable {
 		
 	} // createStudentTable
 	
+	// Returns the timetable for this student that has the most classes INCLUDING ALTERNATES
 	private HashMap<String, Integer> recursiveTableMaker(int block, ArrayList<Section>[] masterTable, HashMap<String, Integer> currentTable) {
 		
 		if (block == 8) {
 			return currentTable;
-		}
+		} // if
 		
+		HashMap<String, Integer> tempTable = new HashMap<String, Integer>();
+		HashMap<String, Integer> bestTable = (HashMap<String, Integer>) currentTable.clone();
 		
+		// For each section this student wants, test the branch where we take it
+		for (Section i : masterTable[block]) {
+			
+			// if this section is available and the student doesn't already have it
+			if (i.hasSpace() && !currentTable.containsKey(i.getName())) {
+				tempTable = recursiveTableMaker(block + 1, masterTable, currentTable);
+				tempTable.put(i.getName(), block);
+				
+				// if the best table with this course is better than the best one without it
+				if (tempTable.size() > currentTable.size()) {
+					currentTable = tempTable;
+					i.addStudent();
+				} // if
+			} // if
+		} // for
 		
+		// Try doing nothing with this block
+		tempTable = recursiveTableMaker(block + 1, masterTable, currentTable);
+		if (tempTable.size() > currentTable.size()) {
+			currentTable = tempTable;
+		} // if
+		
+		return currentTable;
 	}
 
 	public String toString() {
