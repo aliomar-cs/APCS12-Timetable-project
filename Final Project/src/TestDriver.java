@@ -36,11 +36,13 @@ public class TestDriver {
 			System.out.println("Students with " + i + " courses according to Jayden's method: " + studentsWithNCourses[8 - i]);
 		}
 		*/
-		//sm.printStudentTables(8);
+		sm.printStudentTables(8);
 		
 		//sm.printTable();
 		
 		sm.printOneStudentTable(8);
+		
+		sm.printMilestone2();
 		
 	} // main
  

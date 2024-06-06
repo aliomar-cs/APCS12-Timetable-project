@@ -55,8 +55,6 @@ public class StudentTimetable {
 					// blocks that the course is available in. then i check to see if the student
 					// has a course
 					// in that block already, and if they don't i give them the course
-					
-					
 					if (!temp.getCourse().equals("") && temp.getNumEnrolled() < temp.getSize()) {
 						for (Map.Entry<String, ArrayList<Integer>> checkCourse : timetable.getTimetable().entrySet()) {
 							if (checkCourse.getKey().equals(temp.getCourse())) {

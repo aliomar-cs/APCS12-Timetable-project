@@ -10,7 +10,6 @@ public class Courses {
 	private int numClasses;
 	private int number; // id of the course
 	private int numEnrolled;
-	private int [] blocksEnrolled;
 	
 	public Courses() {
 		this.course = "";
@@ -36,27 +35,30 @@ public class Courses {
 		this.numEnrolled = 0;
 	} // Courses
 	
-	public int compareStudents(ArrayList<Courses> courses, ArrayList<Student> students) {		
-		int studentOverlap = Integer.MAX_VALUE;
-		int minCourse = -1;
-		for(int i = 0; i < courses.size(); i++) {
-			int temp = 0;
-			if(!courses.get(i).equals(this)) {
-				for(int j = 0; j < students.size(); j++) {
-					for(int k = 0; k < students.get(j).getCourses().size(); k++) {
-						if(students.get(j).getCourses().containsKey(this.course) && students.get(j).getCourses().containsKey(courses.get(i).getCourse())) {
-							temp++;
-						} // if
-					} // for k
-				} // for j
-				if(studentOverlap > temp) {
-					studentOverlap = temp;
-					minCourse = i;
+	public int compareStudents(Courses o, ArrayList<Student> students) {
+		int studentOverlap = 0;
+		
+		for(int i = 0; i < students.size(); i++) {
+			for(int j = 0; j < students.get(i).getCourses().size(); j++) {
+				if(students.get(i).getCourses().containsKey(this.course) && students.get(i).getCourses().containsKey(o.course)) {
+					studentOverlap++;
 				} // if
-			} // if
+			} // for j
 		} // for i
 		
-		return minCourse;
+//		for(int i = 0; i < students.size(); i++) {
+//			for(Map.Entry<String, Boolean> entry: students.get(i).getCourses().entrySet()) {
+//				for(Map.Entry<String, Boolean> entry2: students.get(i).getCourses().entrySet()) {
+//					if(entry.getKey().equals(course) && entry2.getKey().equals(o)) {
+//						if(!entry.getValue() && !entry2.getValue()) {
+//							studentOverlap++;
+//						} // if
+//					} // if
+//				} // for each
+//			} // for each
+//		} // for i
+		
+		return studentOverlap;
 	} // compareStudents
 	
 	public String getCourse() {
