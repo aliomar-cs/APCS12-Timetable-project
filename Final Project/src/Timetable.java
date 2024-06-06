@@ -127,14 +127,15 @@ public class Timetable {
 			for(int i = 0; i < entry.getValue().size(); i++) {
 				for(int j = 0; j < courses.size(); j++) {
 					if(courses.get(j).getCourse().equals(entry.getValue())) {
-						if(courses.get(j).getNumEnrolled() < ((double) courses.get(j).getSize())/2) {
-							
+						if(courses.get(j).getSectionEnrolled().get(i).intValue() < ((double) courses.get(j).getSize())/2) {
+							timetable.values().remove(i);
 						}
 					}
 				}
 			}
 		}
 	}
+	
 	public HashMap<String, ArrayList<Integer>> getTimetable() {
 		return this.timetable;
 	}

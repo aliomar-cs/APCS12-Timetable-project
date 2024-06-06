@@ -10,6 +10,10 @@ public class SystemManager {
 	private ArrayList<Courses> courses;
 	private Timetable timetable;
 
+	public Timetable getTimetable() {
+		return timetable;
+	}
+	
 	public SystemManager() throws IOException {
 		students = initStudents();
 		courses = initCourses();
@@ -158,12 +162,18 @@ public class SystemManager {
 		// Put all courses into ArrayList for printing
 		for (Map.Entry<String, ArrayList<Integer>> entry : table.entrySet()) {
 			for (int i : entry.getValue()) {
-				formattedCourses[i - 1].add(entry.getKey());
+				Courses temp = new Courses();
+				for(Courses course : courses) {
+					if(course.getCourse().equals(entry.getValue())) {
+						temp = course;
+					}
+				}
+				formattedCourses[i - 1].add(entry.getKey() + " Students enrolled: " + temp.getSectionEnrolled().get(i));
 			} // for
 		} // for
 
 		// Print header
-		System.out.printf("%-10.10s|%-10.10s|%-10.10s|%-10.10s|%-10.10s|%-10.10s|%-10.10s|%-10.10s%n", "S1 A", "S1 B",
+		System.out.printf("%-30.30s|%-30.30s|%-30.30s|%-30.30s|%-30.30s|%-30.30s|%-30.30s|%-30.30s%n", "S1 A", "S1 B",
 				"S1 C", "S1 D", "S2 A", "S2 B", "S2 C", "S2 D");
 		// %-10.10s meaning:
 		// % to start a thing
@@ -197,7 +207,7 @@ public class SystemManager {
 				} // else
 			} // for
 
-			System.out.printf("%-10.10s|%-10.10s|%-10.10s|%-10.10s|%-10.10s|%-10.10s|%-10.10s|%-10.10s%n",
+			System.out.printf("%-30.30s|%-30.30s|%-30.30s|%-30.30s|%-30.30s|%-30.30s|%-30.30s|%-30.30s%n",
 					printBlock[0], printBlock[1], printBlock[2], printBlock[3], printBlock[4], printBlock[5],
 					printBlock[6], printBlock[7]);
 

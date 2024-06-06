@@ -78,6 +78,7 @@ public class StudentTimetable {
 								if (!hasClass) {
 									this.studentTable.put(studentCourse, block);
 									temp.setNumEnrolled(temp.getNumEnrolled() + 1);
+									temp.addStudentToSection(block);
 									break;
 								} // if
 
@@ -92,7 +93,7 @@ public class StudentTimetable {
 			}
 
 		} // for
-
+		
 	} // initialize
 
 	public String toString() {

@@ -11,6 +11,7 @@ public class TestDriver {
 		
 		SystemManager sm = new SystemManager();
 		sm.initializeStudentTables();
+		sm.getTimetable().check50Percent();
 		//sm.printTable();
 		/*
 		for (int i = 8; i >= 1; i--) {
@@ -36,11 +37,11 @@ public class TestDriver {
 			System.out.println("Students with " + i + " courses according to Jayden's method: " + studentsWithNCourses[8 - i]);
 		}
 		*/
-		sm.printStudentTables(8);
+		//sm.printStudentTables(8);
 		
-		//sm.printTable();
+		sm.printTable();
 		
-		sm.printOneStudentTable(8);
+		//sm.printOneStudentTable(8);
 		
 		sm.printMilestone2();
 		

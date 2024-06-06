@@ -10,6 +10,7 @@ public class Courses {
 	private int numClasses;
 	private int number; // id of the course
 	private int numEnrolled;
+	private HashMap<Integer, Integer> sectionEnrolled;
 	
 	public Courses() {
 		this.course = "";
@@ -21,6 +22,7 @@ public class Courses {
 		this.numClasses = 0;
 		this.number = 0;
 		this.numEnrolled = 0;
+		this.sectionEnrolled = new HashMap<Integer,Integer>();
 	}
 
 	public Courses(String name, int creds, int size, int requested, int alternative, int numClasses, int number) {
@@ -33,6 +35,7 @@ public class Courses {
 		this.numClasses = numClasses;
 		this.number = number; // course number from 0 to the amount of courses - 1
 		this.numEnrolled = 0;
+		this.sectionEnrolled = new HashMap<Integer,Integer>();
 	} // Courses
 	
 	public int compareStudents(Courses o, ArrayList<Student> students) {
@@ -46,6 +49,7 @@ public class Courses {
 			} // for j
 		} // for i
 		
+		// May use in the future
 //		for(int i = 0; i < students.size(); i++) {
 //			for(Map.Entry<String, Boolean> entry: students.get(i).getCourses().entrySet()) {
 //				for(Map.Entry<String, Boolean> entry2: students.get(i).getCourses().entrySet()) {
@@ -61,6 +65,18 @@ public class Courses {
 		return studentOverlap;
 	} // compareStudents
 	
+	public HashMap<Integer, Integer> getSectionEnrolled() {
+		return sectionEnrolled;
+	}
+
+	public void addStudentToSection(int block) {
+		if(this.sectionEnrolled.containsKey(block)) {
+			this.sectionEnrolled.put(block, this.sectionEnrolled.get(block) + 1);
+		} else {
+			this.sectionEnrolled.put(block, 1);
+		} // else
+	} // addStudentToSection
+
 	public String getCourse() {
 		return course;
 	}
