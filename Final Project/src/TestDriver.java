@@ -6,10 +6,11 @@ public class TestDriver {
 
 	public static void main(String[] args) throws IOException {
 		
-		int[] studentsWithNCourses = new int[8];
+		// Explains what the SystemManager parameters are
+		boolean preMadeTable = true;
+		boolean includeAlternates = false;
 		
-		SystemManager sm = new SystemManager(true); // boolean meaning do we read a premade master table or make a new one. True for do, false for don't
-		sm.initializeStudentTables();
+		SystemManager sm = new SystemManager(preMadeTable, includeAlternates);
 		
 		System.out.println("Requested courses placed: " + sm.percentCoursesSatisfied(false) + "%");
 		System.out.println("Requested courses placed including alternates: " + sm.percentCoursesSatisfied(true) + "%");

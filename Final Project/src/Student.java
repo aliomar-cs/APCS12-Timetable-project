@@ -35,8 +35,8 @@ public class Student {
 		this.studentTable = timetable;
 	}
 	
-	public void createTable(Timetable masterTable, ArrayList<Courses> courses) {
-		studentTable.createStudentTable(masterTable, courses);
+	public void createTableForBlock(Timetable masterTable, ArrayList<Courses> courses, int block, boolean inclAlts) {
+		studentTable.createStudentTableForBlock(masterTable, courses, block, inclAlts);
 	}
 	
 	public void printStudentTable() {
@@ -46,6 +46,13 @@ public class Student {
 	
 	public boolean inCourse(String name) {
 		return studentTable.inCourse(name);
+	}
+	
+	// Returns if this student wants the given course
+	// Inclusion of alternates is determined by inclAlts, true = include and false = exclude
+	// Boolean expression is that the student must have requested the course, and either it is not an alternate or we include alternates
+	public boolean wantsCourse(String name, boolean inclAlts) {
+		return courses.containsKey(name) && (!courses.get(name) || inclAlts);
 	}
 	
 } // Student

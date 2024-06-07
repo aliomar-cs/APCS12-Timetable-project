@@ -10,25 +10,22 @@ public class SystemManager {
 	private ArrayList<Courses> courses;
 	private Timetable timetable;
 
-	public SystemManager(boolean preMadeTable) throws IOException {
+	public SystemManager(boolean preMadeTable, boolean inclAlts) throws IOException {
 		students = initStudents();
 		courses = initCourses();
 		timetable = createTable(preMadeTable);
 		initRules();
-	}
-
-	public SystemManager() throws IOException {
-		students = initStudents();
-		courses = initCourses();
-		timetable = createTable(false);
-		initRules();
+		initializeStudentTables(inclAlts);
+		
+		removeInvalidSections();
 	}
 	
-	public Student createStudent(int id, HashMap<String, Boolean> courses) {
-		return new Student(id, courses);
-	} // createStudent
+	// Constructs a SystemManager without using a premade table by default
+	public SystemManager() throws IOException {
+		this(false, false);
+	}
 
-	public Timetable createTable(boolean preMade) throws IOException {
+	private Timetable createTable(boolean preMade) throws IOException {
 		Timetable table = new Timetable(courses, students);
 		
 		if (preMade) {
@@ -42,11 +39,11 @@ public class SystemManager {
 		return table;
 	}
 
-	public void initRules() throws IOException {
+	private void initRules() throws IOException {
 		Rules.initialize();
 	}
 
-	public ArrayList<Courses> initCourses() throws IOException {
+	private ArrayList<Courses> initCourses() throws IOException {
 		ArrayList<Courses> courses = new ArrayList<Courses>();
 
 		BufferedReader in = new BufferedReader(new FileReader("src/Final Project Data/Course Information (tally).csv"));
@@ -81,7 +78,7 @@ public class SystemManager {
 		return courses;
 	} // initCourses
 
-	public ArrayList<Student> initStudents() throws IOException {
+	private ArrayList<Student> initStudents() throws IOException {
 		ArrayList<Student> students = new ArrayList<Student>();
 
 		BufferedReader in = new BufferedReader(new FileReader("src/Final Project Data/cleanedstudentrequests.csv"));
@@ -130,7 +127,7 @@ public class SystemManager {
 		HashMap<String, Boolean> tempMap = new HashMap<String, Boolean>();
 		for(int i = 0; i < tempList.size(); i++) {
 			if((!tempList.get(i).contains("Y") && !tempList.get(i).contains("N")) && i != 0) {
-				students.add(createStudent(id, tempMap));
+				students.add(new Student(id, tempMap));
 				tempMap = new HashMap<String, Boolean>();
 				id = Integer.parseInt(tempList.get(i));
 			} else if (i == 0){
@@ -139,7 +136,7 @@ public class SystemManager {
 				String [] temp = tempList.get(i).split(" ");
 				boolean isAlternative = temp[1].equals("Y");
 				tempMap.put(temp[0], isAlternative);
-				students.add(createStudent(id, tempMap));
+				students.add(new Student(id, tempMap));
 			} else {
 				String [] temp = tempList.get(i).split(" ");
 				boolean isAlternative = temp[1].equals("Y");
@@ -149,6 +146,52 @@ public class SystemManager {
 
 		return students;
 	} // initStudents
+	
+	private void initializeStudentTables(boolean inclAlts) {
+		for (int i = 0; i < 8; i++) {
+			for (int j = 0; j < students.size(); j++) {
+				students.get(j).createTableForBlock(timetable, courses, i, false);
+			} // for
+		} // for
+	} // for
+	
+	// Remove course sections that are less than half full
+	private void removeInvalidSections() {
+		ArrayList<Section>[] table = timetable.getTimetable();
+		
+		for (int i = 0; i < 8; i++) {
+			for (int j = 0; j < table[i].size(); j++) {
+				if (!table[i].get(j).isValid()) {
+					ejectStudents(table[i].get(j), i);
+					table[i].remove(j);
+				}
+			} // for
+		} // for
+	}
+	
+	// Remove this section from the timetables of all students
+	private void ejectStudents(Section sec, int block) {
+		HashMap<Section, Integer> removeTgt = new HashMap<Section, Integer>();
+		
+		for (Student i : students) {
+			
+			// Iterate through all courses this student is in
+			for (Map.Entry<Section, Integer> entry : i.getStudentTimetable().getStudentTable().entrySet()) {
+				
+				// If this section has the same name as the given section and is in the same block, mark for removal
+				// Can't remove the course here because it causes a ConcurrentModificationException
+				if (entry.getKey().getName().equals(sec.getName()) && entry.getValue() == block) {
+					removeTgt.put(entry.getKey(), entry.getValue());
+				} // if
+			} // for
+			
+			// Remove all courses marked by removeTgt
+			for (Map.Entry<Section, Integer> entry : removeTgt.entrySet()) {
+				i.getStudentTimetable().getStudentTable().remove(entry.getKey(), entry.getValue());
+			} // for
+		} // for
+		
+	}
 
 	// Prints the master timetable in tabular form
 	public void printTable() {
@@ -277,12 +320,6 @@ public class SystemManager {
 		+ n + "/8 or more " + (inclAlts ? "including alternates " : "") + ": " + satisfied);
 		return (double) satisfied / studentNum * 100;
 	} // percentStudentsSatisfied
-
-	public void initializeStudentTables() {
-		for (int i = 0; i < students.size(); i++) {
-			students.get(i).createTable(timetable, courses);
-		} // for
-	} // for
 
 	public int printStudentTables(int n) { // prints and returns number of students with n courses
 		int count = 0;
