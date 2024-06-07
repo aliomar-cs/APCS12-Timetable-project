@@ -39,24 +39,16 @@ public class Courses {
 		int studentOverlap = 0;
 		
 		for(int i = 0; i < students.size(); i++) {
-			for(int j = 0; j < students.get(i).getCourses().size(); j++) {
-				if(students.get(i).getCourses().containsKey(this.course) && students.get(i).getCourses().containsKey(o.course)) {
-					studentOverlap++;
-				} // if
-			} // for j
+			for(Map.Entry<String, Boolean> entry: students.get(i).getCourses().entrySet()) {
+				for(Map.Entry<String, Boolean> entry2: students.get(i).getCourses().entrySet()) {
+					if(entry.getKey().equals(course) && entry2.getKey().equals(course)) {
+						if(!entry.getValue() && !entry2.getValue()) {
+							studentOverlap++;
+						} // if
+					} // if
+				} // for each
+			} // for each
 		} // for i
-		
-//		for(int i = 0; i < students.size(); i++) {
-//			for(Map.Entry<String, Boolean> entry: students.get(i).getCourses().entrySet()) {
-//				for(Map.Entry<String, Boolean> entry2: students.get(i).getCourses().entrySet()) {
-//					if(entry.getKey().equals(course) && entry2.getKey().equals(o)) {
-//						if(!entry.getValue() && !entry2.getValue()) {
-//							studentOverlap++;
-//						} // if
-//					} // if
-//				} // for each
-//			} // for each
-//		} // for i
 		
 		return studentOverlap;
 	} // compareStudents
