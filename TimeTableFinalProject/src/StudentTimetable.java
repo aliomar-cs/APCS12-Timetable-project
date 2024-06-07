@@ -3,7 +3,7 @@ import java.util.Map.Entry;
 import java.io.*;
 
 public class StudentTimetable {
-	private HashMap<String, Integer> studentTable;
+	private HashMap<String, Integer> studentTable; // Courses this student is in, with what block they have it in
 	private Student student;
 	
 	public StudentTimetable(Student student) {
@@ -78,6 +78,7 @@ public class StudentTimetable {
 								if (!hasClass) {
 									this.studentTable.put(studentCourse, block);
 									temp.setNumEnrolled(temp.getNumEnrolled() + 1);
+									temp.addStudentToSection(block);
 									break;
 								} // if
 
@@ -92,7 +93,7 @@ public class StudentTimetable {
 			}
 
 		} // for
-
+		
 	} // initialize
 
 	public String toString() {
@@ -119,5 +120,10 @@ public class StudentTimetable {
 	public void setStudent(Student student) {
 		this.student = student;
 	}
-
+	
+	
+	public boolean inCourse(String name) {
+		return studentTable.containsKey(name);
+	}
+	
 } // studentTimeTable
