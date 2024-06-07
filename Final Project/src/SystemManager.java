@@ -18,6 +18,7 @@ public class SystemManager {
 		initializeStudentTables(inclAlts);
 		
 		removeInvalidSections(inclAlts);
+		fillGapsWithAlts();
 	}
 	
 	// Constructs a SystemManager without using a premade table by default
@@ -98,30 +99,6 @@ public class SystemManager {
 			} // else
 
 		} // for i
-
-		//String temp = "";
-		//for (String line : tempList) {
-		//	try {
-		//		Integer.parseInt(line);
-		//	} catch (Exception e) {
-		//		temp += line + " ";
-		//		continue;
-		//	} // catch
-		//	studentCourses.add(temp);
-		//	temp = "";
-		//} // for each
-
-//		for (int i = 1000; i <= LAST_ID; i++) {
-//			HashMap<String, Boolean> tempMap = new HashMap<String, Boolean>();
-//			for (int j = 0; j < studentCourses.size(); j++) {
-//				boolean alternative = false;
-//				if (studentCourses.get(j).contains("Y")) {
-//					alternative = true;
-//				} // if
-//				tempMap.put(studentCourses.get(j).split(" ")[0], alternative);
-//			} // for j
-//			students.add(createStudent(i, tempMap));
-//		} // for i
 		
 		int id = -1;
 		HashMap<String, Boolean> tempMap = new HashMap<String, Boolean>();
@@ -191,6 +168,21 @@ public class SystemManager {
 			for (Map.Entry<Section, Integer> entry : removeTgt.entrySet()) {
 				i.getStudentTimetable().getStudentTable().remove(entry.getKey(), entry.getValue());
 				i.createTableForBlock(timetable, courses, entry.getValue(), reassignToAlts);
+			} // for
+		} // for
+		
+	}
+	
+	// If a student doesn't have a course in a block, check if you can assign an alternate there
+	private void fillGapsWithAlts() {
+		HashMap<Section, Integer> inCourses = null;
+		
+		for (Student i : students) {
+			inCourses = i.getStudentTimetable().getStudentTable();
+			for (int j = 0; j < 8; j++) {
+				if (!inCourses.containsValue(j)) {
+					i.createTableForBlock(timetable, courses, j, true);
+				} // if
 			} // for
 		} // for
 		

@@ -10,7 +10,11 @@ public class StudentTimetable {
 	} // Timetable
 	
 	
-	// Assigns this student the least popular course they requested (INCLUDING ALTERNATES) that is available in the given block
+	// Assigns this student the least popular course they requested that is available in the given block
+	// timetable - master timetable
+	// courses - ArrayList of all courses being run
+	// block - number (0-7) of block to assign a course for this student to
+	// inclAlts - whether or not to include alternates in the search
 	public void createStudentTableForBlock(Timetable timetable, ArrayList<Courses> courses, int block, boolean inclAlts) {
 		
 		ArrayList<Section> blockTable = timetable.getTimetable()[block];
