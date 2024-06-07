@@ -8,13 +8,13 @@ public class TestDriver {
 		
 		// Explains what the SystemManager parameters are
 		boolean preMadeTable = true;
-		boolean includeAlternates = false;
+		boolean includeAlternates = true;
 		
 		SystemManager sm = new SystemManager(preMadeTable, includeAlternates);
 		
-		System.out.println("Requested courses placed: " + sm.percentCoursesSatisfied(false) + "%");
+		System.out.println("\nRequested courses placed: " + sm.percentCoursesSatisfied(false) + "%");
 		System.out.println("Requested courses placed including alternates: " + sm.percentCoursesSatisfied(true) + "%");
-		for (int i = 8; i >= 0; i--) {
+		for (int i = 8; i >= 4; i--) {
 			System.out.println(i + "/8: " + sm.percentStudentsSatisfied(i, false) + "%");
 		}
 		
@@ -24,6 +24,7 @@ public class TestDriver {
 		sm.printTable();
 		
 		sm.printWaste();
+		System.out.println();
 		
 		// sm.printOneStudentTable(1499);
 		

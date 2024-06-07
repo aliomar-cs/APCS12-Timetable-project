@@ -150,7 +150,7 @@ public class SystemManager {
 	private void initializeStudentTables(boolean inclAlts) {
 		for (int i = 0; i < 8; i++) {
 			for (int j = 0; j < students.size(); j++) {
-				students.get(j).createTableForBlock(timetable, courses, i, false);
+				students.get(j).createTableForBlock(timetable, courses, i, inclAlts);
 			} // for
 		} // for
 	} // for
@@ -162,9 +162,10 @@ public class SystemManager {
 		for (int i = 0; i < 8; i++) {
 			for (int j = 0; j < table[i].size(); j++) {
 				if (!table[i].get(j).isValid()) {
+					System.out.println(table[i].get(j).getName() + " in block " + i + " was removed for low capacity.");
 					ejectStudents(table[i].get(j), i);
 					table[i].remove(j);
-				}
+				} // if
 			} // for
 		} // for
 	}
@@ -368,13 +369,28 @@ public class SystemManager {
 		System.out.println("Wasted slots: " + waste);
 	}
 	
-	// prints all students with 8/8 requested courses
+	// prints all students with 8/8 requested (NON ALTERNATE) courses
 	public void printEights() {
+		HashMap<Section, Integer> tempTable = null;
+		boolean print = true;
 		for (Student i : students) {
-			if (i.getStudentTimetable().getStudentTable().size() == 8) {
-				System.out.println(i.getStudentTimetable());
-			}
- 		}
+			tempTable = i.getStudentTimetable().getStudentTable();
+			if (tempTable.size() == 8) {
+				for (Map.Entry<Section, Integer> entry : tempTable.entrySet()) {
+					
+					// If any one of the courses this student is in is an alternate
+					if (!i.wantsCourse(entry.getKey().getName(), false)) {
+						print = false;
+					} // if
+				} // for
+				
+				if (print) {
+					System.out.println(i.getStudentTimetable());
+				} // if
+				
+				print = true;
+			} // if
+ 		} // for
 	}
 
 } // SystemManager
