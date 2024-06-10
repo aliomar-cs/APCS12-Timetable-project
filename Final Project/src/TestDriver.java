@@ -30,7 +30,7 @@ public class TestDriver {
 		
 		// sm.printOneStudentTable(1499);
 		
-		// sm.printEights();
+		sm.printEights();
 		
 	} // main
  

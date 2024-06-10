@@ -66,7 +66,9 @@ public class StudentTimetable {
 		} // for
 		
 		for (int i = 0; i < studentTable.size(); i++) {
-			output += reverse.get(i).getName() + " | " + i + "\n";
+			if (reverse.get(i) != null) {
+				output += reverse.get(i).getName() + " | " + i + "\n";
+			} // if
 		} // for
 		
 		return output;

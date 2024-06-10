@@ -135,13 +135,14 @@ public class SystemManager {
 	// Remove course sections that are less than half full
 	private void removeInvalidSections(boolean reassignToAlts) {
 		ArrayList<Section>[] table = timetable.getTimetable();
+		Section ejectFrom = null;
 		
 		for (int i = 0; i < 8; i++) {
 			for (int j = 0; j < table[i].size(); j++) {
 				if (!table[i].get(j).isValid()) {
+					ejectFrom = table[i].remove(j);
 					System.out.println(table[i].get(j).getName() + " in block " + i + " was removed for low capacity.");
-					ejectStudents(table[i].get(j), i, reassignToAlts);
-					table[i].remove(j);
+					ejectStudents(ejectFrom, i, reassignToAlts);
 				} // if
 			} // for
 		} // for
@@ -169,6 +170,9 @@ public class SystemManager {
 				i.getStudentTimetable().getStudentTable().remove(entry.getKey(), entry.getValue());
 				i.createTableForBlock(timetable, courses, entry.getValue(), reassignToAlts);
 			} // for
+			
+			// Empty removeTgt
+			removeTgt.clear();
 		} // for
 		
 	}

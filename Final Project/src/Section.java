@@ -22,6 +22,10 @@ public class Section {
 		enrolled++;
 	}
 	
+	public void removeStudent() {
+		enrolled--;
+	}
+	
 	
 	public String getName() {
 		return name;
@@ -43,6 +47,11 @@ public class Section {
 	// Returns if this class can fit another student
 	public boolean hasSpace() {
 		return enrolled < maxCap;
+	}
+	
+	
+	public boolean equals(Section s) {
+		return name.equals(s.getName()) && enrolled == s.getEnrolled() && maxCap == s.getMax();
 	}
 	
 }
