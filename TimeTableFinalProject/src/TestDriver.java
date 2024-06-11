@@ -1,5 +1,4 @@
 import java.io.*;
-import java.util.*;
 
 public class TestDriver {
 	
@@ -7,43 +6,31 @@ public class TestDriver {
 
 	public static void main(String[] args) throws IOException {
 		
-		int[] studentsWithNCourses = new int[8];
+		// Explains what the SystemManager parameters are
+		boolean preMadeTable = false;
+		boolean includeAlternates = false;
 		
-		SystemManager sm = new SystemManager();
-		sm.initializeStudentTables();
-		sm.getTimetable().check50Percent();
-		//sm.printTable();
-		/*
-		for (int i = 8; i >= 1; i--) {
-			studentsWithNCourses[8 - i] = sm.printStudentTables(i);
-		}
-		*/
+		SystemManager sm = new SystemManager(preMadeTable, includeAlternates);
 		
-		//sm.printStudentOne();
+		System.out.println("\nRequested courses placed: " + sm.percentCoursesSatisfied(false) + "%");
+		System.out.println("Requested courses placed including alternates: " + sm.percentCoursesSatisfied(true) + "%");
 		
-		System.out.println("Requested courses placed: " + sm.percentCoursesSatisfied() + "%");
-		System.out.println("8/8: " + sm.percentStudentsSatisfied(8) + "%");
-		System.out.println("7/8 or above: " + sm.percentStudentsSatisfied(7) + "%");
-		System.out.println("6/8 or above: " + sm.percentStudentsSatisfied(6) + "%");
-		System.out.println("5/8 or above: " + sm.percentStudentsSatisfied(5) + "%");
-		System.out.println("4/8 or above: " + sm.percentStudentsSatisfied(4) + "%");
-		System.out.println("3/8 or above: " + sm.percentStudentsSatisfied(3) + "%");
-		System.out.println("2/8 or above: " + sm.percentStudentsSatisfied(2) + "%");
-		System.out.println("1/8 or above: " + sm.percentStudentsSatisfied(1) + "%");
-		System.out.println("0/8 or above: " + sm.percentStudentsSatisfied(0) + "%");
+		System.out.println("8/8: " + sm.percentStudentsSatisfied(8, false) + "%");
+		System.out.println("8/8 Including Alternates: " + sm.percentStudentsSatisfied(8, true) + "%");
 		
-		/*
-		for (int i = 8; i >= 1; i--) {
-			System.out.println("Students with " + i + " courses according to Jayden's method: " + studentsWithNCourses[8 - i]);
-		}
-		*/
-		//sm.printStudentTables(8);
+		for (int i = 7; i >= 0; i--) {
+			System.out.println(i + "/8: " + sm.percentStudentsSatisfied(i, false) + "%");
+		} // for
+		System.out.println();
 		
 		sm.printTable();
 		
-		//sm.printOneStudentTable(8);
+		sm.printWaste();
+		System.out.println();
 		
-		sm.printMilestone2();
+		// sm.printOneStudentTable(1499);
+		
+		// sm.printEights();
 		
 	} // main
  
