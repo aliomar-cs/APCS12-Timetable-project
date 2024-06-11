@@ -10,8 +10,8 @@ public class Courses {
 	private int numClasses;
 	private int number; // id of the course
 	private int numEnrolled;
-	private HashMap<Integer, Integer> sectionEnrolled;
-	
+	private ArrayList<Student> studentsWhoRequested;
+
 	public Courses() {
 		this.course = "";
 		this.credits = 0;
@@ -22,7 +22,7 @@ public class Courses {
 		this.numClasses = 0;
 		this.number = 0;
 		this.numEnrolled = 0;
-		this.sectionEnrolled = new HashMap<Integer,Integer>();
+		this.studentsWhoRequested = new ArrayList<Student>();
 	}
 
 	public Courses(String name, int creds, int size, int requested, int alternative, int numClasses, int number) {
@@ -35,20 +35,18 @@ public class Courses {
 		this.numClasses = numClasses;
 		this.number = number; // course number from 0 to the amount of courses - 1
 		this.numEnrolled = 0;
-		this.sectionEnrolled = new HashMap<Integer,Integer>();
+		this.studentsWhoRequested = new ArrayList<Student>();
 	} // Courses
-	
+
 	public int compareStudents(Courses o, ArrayList<Student> students) {
 		int studentOverlap = 0;
-		
-		for(int i = 0; i < students.size(); i++) {
-			for(int j = 0; j < students.get(i).getCourses().size(); j++) {
-				if(students.get(i).getCourses().containsKey(this.course) && students.get(i).getCourses().containsKey(o.course)) {
-					studentOverlap++;
-				} // if
-			} // for j
+
+		for (int i = 0; i < students.size(); i++) {
+			if (students.get(i).getCourses().containsKey(this.course) && students.get(i).getCourses().containsKey(o.course)) {
+				studentOverlap++;
+			} // if
 		} // for i
-		
+
 		// May use in the future
 //		for(int i = 0; i < students.size(); i++) {
 //			for(Map.Entry<String, Boolean> entry: students.get(i).getCourses().entrySet()) {
@@ -61,21 +59,19 @@ public class Courses {
 //				} // for each
 //			} // for each
 //		} // for i
-		
+
 		return studentOverlap;
 	} // compareStudents
-	
-	public HashMap<Integer, Integer> getSectionEnrolled() {
-		return sectionEnrolled;
-	}
 
-	public void addStudentToSection(int block) {
-		if(this.sectionEnrolled.containsKey(block)) {
-			this.sectionEnrolled.put(block, this.sectionEnrolled.get(block) + 1);
-		} else {
-			this.sectionEnrolled.put(block, 1);
-		} // else
-	} // addStudentToSection
+	public void initializeStudents(ArrayList<Student> students) {
+		if (this.numClasses >= 1) {
+			for (int i = 0; i < students.size(); i++) {
+				if (students.get(i).getCourses().containsKey(this.course)) {
+					this.studentsWhoRequested.add(students.get(i));
+				} // if
+			} // for
+		} // if
+	}
 
 	public String getCourse() {
 		return course;
@@ -140,19 +136,21 @@ public class Courses {
 	public void setNumber(int number) {
 		this.number = number;
 	}
-	
+
 	public int getNumEnrolled() {
 		return this.numEnrolled;
 	}
-	
+
 	public void setNumEnrolled(int num) {
 		this.numEnrolled = num;
 	}
 
 	@Override
 	public String toString() {
-		return this.course + ", worth " + this.credits + ", can fit " + this.size + " students. " + this.requested + " students have requested this course as a primary course, and " 
-				+ this.alternative + " students have requested this course as an alternative. The course number is: " + this.number + " and there will be " + this.numClasses + " blocks.";
+		return this.course + ", worth " + this.credits + ", can fit " + this.size + " students. " + this.requested
+				+ " students have requested this course as a primary course, and " + this.alternative
+				+ " students have requested this course as an alternative. The course number is: " + this.number
+				+ " and there will be " + this.numClasses + " blocks.";
 	} // toString
 
 } // Courses
