@@ -11,6 +11,8 @@ public class Courses {
 	private int number; // id of the course
 	private int numEnrolled;
 	
+	private int classesUsed; // number of sections for this course that have been assigned
+	
 	public Courses() {
 		this.course = "";
 		this.credits = 0;
@@ -124,6 +126,16 @@ public class Courses {
 	public void setNumEnrolled(int num) {
 		this.numEnrolled = num;
 	}
+	
+	
+	public boolean sectionLeft() {
+		return numClasses > classesUsed;
+	}
+	
+	public void addSection() {
+		classesUsed++;
+	}
+	
 
 	@Override
 	public String toString() {

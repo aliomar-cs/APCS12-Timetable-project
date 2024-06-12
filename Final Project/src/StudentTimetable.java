@@ -25,7 +25,7 @@ public class StudentTimetable {
 		for (Section i : blockTable) {
 			
 			// If this student wants this course, and the section has space, and the student is not already in this course
-			if (student.wantsCourse(i.getName(), inclAlts) && i.hasSpace() && !inCourse(i.getName())) {
+			if (student.canEnter(i, inclAlts)) {
 				tempPop = getSectionPopularity(i, courses);
 				
 				if (tempPop < bestPop) {

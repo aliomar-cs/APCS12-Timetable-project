@@ -55,4 +55,17 @@ public class Student {
 		return courses.containsKey(name) && (!courses.get(name) || inclAlts);
 	}
 	
+	// Returns if this student can enter this section
+	// Means this student wants this course, and the section has space, and the student is not already in this course
+	public boolean canEnter(Section s, boolean inclAlts) {
+		return wantsCourse(s.getName(), inclAlts) && s.hasSpace() && !inCourse(s.getName());
+	}
+	
+	
+	// Puts this student in this section
+	public void assignSection(Section s, int block) {
+		s.addStudent();
+		studentTable.getStudentTable().put(s, block);
+	}
+	
 } // Student

@@ -13,9 +13,12 @@ public class SystemManager {
 	public SystemManager(boolean preMadeTable, boolean inclAlts) throws IOException {
 		students = initStudents();
 		courses = initCourses();
-		timetable = createTable(preMadeTable);
+		// timetable = createTable(preMadeTable);
 		initRules();
-		initializeStudentTables(inclAlts);
+		// initializeStudentTables(inclAlts);
+		
+		timetable = new Timetable(courses, students);
+		superTablesInit();
 		
 		removeInvalidSections(inclAlts);
 		fillGapsWithAlts();
@@ -25,6 +28,86 @@ public class SystemManager {
 	public SystemManager() throws IOException {
 		this(false, false);
 	}
+	
+	
+	// Initializes both the master and student timetables at the same time such that each student has a course in each block
+	// (theoretically)
+	private void superTablesInit() {
+		
+		@SuppressWarnings("unchecked")
+		ArrayList<Courses> removable = (ArrayList<Courses>) courses.clone(); // copy of courses with references to the same objects but allows us
+																			 // to remove entries from it without affecting the courses ArrayList
+		
+		for (int block = 0; block < 8; block++) {
+			for (Student student : students) {
+				
+				// If we cannot currently assign this student a course in this block
+				if (!timetable.assignStudent(student, block)) {
+					
+					// Add the most popular course this student wants into this block
+					//----------------------------------------------------------------------
+					// Find the most popular course this student wants
+					Courses bestCourse = null;
+					String bestName = null; // name of the best course
+					int bestPop = -1; // popularity of the best course
+					for (Map.Entry<String, Boolean> entry : student.getCourses().entrySet()) {
+						
+						if (getCoursePopularity(entry.getKey()) > bestPop) {
+							bestName = entry.getKey();
+						} // if
+					} // for
+					
+					// If the student wants a course that exists in our list(?)
+					if (bestName != null) {
+						bestCourse = findCourse(bestName, removable);
+						
+						// If we still have this course
+						if (bestCourse != null) {
+							
+							// Add the selected course to both the student and master timetables
+							timetable.addCourse(bestCourse, block);
+							timetable.assignStudent(student, block);
+							
+							// Remove courses that are now out of sections
+							trimCourses(removable);
+						} // if
+					} // if
+				} // if
+			} // for
+		} // for
+		
+	}
+	
+	private int getCoursePopularity(String course) {
+		for (Courses i : courses) {
+			if (course.equals(i.getCourse())) {
+				return i.getRequested();
+			} // if
+		} // for
+		return -1; // section is not in courses
+	}
+	
+	// Returns a course, given its name and it exists in the list given (which may be a subset of the overall courses list)
+	private Courses findCourse(String name, ArrayList<Courses> list) {
+		for (Courses i : list) {
+			if (name.equals(i.getCourse())) {
+				return i;
+			} // if
+		} // for
+		return null; // section is not in courses
+	}
+	
+	// Removes courses with no sections left from the given ArrayList
+	private void trimCourses(ArrayList<Courses> removable) {
+		
+		// Iterate backwards because of ArrayList item removal
+		for (int i = removable.size() - 1; i >= 0; i--) {
+			if (!removable.get(i).sectionLeft()) {
+				removable.remove(i);
+			} // if
+		} // for
+	}
+	
 
 	private Timetable createTable(boolean preMade) throws IOException {
 		Timetable table = new Timetable(courses, students);
@@ -140,8 +223,8 @@ public class SystemManager {
 		for (int i = 0; i < 8; i++) {
 			for (int j = 0; j < table[i].size(); j++) {
 				if (!table[i].get(j).isValid()) {
-					ejectFrom = table[i].remove(j);
 					System.out.println(table[i].get(j).getName() + " in block " + i + " was removed for low capacity.");
+					ejectFrom = table[i].remove(j);
 					ejectStudents(ejectFrom, i, reassignToAlts);
 				} // if
 			} // for

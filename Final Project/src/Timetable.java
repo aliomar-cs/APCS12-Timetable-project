@@ -122,6 +122,35 @@ public class Timetable {
 		
 		return used < max;
 	}
+	
+	
+	// Assigns this student a course in this block if possible
+	public boolean assignStudent(Student s, int block) {
+		
+		// Is there already a course in this block that the student wants?
+		// If so, give it to them.
+		for (Section i : timetable[block]) {
+			if (s.getCourses().containsKey(i.getName()) && i.isValid()) {
+				s.assignSection(i, block);
+				return true;
+			} // if
+		} // for
+		
+		return false;
+	}
+	
+	// Adds a section of course to the master timetable in this block if possible
+	// Returns true on success, returns false if that course was out of sections
+	public boolean addCourse(Courses c, int block) {
+		if (c.sectionLeft()) {
+			c.addSection();
+			timetable[block].add(new Section(c.getCourse(), c.getSize()));
+			return true;
+		} // if
+		
+		return false;
+	}
+	
 
 	public ArrayList<Section>[] getTimetable() {
 		return timetable;
