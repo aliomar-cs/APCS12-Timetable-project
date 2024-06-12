@@ -72,6 +72,24 @@ public class Timetable {
 		Courses currentClass = null;
 		Courses maxOverlapClass = null;
 		
+		for(int i = 0; i < rules.getFirstSemester().size(); i++) {
+			timetable[currentBlock].add(new Section(rules.getFirstSemester().get(i).getCourse(), rules.getFirstSemester().get(i).getSize()));
+			removable.remove(rules.getFirstSemester().get(i));
+			currentBlock = (currentBlock + 1) % 4;
+		} // for
+		
+		currentBlock = 4;
+		for(int i = 0; i < rules.getSecondSemester().size(); i++) {
+			timetable[currentBlock].add(new Section(rules.getSecondSemester().get(i).getCourse(), rules.getSecondSemester().get(i).getSize()));
+			removable.remove(rules.getSecondSemester().get(i));
+			currentBlock++;
+			
+			if(currentBlock == 8) {
+				currentBlock = 4;
+			} // if
+		} // for
+		
+		currentBlock = 0;
 		// Get a random course on start and add it
 		randTemp = (int)(Math.random() * removable.size());
 		currentClass = removable.get(randTemp);
