@@ -7,6 +7,7 @@ public class Rules {
 	private static ArrayList<Courses> firstSemester = new ArrayList<Courses>();
 	private static ArrayList<Courses> secondSemester = new ArrayList<Courses>();
 	private static ArrayList<Courses> courses = new ArrayList<Courses>();
+	private static ArrayList<Courses> linearCourses = new ArrayList<Courses>();
 	
 	public Rules(ArrayList<Courses> courses) throws IOException {
 		this.courses = courses;
@@ -121,8 +122,6 @@ public class Rules {
 			before = false;
 			String[] temp = rules.get(i).split(" ");
 			for (int j = 0; j < temp.length; j++) {
-				
-				System.out.println(temp[j] + " " + j);
 				if(temp[j].equals("before")) {
 					before = true;
 					continue;
@@ -138,19 +137,33 @@ public class Rules {
 			} // for j
 		} // for i
 		
+		// LINEAR COURSES
+		
 		for(int i = 0; i < courses.size(); i++) {
-			System.out.println(courses.get(i).getCourse());
-		}
+			if(courses.get(i).getCourse().contains("-L")) {
+				linearCourses.add(courses.get(i));
+			} // if
+		} // for
 		
-		System.out.println("semester one");
-		for(Courses course : firstSemester) {
-			System.out.println(course.getCourse());
-		}
+//		System.out.println("/n Linear Courses /n");
+//		for(int i = 0; i < linearCourses.size(); i++) {
+//			System.out.println(linearCourses.get(i).getCourse());
+//		}
 		
-		System.out.println("\nsemester two");
-		for(Courses course : secondSemester) {
-			//System.out.println(course.getCourse());
-		}
+		
+//		for(int i = 0; i < courses.size(); i++) {
+//			System.out.println(courses.get(i).getCourse());
+//		}
+//		
+//		System.out.println("semester one");
+//		for(Courses course : firstSemester) {
+//			System.out.println(course.getCourse());
+//		}
+//		
+//		System.out.println("\nsemester two");
+//		for(Courses course : secondSemester) {
+//			//System.out.println(course.getCourse());
+//		}
 
 
 	} // initialize
