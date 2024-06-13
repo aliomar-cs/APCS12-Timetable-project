@@ -15,11 +15,11 @@ public class TestDriver {
 		System.out.println("\nRequested courses placed: " + sm.percentCoursesSatisfied(false) + "%");
 		System.out.println("Requested courses placed including alternates: " + sm.percentCoursesSatisfied(true) + "%");
 		
-		System.out.println("8/8: " + sm.percentStudentsSatisfied(8, false) + "%");
-		System.out.println("8/8 Including Alternates: " + sm.percentStudentsSatisfied(8, true) + "%");
+		System.out.println("8/8: " + sm.percentStudentsSatisfied(8, false, true) + "%");
+		System.out.println("8/8 Including Alternates: " + sm.percentStudentsSatisfied(8, true, true) + "%");
 		
 		for (int i = 7; i >= 0; i--) {
-			System.out.println(i + "/8: " + sm.percentStudentsSatisfied(i, false) + "%");
+			System.out.println(i + "/8: " + sm.percentStudentsSatisfied(i, false, true) + "%");
 		} // for
 		System.out.println();
 		
@@ -30,7 +30,7 @@ public class TestDriver {
 		
 		// sm.printOneStudentTable(1499);
 		
-		sm.printEights();
+		// sm.printEights();
 		
 	} // main
  

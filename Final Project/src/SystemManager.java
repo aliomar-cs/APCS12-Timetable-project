@@ -13,15 +13,12 @@ public class SystemManager {
 	public SystemManager(boolean preMadeTable, boolean inclAlts) throws IOException {
 		students = initStudents();
 		courses = initCourses();
-		// timetable = createTable(preMadeTable);
+		timetable = createTable(preMadeTable);
 		initRules();
-		// initializeStudentTables(inclAlts);
+		initializeStudentTables(inclAlts);
 		
-		timetable = new Timetable(courses, students);
-		superTablesInit();
-		
-		removeInvalidSections(inclAlts);
-		fillGapsWithAlts();
+		// timetable = new Timetable(courses, students);
+		// badTablesInit();
 	}
 	
 	// Constructs a SystemManager without using a premade table by default
@@ -32,7 +29,7 @@ public class SystemManager {
 	
 	// Initializes both the master and student timetables at the same time such that each student has a course in each block
 	// (theoretically)
-	private void superTablesInit() {
+	private void badTablesInit() {
 		
 		@SuppressWarnings("unchecked")
 		ArrayList<Courses> removable = (ArrayList<Courses>) courses.clone(); // copy of courses with references to the same objects but allows us
@@ -41,8 +38,8 @@ public class SystemManager {
 		for (int block = 0; block < 8; block++) {
 			for (Student student : students) {
 				
-				// If we cannot currently assign this student a course in this block
-				if (!timetable.assignStudent(student, block)) {
+				// If we cannot currently assign this student a course in this block and we are still under the limit for number of sections in this block
+				if (!timetable.assignStudent(student, block) && timetable.getTimetable()[block].size() < 10) {
 					
 					// Add the most popular course this student wants into this block
 					//----------------------------------------------------------------------
@@ -57,7 +54,7 @@ public class SystemManager {
 						} // if
 					} // for
 					
-					// If the student wants a course that exists in our list(?)
+					// If this student wants a course that has any popularity at all????
 					if (bestName != null) {
 						bestCourse = findCourse(bestName, removable);
 						
@@ -80,6 +77,7 @@ public class SystemManager {
 	
 	private int getCoursePopularity(String course) {
 		for (Courses i : courses) {
+			
 			if (course.equals(i.getCourse())) {
 				return i.getRequested();
 			} // if
@@ -208,22 +206,114 @@ public class SystemManager {
 	} // initStudents
 	
 	private void initializeStudentTables(boolean inclAlts) {
-		for (int i = 0; i < 8; i++) {
-			for (int j = 0; j < students.size(); j++) {
-				students.get(j).createTableForBlock(timetable, courses, i, inclAlts);
+		
+		double bestEights = -1; // Best % of students with 8/8 courses including alternates
+		double tempEights = 0;
+		double netChange = 0;
+		Section swapSection = null;
+		int tempSwapIndex = -1; // Original index of swapSection
+		int swapBlockFrom = 0;
+		int swapBlockTo = 0;
+		ArrayList<Section>[] table = null;
+		
+		long lastTime = 0; // The last time the metric improved
+		
+		do {
+			
+			// Assigns all students to sections
+			for (int i = 0; i < 8; i++) {
+				for (int j = 0; j < students.size(); j++) {
+					students.get(j).createTableForBlock(timetable, courses, i, inclAlts);
+				} // for
 			} // for
-		} // for
-	} // for
+			
+			// Save old timetable
+			table = (ArrayList<Section>[]) new ArrayList[8];
+			for (int i = 0; i < 8; i++) {
+				table[i] = (ArrayList<Section>) timetable.getTimetable()[i].clone(); // Clone ArrayList so section references are the same but not array refs
+			} // for
+			
+			removeInvalidSections(inclAlts, false);
+			fillGapsWithAlts();
+			
+			
+			// Get metrics
+			tempEights = percentStudentsSatisfied(8, true, false);
+			
+			// Revert removal
+			timetable.setTimetable(table);
+			
+			if (tempEights > bestEights) {
+				
+				// Only print every full percent change
+				netChange += tempEights - bestEights;
+				if (netChange >= 1) {
+					System.out.println("Improved from " + bestEights + "% to " + tempEights + "% 8/8 with alts");
+					netChange = 0;
+				} // if
+				
+				lastTime = System.currentTimeMillis();
+				
+				bestEights = tempEights;
+				if (bestEights > 50) {
+					break;
+				} // if
+				
+			} else if (tempSwapIndex != -1) { // if this isn't the first run through
+				
+				// Undo swap
+				swapSection = table[swapBlockTo].remove(table[swapBlockTo].size() - 1); // swapped item will always be at the end of the list
+				table[swapBlockFrom].add(swapSection);
+			} // else
+			
+			
+			// Break if it's been too long since the last improvement (30s)
+			if (System.currentTimeMillis() - lastTime > 30000) {
+				break;
+			} // if
+			
+			
+			// Pick swap move
+			table = timetable.getTimetable();
+			swapBlockFrom = (int)(Math.random()*8);
+			do {
+				swapBlockTo = (int)(Math.random() * 8);
+			} while (swapBlockFrom == swapBlockTo);
+			
+			tempSwapIndex = (int)(Math.random() * table[swapBlockFrom].size());
+			swapSection = table[swapBlockFrom].remove(tempSwapIndex);
+			table[swapBlockTo].add(swapSection);
+			
+			// Clear all courses capacities
+			for (ArrayList<Section> i : table) {
+				for (Section j : i) {
+					j.reset();
+				} // for
+			} // for
+			
+			// Clear all student tables
+			for (Student i : students) {
+				i.getStudentTimetable().getStudentTable().clear();
+			} // for
+		} while(true);
+		
+		// Final remove
+		removeInvalidSections(inclAlts, true);
+		fillGapsWithAlts();
+	}
 	
 	// Remove course sections that are less than half full
-	private void removeInvalidSections(boolean reassignToAlts) {
+	private void removeInvalidSections(boolean reassignToAlts, boolean print) {
 		ArrayList<Section>[] table = timetable.getTimetable();
 		Section ejectFrom = null;
 		
 		for (int i = 0; i < 8; i++) {
 			for (int j = 0; j < table[i].size(); j++) {
 				if (!table[i].get(j).isValid()) {
-					System.out.println(table[i].get(j).getName() + " in block " + i + " was removed for low capacity.");
+					
+					if (print) {
+						System.out.println(table[i].get(j).getName() + " in block " + i + " was removed for low capacity.");
+					} // if
 					ejectFrom = table[i].remove(j);
 					ejectStudents(ejectFrom, i, reassignToAlts);
 				} // if
@@ -357,7 +447,7 @@ public class SystemManager {
 	// n = minimum number of requested courses a student must get to be considered
 	// satisfied.
 	// Precondition: 0 <= n <= 8
-	public double percentStudentsSatisfied(int n, boolean inclAlts) {
+	public double percentStudentsSatisfied(int n, boolean inclAlts, boolean print) {
 		int studentNum = 0; // number of students
 		int satisfied = 0; // number of students satisfied
 
@@ -397,9 +487,13 @@ public class SystemManager {
 				satisfied++;
 			} // if
 		} // for
-		System.out.println("\nTotal Students: " + students.size() + "\tStudents with 8 or more requests"
-		+ (inclAlts ? " including alternates " : "") + ": " + studentNum + "\tStudents with "
-		+ n + "/8 or more " + (inclAlts ? "including alternates " : "") + ": " + satisfied);
+		
+		if (print) {
+			System.out.println("\nTotal Students: " + students.size() + "\tStudents with 8 or more requests"
+			+ (inclAlts ? " including alternates " : "") + ": " + studentNum + "\tStudents with "
+			+ n + "/8 or more " + (inclAlts ? "including alternates " : "") + ": " + satisfied);
+		} // if
+		
 		return (double) satisfied / studentNum * 100;
 	} // percentStudentsSatisfied
 

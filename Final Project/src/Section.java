@@ -54,4 +54,8 @@ public class Section {
 		return name.equals(s.getName()) && enrolled == s.getEnrolled() && maxCap == s.getMax();
 	}
 	
+	public void reset() {
+		enrolled = 0;
+	}
+	
 }

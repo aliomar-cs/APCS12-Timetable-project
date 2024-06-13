@@ -130,7 +130,7 @@ public class Timetable {
 		// Is there already a course in this block that the student wants?
 		// If so, give it to them.
 		for (Section i : timetable[block]) {
-			if (s.getCourses().containsKey(i.getName()) && i.isValid()) {
+			if (s.getCourses().containsKey(i.getName()) && i.hasSpace() && s.canEnter(i, true)) {
 				s.assignSection(i, block);
 				return true;
 			} // if
@@ -154,6 +154,10 @@ public class Timetable {
 
 	public ArrayList<Section>[] getTimetable() {
 		return timetable;
+	}
+	
+	public void setTimetable(ArrayList<Section>[] table) {
+		timetable = table;
 	}
 
 	public String toString() {
