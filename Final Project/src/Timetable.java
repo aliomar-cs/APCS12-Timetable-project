@@ -1,156 +1,166 @@
-import java.io.*;
-import java.util.*;
+import java.io.FileReader;
+import java.io.IOException;
+import java.util.ArrayList;
+import java.io.BufferedReader;
+
 public class Timetable {
-	private HashMap<String, ArrayList<Integer>> timetable;
+	private ArrayList<Section>[] timetable;
 	private ArrayList<Courses> courses;
 	private ArrayList<Student> students;
+
+	@SuppressWarnings("unchecked")
 	public Timetable(ArrayList<Courses> courses, ArrayList<Student> students) {
 		this.courses = courses;
-		this.timetable = new HashMap<String, ArrayList<Integer>>();
 		this.students = students;
+		this.timetable = (ArrayList<Section>[]) new ArrayList[8];
+		for (int i = 0; i < 8; i++) {
+			timetable[i] = new ArrayList<Section>();
+		}
 	} // Timetable
+
 	public void initializePreMade() throws IOException {
+
 		// ------------------------------------------------------------------------
 		// this is where the csv or txt file with the timetable we already made
 		// will be read in and saved in the timetable hashmap in order to
 		// improve efficiency
 		// ------------------------------------------------------------------------
+
 		BufferedReader in = new BufferedReader(new FileReader("src/Final Project Data/masterTable.csv"));
 		String[] lines = in.lines().toArray(String[]::new);
+
 		for (int i = 0; i < lines.length; i++) {
 			String[] temp = lines[i].split(", ");
-			timetable.put(temp[0], new ArrayList<Integer>());
 			for (int j = 1; j < temp.length; j++) {
-				timetable.get(temp[0]).add(Integer.parseInt(temp[j]));
+				String[] temp2 = temp[j].split(" ~");
+				timetable[Integer.parseInt(temp[0])].add(new Section(temp2[0], Integer.parseInt(temp2[1])));
 			} // for
 		} // for i
+
 	} // initializePreMade
+
 	public void initialize() throws IOException {
-		Rules rules = new Rules();
-		ArrayList<Courses> coursesClone = (ArrayList<Courses>) courses.clone();
-//		for (int i = 0; i < 8; i++) {
-//			ArrayList<Integer> blocks = new ArrayList<Integer>();
-//			blocks.add(i + 1);
-//			timetable.put(courses.get(i).getCourse(), blocks);
-//		} // for i
-		int currentBlock = 1;
-		for (int i = coursesClone.size() - 1; i >= 0; i--) {
-			int minValue = Integer.MAX_VALUE;
-			int minCourse = -1;
-			if (coursesClone.get(i).getSize() == 1) {
-				i = coursesClone.size() - 1;
-				System.out.println("here");
-				// Fix MinCourse algorithm
-				// Make clone of courses array
-				for (int j = 1; j < coursesClone.size(); j++) {
-					if (minValue > coursesClone.get(0).compareStudents(coursesClone.get(j), students)) {
-						minValue = coursesClone.get(0).compareStudents(coursesClone.get(j), students);
-						minCourse = j;
+		Rules rules = new Rules(courses);
+
+		@SuppressWarnings("unchecked")
+		ArrayList<Courses> removable = (ArrayList<Courses>) courses.clone(); // copy of courses with references to the
+																				// same objects but allows us
+																				// to remove entries from it without
+																				// affecting the courses ArrayList
+
+		int mostClasses = 0;
+
+		while (removable.size() != 0) {
+			int currentBlock = (int) (Math.random() * 7); // random block between 0 and 7
+
+			Courses currentClass = removable.get((int) (Math.random() * (removable.size()))); // random course in
+																									// the removable
+																									// courses array
+																									// list
+			ArrayList<Integer> checkedBlocks = new ArrayList<Integer>();
+
+			checkedBlocks.add(currentBlock);
+
+			// check this later it could be wrong
+			while (timetable[currentBlock].size() + 1 > mostClasses) {
+				currentBlock = (int) (Math.random() * 8);
+
+				if (!checkedBlocks.contains(currentBlock)) {
+					checkedBlocks.add(currentBlock);
+				} // if
+
+				if (checkedBlocks.size() >= 8) {
+					break;
+				} // if
+				//System.out.println(currentBlock);
+			} // while
+
+			for (int i = 0; i < rules.getFirstSemester().size(); i++) {
+				if (currentClass.getCourse().equals(rules.getFirstSemester().get(i).getCourse())) {
+					if (currentBlock > 3) {
+						currentBlock -= 4;
+						break;
 					} // if
-				} // for j
-				
-				if (coursesClone.get(i).getNumClasses() > 1) {
-					ArrayList<Integer> blocks = new ArrayList<Integer>();
-					int temp = currentBlock;
-					for (int k = 1; k <= coursesClone.get(i).getNumClasses(); k++) {
-						if (k == 1) {
-							blocks.add(temp);
-							if (temp > 4) {
-								temp = temp - 4;
-							} else {
-								temp = temp + 4;
-							} // else
-						} // if
-						if (k > 1) {
-							blocks.add(temp);
-							temp = (int) (Math.random() * 8) + 1;
-						} // if
-					} // for
-					timetable.put(coursesClone.get(i).getCourse(), blocks);
-					timetable.put(coursesClone.get(minCourse).getCourse(), blocks);
+				} // if
+			} // for
+
+			for (int i = 0; i < rules.getSecondSemester().size(); i++) {
+				if (currentClass.getCourse().equals(rules.getSecondSemester().get(i).getCourse())) {
+					if (currentBlock <= 3) {
+						currentBlock += 4;
+						break;
+					} // if
+				} // if
+			} // for
+
+			timetable[currentBlock].add(new Section(currentClass.getCourse(), currentClass.getSize()));
+			
+			if(currentClass.getCourse().contains("-L")) {
+				if(currentBlock > 3) {
+					
+					timetable[currentBlock - 4].add(new Section(currentClass.getCourse(), currentClass.getSize()));
 				} else {
-					ArrayList<Integer> blocks = new ArrayList<Integer>();
-					blocks.add(currentBlock);
-					timetable.put(coursesClone.get(i).getCourse(), blocks);
-					timetable.put(coursesClone.get(minCourse).getCourse(), blocks);
+					System.out.println(currentClass.getCourse());
+					timetable[currentBlock + 4].add(new Section(currentClass.getCourse(), currentClass.getSize()));
 				} // else
-				
-				coursesClone.remove(i);
-				coursesClone.remove(minCourse);
-				
-			} else {
-				
-				if (coursesClone.get(i).getNumClasses() > 1) {
-					ArrayList<Integer> blocks = new ArrayList<Integer>();
-					int temp = currentBlock;
-					for (int k = 1; k <= coursesClone.get(i).getNumClasses(); k++) {
-						if (k == 1) {
-							blocks.add(temp);
-							if (temp > 4) {
-								temp = temp - 4;
-							} else {
-								temp = temp + 4;
-							} // else
-						} // if
-						if (k > 1) {
-							blocks.add(temp);
-							temp = (int) (Math.random() * 8) + 1;
-						} // if
-					} // for
-					timetable.put(coursesClone.get(i).getCourse(), blocks);
-				} else {
-					ArrayList<Integer> blocks = new ArrayList<Integer>();
-					blocks.add(currentBlock);
-					timetable.put(coursesClone.get(i).getCourse(), blocks);
-				} // else
-				
-				coursesClone.remove(i);
-				
-			} // else
-			currentBlock++;
-			if (currentBlock == 9) {
-				currentBlock = 1;
 			} // if
-		} // i
-		// assign alternate courses to blocks that null meaning that no main courses was
-		// assigned
-		for (int i = 0; i < students.size(); i++) {
-			for (int j = 0; j < students.get(i).getStudentTimetable().getStudentTable().size(); j++) {
-				if (students.get(i).getStudentTimetable().getStudentTable() == null) {
-				}
-			} // for j
-		} // for i
-	} // initialize
-	
-	public void check50Percent() {
-		for(Map.Entry<String, ArrayList<Integer>> entry : this.timetable.entrySet()) {
-			for(int i = 0; i < entry.getValue().size(); i++) {
-				for(int j = 0; j < courses.size(); j++) {
-					if(courses.get(j).getCourse().equals(entry.getValue())) {
-						if(courses.get(j).getSectionEnrolled().get(i).intValue() < ((double) courses.get(j).getSize())/2) {
-							timetable.values().remove(i);
-						}
-					}
+
+			if (timetable[currentBlock].size() > mostClasses) {
+				mostClasses = timetable[currentBlock].size();
+			} // if
+			
+			int index = -1;
+			for(int i = 0; i < removable.size(); i++) {
+				if(currentClass.getCourse().equals(removable.get(i).getCourse())) {
+					index = i;
 				}
 			}
-		}
+			
+			removable.get(index).setNumClasses(currentClass.getNumClasses() - 1);
+			
+			if(removable.get(index).getNumClasses() <= 0) {
+				removable.remove(index);
+			} // if
+			
+			//System.out.println("here");
+
+		} // while
+
+	} // initialize
+
+	// Returns whether or not this course has a section left to assign
+	// name - name of the course
+	// max - number of sections allocated to this course
+	private boolean sectionLeft(String name, int max) {
+		int used = 0; // sections used
+
+		for (ArrayList<Section> i : timetable) {
+			for (Section j : i) {
+				if (j.getName().equals(name)) {
+					used++;
+				} // if
+			} // for
+		} // for
+
+		return used < max;
 	}
-	
-	public HashMap<String, ArrayList<Integer>> getTimetable() {
-		return this.timetable;
+
+	public ArrayList<Section>[] getTimetable() {
+		return timetable;
 	}
+
 	public String toString() {
 		String output = "";
-		int count = 1;
-		for (Map.Entry<String, ArrayList<Integer>> entry : timetable.entrySet()) {
-			String blocks = "";
-			for (int block : entry.getValue()) {
-				blocks += block + ", ";
+
+		for (int i = 0; i < 8; i++) {
+			String secs = "";
+			for (Section sec : timetable[i]) {
+				secs += sec.getName() + " ~" + sec.getMax() + ", ";
 			} // for
-			output += entry.getKey() + ", " + blocks.substring(0, blocks.length() - 2) + "\n";
-			count++;
+			output += i + ", " + secs.substring(0, secs.length() - 2) + "\n";
 		} // for
+
 		return output;
 	} // toString
-} // Timetable
 
+} // Timetable
