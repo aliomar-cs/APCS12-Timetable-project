@@ -128,6 +128,15 @@ public class Timetable {
 		} // while
 		// */
 		
+		for(int i = 0; i < timetable.length; i++) {
+			for(int j = 0; j < timetable[i].size(); j++) {
+				if(timetable[i].get(j).getName().contains("-L") && i < 4) {
+					timetable[i+4].add(timetable[i].get(j));
+				} // if
+			} // for
+		} // for
+		
+		
 	} // initialize
 	
 	// Returns whether or not this course has a section left to assign

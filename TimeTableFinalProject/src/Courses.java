@@ -7,7 +7,7 @@ public class Courses {
 	private int requested;
 	private int alternative;
 	private int total; // amount of people requesting as alternative and a primary
-	private int numClasses;
+	private int numClasses; // num of sections
 	private int number; // id of the course
 	private int numEnrolled;
 	private ArrayList<Student> studentsWhoRequested;
