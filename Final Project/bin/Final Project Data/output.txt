@@ -1,13 +1,13 @@
-20.02551020408163
+24.362244897959183
 
-Requested courses placed: 75.2621412803532%
-Requested courses placed including alternates: 64.56204798530594%
-8/8: 20.02551020408163%
-8/8 Including Alternates: 24.937965260545905%
-7/8: 53.06122448979592%
-6/8: 82.2704081632653%
-5/8: 95.91836734693877%
-4/8: 99.74489795918367%
+Requested courses placed: 78.35264900662253%
+Requested courses placed including alternates: 66.51360348984043%
+8/8: 24.362244897959183%
+8/8 Including Alternates: 27.04714640198511%
+7/8: 63.9030612244898%
+6/8: 88.5204081632653%
+5/8: 98.46938775510205%
+4/8: 99.87244897959184%
 3/8: 100.0%
 2/8: 100.0%
 1/8: 100.0%
@@ -15,46 +15,45 @@ Requested courses placed including alternates: 64.56204798530594%
 
 S1 A                     |S1 B                     |S1 C                     |S1 D                     |S2 A                     |S2 B                     |S2 C                     |S2 D                     
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-MSS--09C--  Students: 24 |MDNCM10--L  Students: 10 |YPR--0BX--  Students: 12 |MGMT-12L--  Students: 20 |AELC-12---  Students: 19 |MENST12C--  Students: 15 |MCLE-10--L  Students: 5  |MEN--09---  Students: 24 
-MWBDV10IT-  Students: 23 |MEVSC12C--  Students: 23 |YED--2CX--  Students: 11 |MWWK-12---  Students: 18 |XLDCB09S-L  Students: 1  |MSJ--12---  Students: 23 |YED--1EX-L  Students: 0  |YCPA-0AX-L  Students: 4  
-MVAST11---  Students: 23 |MADFS09---  Students: 1  |MIMJB11--L  Students: 7  |MFMP-10C--  Students: 29 |MADGE09D--  Students: 24 |MDNCM10--L  Students: 2  |MWWK-11---  Students: 12 |MPHE-09--L  Students: 29 
-MVAPH12---  Students: 10 |YED--2FX-L  Students: 24 |MIDS-0C---  Students: 15 |MPHE-09--L  Students: 12 |MACLV11---  Students: 29 |YED--2FX-L  Students: 10 |MFMP-10H--  Students: 21 |MLFSC11---  Students: 23 
-XLDCB09M--  Students: 21 |MSC--10C--  Students: 23 |MSC--09C--  Students: 13 |MDNC-12--L  Students: 9  |MWH--12---  Students: 24 |MTAUT12---  Students: 21 |MPGEO12---  Students: 23 |MMAP-11---  Students: 29 
-XSIEP2C---  Students: 1  |MMUCC10--L  Students: 6  |MPHE-09B--  Students: 29 |MADIT09---  Students: 14 |MEFWR10---  Students: 24 |MSS--10C--  Students: 24 |MWPM-10---  Students: 18 |MLFSC11---  Students: 16 
-MPREC1      Students: 0  |MPHED10--L  Students: 29 |XBA--09B-L  Students: 3  |MACLV12---  Students: 22 |MSPLG11---  Students: 17 |MEVSC11---  Students: 20 |YCPA-1AX-L  Students: 12 |MSPLG10--L  Students: 8  
-MPHED10G--  Students: 29 |MEN--09E--  Students: 17 |XSIEP2H---  Students: 1  |MMA--09H--  Students: 21 |MWWK-10---  Students: 21 |XSIEP2A---  Students: 1  |MMA--09---  Students: 29 |MCMPS10C--  Students: 24 
-YPA--1CX--  Students: 17 |MACLV11G--  Students: 14 |MWEX-2A--L  Students: 5  |MSPLG10--L  Students: 24 |YPSYC1AX--  Students: 15 |MPHE-09---  Students: 17 |MWPM-11---  Students: 18 |MENFP12---  Students: 24 
-MTROB11---  Students: 10 |MDNC-09M-L  Students: 8  |MLTST11C--  Students: 24 |MTAUT11---  Students: 18 |MPH--11---  Students: 23 |MEVSC11---  Students: 0  |MFOOD11---  Students: 9  |MCALC12---  Students: 16 
-YLRA-1AX-L  Students: 13 |MSP--09---  Students: 29 |MTPOW10---  Students: 17 |MADD-09---  Students: 18 |MPH--12---  Students: 20 |MDNC-09M-L  Students: 0  |YLAW-2CX--  Students: 24 |MAE--09---  Students: 29 
-YCPA-1AXE-  Students: 14 |MSS--09---  Students: 24 |MTDRF11---  Students: 23 |APHM-12---  Students: 18 |MINST12---  Students: 24 |MFOM-11---  Students: 21 |ACAL-12---  Students: 29 |MPH--12---  Students: 16 
-MAC--11---  Students: 29 |MAC--11---  Students: 23 |XLEAD09---  Students: 14 |MMEDD10---  Students: 24 |MPH--11---  Students: 23 |MPH--12---  Students: 21 |MVAST12---  Students: 19 |MCMPR12W--  Students: 6  
-ASTA-12---  Students: 29 |MTROB11--L  Students: 7  |YED--2DX-L  Students: 17 |MLTST11C--  Students: 15 |MTEAD12---  Students: 4  |MDMD-12D--  Students: 16 |MDNCN12---  Students: 7  |MVAPH10---  Students: 24 
-MDNC-09H--  Students: 11 |MEPSS11---  Students: 24 |MCMPS10C--  Students: 12 |MADER09---  Students: 21 |MENST12---  Students: 24 |MENT-12---  Students: 23 |MPHE-09B--  Students: 16 |MMEDD11---  Students: 14 
-YMIS-1DD--  Students: 8  |MINST12C--  Students: 24 |MSS--10---  Students: 24 |MDNCM12--L  Students: 0  |MMUOR11S-L  Students: 0  |MTROB11--L  Students: 0  |XBA--09G--  Students: 27 |MTDRF10---  Students: 19 
-MVAPH11---  Students: 16 |MSS--09---  Students: 8  |YED--0BX-L  Students: 7  |MEN--09C--  Students: 20 |MCTWR11---  Students: 24 |MCMPS10---  Students: 24 |MFR--12---  Students: 29 |YED--1DX--  Students: 10 
-MSS--10---  Students: 24 |MPHED10B--  Students: 29 |MLTST12---  Students: 12 |MTEAR10---  Students: 22 |MPHED10G--  Students: 21 |MFMP-10---  Students: 29 |MSS--10---  Students: 24 |MPH--11---  Students: 23 
-MADEM10---  Students: 29 |MFOOD10---  Students: 23 |YLAW-2CX--  Students: 24 |MPREC1      Students: 0  |MMACS12---  Students: 24 |MEN--09---  Students: 24 |MINST12---  Students: 16 |MDNC-10--L  Students: 7  
-MMUCB10--L  Students: 24 |MADIT09---  Students: 24 |MATPH12D--  Students: 18 |MPHED10B--  Students: 20 |MATPH12---  Students: 23 |MODED11---  Students: 12 |MCMPS11---  Students: 24 |MSP--10---  Students: 20 
-MCLE-10---  Students: 29 |MMA--09C--  Students: 29 |MMUOR10S-L  Students: 11 |MADEM10---  Students: 16 |MCMPR11W--  Students: 24 |MEN--09---  Students: 24 |MWH--12---  Students: 15 |MFR--11---  Students: 29 
-MENFP12--Y  Students: 22 |MPHED10---  Students: 23 |MDNC-11--L  Students: 14 |MEPSS11---  Students: 24 |MSP--10---  Students: 29 |MPREC12H--  Students: 18 |MFOOD12---  Students: 15 |MCTWR11---  Students: 23 
-MTDRF10---  Students: 24 |MSS--10---  Students: 24 |MSS--10---  Students: 24 |MSS--10---  Students: 24 |YCPA-2AX-L  Students: 13 |MEN--09---  Students: 24 |MCMCL12---  Students: 21 |MCMPS10---  Students: 11 
-YED--1DX-L  Students: 3  |MSS--10---  Students: 24 |YPSYC1AX--  Students: 24 |MFOOD11---  Students: 23 |MEFWR10---  Students: 24 |MSP--11---  Students: 22 |MDNC-11--L  Students: 0  |MMA--09---  Students: 25 
-MDRM-10---  Students: 24 |MCLE-10---  Students: 29 |MFR--09---  Students: 29 |MTEAR10--L  Students: 14 |MMACS11---  Students: 24 |MLFSC11---  Students: 23 |MPREC11---  Students: 29 |YLAW-2CX--  Students: 21 
-MFOOD12---  Students: 23 |                         |MFOOD11---  Students: 23 |MIMJB12--L  Students: 12 |MSS--09C--  Students: 14 |MPREC11H--  Students: 29 |MFMP-10---  Students: 29 |MCH--11---  Students: 23 
-MSC--09---  Students: 23 |                         |MIMCB11--L  Students: 4  |MADW-09---  Students: 18 |MSC--09---  Students: 23 |MCTWR11---  Students: 14 |MSS--09---  Students: 24 |MTEAR10--L  Students: 0  
-MPHE-09G--  Students: 29 |                         |MVAST10---  Students: 25 |MCLE-10---  Students: 29 |MSS--09---  Students: 24 |ACSC-2A---  Students: 22 |ACAL-12---  Students: 13 |MCMPS11---  Students: 24 
-MFOOD10---  Students: 23 |                         |MADEM10---  Students: 22 |MPHED10B--  Students: 0  |MCH--11---  Students: 17 |MCMCL12---  Students: 18 |MIMCB11--L  Students: 9  |MENFP12---  Students: 24 
-                         |                         |MPHED10B--  Students: 29 |YESFL1CX--  Students: 5  |MFMP-10H--  Students: 29 |MCMPS10---  Students: 24 |MCH--12---  Students: 11 |MFR--10---  Students: 15 
-                         |                         |MSC--09---  Students: 23 |MSC--09---  Students: 0  |MSS--10---  Students: 2  |MMACS11---  Students: 21 |MCALC12---  Students: 29 |MEFWR10---  Students: 24 
-                         |                         |MFOOD10---  Students: 23 |                         |MPREC11---  Students: 29 |MEN--09C--  Students: 20 |MFMP-10---  Students: 29 |MATPH12---  Students: 23 
-                         |                         |                         |                         |MCH--11---  Students: 0  |MEFWR10---  Students: 24 |MMA--09---  Students: 29 |MPREC12H--  Students: 21 
-                         |                         |                         |                         |MMACS11---  Students: 13 |MSC--10---  Students: 23 |MSC--10---  Students: 23 |MSC--10---  Students: 23 
-                         |                         |                         |                         |MFMP-10---  Students: 28 |MCMPS11---  Students: 24 |MCH--11---  Students: 23 |MLST-12---  Students: 22 
-                         |                         |                         |                         |MSC--09---  Students: 23 |MPREC11---  Students: 16 |MCLE-10---  Students: 8  |MSC--10---  Students: 23 
-                         |                         |                         |                         |MLST-12---  Students: 24 |MCH--11---  Students: 3  |MMACS11---  Students: 20 |MSC--10---  Students: 14 
-                         |                         |                         |                         |MSC--10---  Students: 23 |MSC--10---  Students: 23 |MFOOD12---  Students: 0  |                         
-                         |                         |                         |                         |MSC--10---  Students: 1  |MFOOD10---  Students: 23 |                         |                         
+MSC--09C--  Students: 23 |MVAST11---  Students: 14 |MSS--09---  Students: 24 |MSS--10C--  Students: 24 |MFR--11---  Students: 29 |MMA--09C--  Students: 29 |YED--2CX--  Students: 11 |MMAP-11---  Students: 29 
+MCLE-10--L  Students: 14 |MEVSC12C--  Students: 20 |MCMCC11--L  Students: 7  |MEN--09C--  Students: 24 |YLRA-1AX-L  Students: 3  |MIMJB12--L  Students: 6  |MDRM-10---  Students: 25 |MSP--10---  Students: 19 
+MWWK-12---  Students: 12 |XSIEP2B---  Students: 1  |MPHE-09---  Students: 13 |MFOOD12---  Students: 23 |MPHED10B--  Students: 20 |MTROB12--L  Students: 0  |MFOM-11---  Students: 24 |MSP--12---  Students: 17 
+YESFL1CX--  Students: 5  |MTEAR10--L  Students: 14 |MPHED10--L  Students: 18 |MEPSS11---  Students: 24 |MEFWR10---  Students: 24 |YED--1DX-L  Students: 0  |MSC--09---  Students: 23 |MTAUT12---  Students: 12 
+MSPLG11---  Students: 13 |XBA--09B-L  Students: 3  |MDNC-11--L  Students: 9  |MPHE-09--L  Students: 23 |MSC--10---  Students: 23 |YED--2CX-L  Students: 0  |MPHED10--L  Students: 15 |MENST12---  Students: 22 
+MDCF-10---  Students: 13 |YED--2CX-L  Students: 2  |MPHE-09Y--  Students: 7  |MACLV11---  Students: 26 |MACLV12G--  Students: 7  |MLTST11C--  Students: 16 |MADER09---  Students: 24 |MPHE-09--L  Students: 11 
+MSC--10C--  Students: 23 |MADGE09D--  Students: 17 |MADW-09---  Students: 19 |XLEAD09---  Students: 16 |MFR--12---  Students: 29 |MFOOD12---  Students: 11 |MLFSC11---  Students: 13 |MCMCL12---  Students: 22 
+MGRPR12--L  Students: 13 |MSC--10---  Students: 23 |MACLV11G--  Students: 11 |MSS--10---  Students: 24 |ACSC-2A---  Students: 20 |MPREC11---  Students: 29 |MCMPR12W--  Students: 8  |YLRA-2AX-L  Students: 0  
+MWBDV10IT-  Students: 24 |MFR--09---  Students: 27 |MPHE-09G--  Students: 15 |APHM-12---  Students: 15 |MCALC12---  Students: 24 |MCALC12---  Students: 18 |MSP--11---  Students: 24 |YPA--2CX--  Students: 7  
+MLFSC11---  Students: 23 |YMIS-2DD--  Students: 5  |MTDRF10---  Students: 22 |MIT--11---  Students: 8  |MLFSC11---  Students: 23 |MTPOW10---  Students: 21 |YLAW-2CX--  Students: 13 |MDRM-11---  Students: 16 
+MTAUT11---  Students: 13 |MMUJB10--L  Students: 10 |MFOOD11---  Students: 23 |MVAPH10---  Students: 24 |ASTA-12---  Students: 22 |MPREC11H--  Students: 29 |MCMCL12---  Students: 24 |MEFWR10---  Students: 20 
+MDRM-12---  Students: 14 |MSS--10---  Students: 24 |MVAST10---  Students: 22 |MADD-09---  Students: 24 |MTDRF12---  Students: 17 |MPHED10---  Students: 19 |YPSYC1AX--  Students: 16 |MIDS-0C---  Students: 19 
+MEN--09E--  Students: 17 |MMA--09H--  Students: 17 |YLAW-2CX--  Students: 24 |MATPH12D--  Students: 16 |MDMD-12D--  Students: 16 |MLST-12---  Students: 18 |MENT-12---  Students: 26 |MCTWR11---  Students: 24 
+MSS--09---  Students: 0  |MCMPS10C--  Students: 14 |MTAUT12---  Students: 21 |XLDCB09S-L  Students: 13 |MTDRF10---  Students: 17 |MIMCB11--L  Students: 2  |MSC--09C--  Students: 14 |XLDCB09S-L  Students: 0  
+MADIT09---  Students: 24 |MEPSS11---  Students: 24 |MENST12C--  Students: 24 |MCLE-10---  Students: 26 |MWPM-11---  Students: 24 |MINST12C--  Students: 11 |MPH--11---  Students: 14 |MENFP12---  Students: 24 
+MSS--09---  Students: 0  |MDNC-10--L  Students: 7  |MSPLG10--L  Students: 17 |MAC--11---  Students: 21 |MATPH12---  Students: 23 |YED--2DX-L  Students: 1  |MINST12---  Students: 15 |MFMP-10---  Students: 29 
+MSJ--12---  Students: 17 |MLTST12---  Students: 12 |MCMPS10---  Students: 24 |YLAW-2CX--  Students: 24 |MCMPS10C--  Students: 21 |MDNC-10--L  Students: 7  |YMIS-1DD--  Students: 4  |MSS--09C--  Students: 23 
+MWEX-2A--L  Students: 4  |MSS--10---  Students: 24 |MENFP12--Y  Students: 18 |MDNCM11--L  Students: 15 |MCMCC12--L  Students: 0  |MWPM-10---  Students: 15 |MPH--12---  Students: 18 |MPH--11---  Students: 14 
+MMUCC10--L  Students: 6  |MGMT-12L--  Students: 22 |XBA--09J-L  Students: 13 |MCLE-10---  Students: 0  |YED--2FX-L  Students: 12 |MWH--12---  Students: 20 |MCH--11---  Students: 22 |MMA--09---  Students: 29 
+MWWK-10---  Students: 21 |MFOOD12---  Students: 23 |MTROB11--L  Students: 7  |MCH--11---  Students: 23 |XSIEP2A---  Students: 0  |MENFP12---  Students: 24 |MMACS12---  Students: 15 |XSIEP2C---  Students: 0  
+XLDCB09LS-  Students: 1  |MPH--12---  Students: 23 |MINST12---  Students: 24 |MCH--11---  Students: 6  |MMACS12---  Students: 18 |MATPH12---  Students: 23 |MSPLG10--L  Students: 14 |MSS--09---  Students: 24 
+MFOOD10---  Students: 23 |MSC--10---  Students: 23 |MMEDD10---  Students: 23 |XLDCB09M--  Students: 18 |MSS--09---  Students: 24 |YCPA-1AX-L  Students: 2  |ACAL-12---  Students: 29 |MLST-12---  Students: 17 
+MPHE-09G--  Students: 24 |MDR--09---  Students: 15 |MVAPH11---  Students: 22 |MFOOD11---  Students: 23 |MFMP-10H--  Students: 29 |MEVSC11---  Students: 23 |MPGEO12---  Students: 24 |MATPH12---  Students: 14 
+MTDRF11---  Students: 12 |MFMP-10C--  Students: 0  |MTEAR10---  Students: 16 |MCH--12---  Students: 23 |MFOOD10---  Students: 23 |MVAST12---  Students: 22 |MCH--12---  Students: 18 |MCLC-12---  Students: 2  
+AELC-12---  Students: 16 |MMA--09---  Students: 20 |XC---09--L  Students: 12 |MSP--09---  Students: 8  |MSC--10---  Students: 23 |MSC--10---  Students: 23 |MTROB11--L  Students: 0  |MCLE-10---  Students: 25 
+MLST-12---  Students: 24 |MSP--09---  Students: 27 |MPREC1      Students: 0  |MADEM10---  Students: 29 |MPH--12---  Students: 9  |MPREC12H--  Students: 23 |MDCF-11---  Students: 7  |MPREC11H--  Students: 18 
+MCLE-10---  Students: 29 |MADIT09---  Students: 24 |MAC--11---  Students: 29 |MPHED10B--  Students: 29 |MPHED10G--  Students: 29 |MEN--09---  Students: 24 |MENST12---  Students: 24 |MFMP-10H--  Students: 19 
+YED--1DX--  Students: 9  |MLST-12---  Students: 24 |MPHED10B--  Students: 24 |MLTST11C--  Students: 24 |MMEDD11---  Students: 14 |MEVSC11---  Students: 16 |MEFWR10---  Students: 24 |MCMPR11W--  Students: 24 
+MAE--09---  Students: 29 |MCH--11---  Students: 23 |MSC--09---  Students: 23 |MCMPS10---  Students: 24 |MWH--12---  Students: 24 |MEN--09---  Students: 24 |MPREC11---  Students: 29 |MMACS11---  Students: 24 
+MEN--09---  Students: 24 |MCMPS11---  Students: 24 |MFOOD10---  Students: 17 |MSC--09---  Students: 23 |YPSYC1AX--  Students: 24 |MSS--10---  Students: 24 |MFMP-10---  Students: 29 |MPHE-09B--  Students: 14 
+MPH--11---  Students: 23 |MMA--09---  Students: 0  |MPH--11---  Students: 23 |MSC--10---  Students: 23 |MPREC11---  Students: 29 |MCLE-10---  Students: 29 |XBA--09G--  Students: 26 |MENFP12---  Students: 18 
+MFMP-10---  Students: 29 |MACLV12---  Students: 28 |MDNCM10--L  Students: 12 |MADEM10---  Students: 22 |MCMPS11---  Students: 24 |MEFWR10---  Students: 24 |MSS--09C--  Students: 18 |ACAL-12---  Students: 23 
+MCLE-10---  Students: 13 |MPH--11---  Students: 23 |                         |MPH--11---  Students: 23 |MCTWR11---  Students: 24 |MSC--09---  Students: 23 |MEN--09---  Students: 24 |MCH--11---  Students: 23 
+MINST12C--  Students: 22 |MCMPS11---  Students: 24 |                         |                         |MMACS11---  Students: 24 |MCH--12---  Students: 22 |MFOOD10---  Students: 23 |MSS--10---  Students: 20 
+MSC--09---  Students: 15 |                         |                         |                         |                         |MSS--10---  Students: 24 |MIDS-0B---  Students: 8  |MSC--10---  Students: 23 
+MSS--10---  Students: 24 |                         |                         |                         |                         |MPHE-09B--  Students: 29 |MSP--10---  Students: 29 |MPREC11---  Students: 29 
+                         |                         |                         |                         |                         |                         |MMACS11---  Students: 24 |MCH--12---  Students: 22 
+                         |                         |                         |                         |                         |                         |MSS--10---  Students: 17 |                         
                          |                         |                         |                         |                         |                         |                         |                         
 
-Total slots: 8420
-Wasted slots: 3472
+Total slots: 8192
+Wasted slots: 3090

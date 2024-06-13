@@ -16,7 +16,10 @@ public class TestDriver {
 		String[] lines = in.lines().toArray(String[]::new);
 		prevBest = Double.parseDouble(lines[0]);
 		
-		for(int j = 0; j < 2000; j++) {
+		SystemManager s = new SystemManager(preMadeTable, includeAlternates);
+		System.out.println(s.getTimetable().toString());
+		
+		for(int j = 0; j < 0; j++) {
 			
 			SystemManager sm = new SystemManager(preMadeTable, includeAlternates);
 			
@@ -28,6 +31,9 @@ public class TestDriver {
 			
 			//System.out.println(sm.percentStudentsSatisfied(8, false) + "%");
 			//System.out.println(prevBest);
+			
+			sm.removeInvalidSections(false);
+			sm.fillGapsWithAlts();
 			
 			if(sm.percentStudentsSatisfied(8, false) > prevBest) {
 				
@@ -46,7 +52,11 @@ public class TestDriver {
 				
 				myWriter.write("\n");
 				myWriter.write(sm.getFormattedTable() + "\n");
-				myWriter.write(sm.getWaste());
+				myWriter.write(sm.getWaste() + "\n");
+				myWriter.write(sm.removeInvalidSections(includeAlternates));
+				
+				myWriter.write(sm.getTimetable().getTimetable().toString());
+				
 				
 				myWriter.close();
 				

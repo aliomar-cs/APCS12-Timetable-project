@@ -47,6 +47,9 @@ public class Timetable {
 																				// same objects but allows us
 																				// to remove entries from it without
 																				// affecting the courses ArrayList
+		
+		ArrayList<Courses> firstSemesterRules = (ArrayList<Courses>) rules.getFirstSemester().clone();
+		ArrayList<Courses> secondSemesterRules = (ArrayList<Courses>) rules.getSecondSemester().clone();
 
 		int mostClasses = 0;
 
@@ -75,19 +78,21 @@ public class Timetable {
 				//System.out.println(currentBlock);
 			} // while
 
-			for (int i = 0; i < rules.getFirstSemester().size(); i++) {
-				if (currentClass.getCourse().equals(rules.getFirstSemester().get(i).getCourse())) {
+			for (int i = 0; i < firstSemesterRules.size(); i++) {
+				if (currentClass.getCourse().equals(firstSemesterRules.get(i).getCourse())) {
 					if (currentBlock > 3) {
 						currentBlock -= 4;
+						firstSemesterRules.remove(i);
 						break;
 					} // if
 				} // if
 			} // for
 
-			for (int i = 0; i < rules.getSecondSemester().size(); i++) {
-				if (currentClass.getCourse().equals(rules.getSecondSemester().get(i).getCourse())) {
+			for (int i = 0; i < secondSemesterRules.size(); i++) {
+				if (currentClass.getCourse().equals(secondSemesterRules.get(i).getCourse())) {
 					if (currentBlock <= 3) {
 						currentBlock += 4;
+						secondSemesterRules.remove(i);
 						break;
 					} // if
 				} // if
@@ -97,10 +102,8 @@ public class Timetable {
 			
 			if(currentClass.getCourse().contains("-L")) {
 				if(currentBlock > 3) {
-					
 					timetable[currentBlock - 4].add(new Section(currentClass.getCourse(), currentClass.getSize()));
 				} else {
-					System.out.println(currentClass.getCourse());
 					timetable[currentBlock + 4].add(new Section(currentClass.getCourse(), currentClass.getSize()));
 				} // else
 			} // if
@@ -113,8 +116,8 @@ public class Timetable {
 			for(int i = 0; i < removable.size(); i++) {
 				if(currentClass.getCourse().equals(removable.get(i).getCourse())) {
 					index = i;
-				}
-			}
+				} // if
+			} // for
 			
 			removable.get(index).setNumClasses(currentClass.getNumClasses() - 1);
 			
@@ -147,6 +150,10 @@ public class Timetable {
 
 	public ArrayList<Section>[] getTimetable() {
 		return timetable;
+	}
+	
+	public void setTimetable(ArrayList<Section>[] other) {
+		this.timetable = other;
 	}
 
 	public String toString() {

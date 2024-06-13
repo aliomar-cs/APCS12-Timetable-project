@@ -16,13 +16,17 @@ public class SystemManager {
 		timetable = createTable(preMadeTable);
 		initializeStudentTables(inclAlts);
 		
-		removeInvalidSections(inclAlts);
-		fillGapsWithAlts();
+	//	removeInvalidSections(inclAlts);
+	//	fillGapsWithAlts();
 	}
 	
 	// Constructs a SystemManager without using a premade table by default
 	public SystemManager() throws IOException {
 		this(false, false);
+	}
+	
+	public Timetable getTimetable() {
+		return this.timetable;
 	}
 
 	private Timetable createTable(boolean preMade) throws IOException {
@@ -119,19 +123,27 @@ public class SystemManager {
 	} // for
 	
 	// Remove course sections that are less than half full
-	private void removeInvalidSections(boolean reassignToAlts) {
+	public String removeInvalidSections(boolean reassignToAlts) {
 		ArrayList<Section>[] table = timetable.getTimetable();
+		
+		String output = "";
 		
 		for (int i = 0; i < 8; i++) {
 			for (int j = 0; j < table[i].size(); j++) {
 				if (!table[i].get(j).isValid()) {
-					//System.out.println(table[i].get(j).getName() + " in block " + i + " was removed for low capacity.");
+					output += (table[i].get(j).getName() + " in block " + i + " was removed for low capacity.\n");
 					ejectStudents(table[i].get(j), i, reassignToAlts);
 					table[i].remove(j);
 				} // if
 			} // for
 		} // for
-	}
+		
+		timetable.setTimetable(table);
+		
+		return output;
+	} // removeInvalidSections
+	
+	
 	
 	// Remove this section from the timetables of all students
 	// reassignToAlts - whether or not to include alternate courses in the reassignment after being removed from a course
@@ -162,7 +174,7 @@ public class SystemManager {
 	}
 	
 	// If a student doesn't have a course in a block, check if you can assign an alternate there
-	private void fillGapsWithAlts() {
+	public void fillGapsWithAlts() {
 		HashMap<Section, Integer> inCourses = null;
 		
 		for (Student i : students) {
