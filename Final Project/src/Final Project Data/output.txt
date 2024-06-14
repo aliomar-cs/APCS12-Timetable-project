@@ -1,0 +1,118 @@
+19.387755102040817
+
+Requested courses placed: 75.15176600441501%
+Requested courses placed including alternates: 64.18321662266099%
+8/8: 19.387755102040817%
+8/8 Including Alternates: 22.208436724565754%
+7/8: 53.316326530612244%
+6/8: 81.50510204081633%
+5/8: 95.40816326530613%
+4/8: 99.87244897959184%
+3/8: 100.0%
+2/8: 100.0%
+1/8: 100.0%
+0/8: 100.0%
+
+S1 A                     |S1 B                     |S1 C                     |S1 D                     |S2 A                     |S2 B                     |S2 C                     |S2 D                     
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+MPHED10G--  Students: 28 |MFOOD11---  Students: 23 |YCPA-2AX-L  Students: 23 |YMIS-2DD--  Students: 6  |MACLV12---  Students: 25 |MPREC11H--  Students: 23 |MACLV12G--  Students: 9  |MSTAT12---  Students: 1  
+MADEM10---  Students: 23 |MDNTP10---  Students: 12 |MPHE-09---  Students: 18 |MSS--09C--  Students: 6  |MEN--09---  Students: 24 |MPREC12H--  Students: 10 |MFOM-11---  Students: 25 |MFR--12---  Students: 29 
+MTDRF12---  Students: 17 |MWEX-2A--L  Students: 5  |MADIT09---  Students: 24 |MENST12C--  Students: 17 |MFMP-10H--  Students: 29 |MTEAD12---  Students: 4  |MTAUT12---  Students: 21 |MENT-12---  Students: 27 
+MWBDV10IT-  Students: 23 |MMEDD10---  Students: 24 |MIMCB12--L  Students: 20 |MEN--09E--  Students: 17 |XSIEP2F---  Students: 0  |YED--2DX-L  Students: 3  |MTROB12--L  Students: 1  |MENFP12---  Students: 12 
+MAE--09---  Students: 18 |MTAUT11---  Students: 18 |MDNC-10--L  Students: 13 |MTDRF11---  Students: 19 |MMACS11---  Students: 24 |MCLC-12---  Students: 2  |MADGE09D--  Students: 23 |MEN--09---  Students: 24 
+MFMP-10C--  Students: 29 |MENFP12--Y  Students: 20 |MSPLG10--L  Students: 21 |MWWK-10---  Students: 21 |MPHE-09B--  Students: 29 |MEVSC12C--  Students: 23 |MIMCB12--L  Students: 2  |MPREC11---  Students: 29 
+MVAST10---  Students: 21 |XLDCB09S-L  Students: 12 |MMUOR11S-L  Students: 4  |MSP--09---  Students: 29 |MTEXP10D--  Students: 9  |MIDS-0C---  Students: 19 |MDNC-10--L  Students: 1  |MFMP-10---  Students: 29 
+MODED12---  Students: 12 |MSS--09C--  Students: 23 |MMA--09H--  Students: 21 |MFOOD10---  Students: 23 |MMAP-11---  Students: 27 |MACC-12---  Students: 13 |MPHED10---  Students: 24 |MLST-12---  Students: 23 
+MDRM-10---  Students: 22 |MPHE-09--L  Students: 12 |MVAST12---  Students: 20 |MWWK-12---  Students: 16 |MMACS12---  Students: 24 |MSJ--12---  Students: 24 |MMEDD11---  Students: 14 |MSP--11---  Students: 25 
+XLDCB09M--  Students: 18 |MIT--11---  Students: 9  |MTEAR10---  Students: 17 |MINST12C--  Students: 11 |MCMPR11W--  Students: 24 |MPH--11---  Students: 23 |YPR--0BX--  Students: 13 |MATPH12---  Students: 21 
+MSPLG11---  Students: 13 |MMUOR10S-L  Students: 14 |YED--2CX--  Students: 11 |YPSYC1AX--  Students: 24 |MPGEO12---  Students: 24 |MPHE-09--L  Students: 26 |MCMPS10---  Students: 12 |MCMCL12---  Students: 15 
+MDNCM10--L  Students: 12 |MEPSS11---  Students: 24 |YED--1EX-L  Students: 11 |MGMT-12L--  Students: 15 |MENFP12---  Students: 24 |MPH--12---  Students: 23 |MWPM-11---  Students: 20 |MCTWR11---  Students: 18 
+MIMJB12--L  Students: 15 |YMIS-1DD--  Students: 6  |MVAPH10---  Students: 23 |MFOOD12---  Students: 23 |MGRPR11--L  Students: 0  |MSC--10---  Students: 23 |MSC--09---  Students: 23 |MFOOD10---  Students: 23 
+MSS--10---  Students: 24 |MPHED10B--  Students: 29 |MTDRF10---  Students: 17 |YLAW-2CX--  Students: 24 |YED--1DX-L  Students: 0  |MLFSC11---  Students: 23 |MCALC12---  Students: 29 |YED--2CX-L  Students: 0  
+MCLE-10---  Students: 29 |YCPA-1AXE-  Students: 12 |MLTST12---  Students: 13 |YED--2CX-L  Students: 2  |MEFWR10---  Students: 24 |MFR--10---  Students: 15 |MDMD-12D--  Students: 21 |MSC--09---  Students: 23 
+XLDCE09NM-  Students: 10 |APHM-12---  Students: 8  |MDNCM11--L  Students: 12 |MPHED10G--  Students: 26 |MSC--09---  Students: 23 |MPHE-09G--  Students: 20 |MSP--10---  Students: 18 |MCLE-10---  Students: 19 
+MAC--11---  Students: 29 |MINST12C--  Students: 23 |YED--0AX-L  Students: 6  |YESFL0AX--  Students: 2  |MATPH12---  Students: 23 |MMUOR10S-L  Students: 0  |MEN--09---  Students: 24 |MINST12---  Students: 24 
+MTEAR10--L  Students: 14 |MSC--09---  Students: 23 |MADEM10---  Students: 29 |MCMCC12--L  Students: 4  |MFOOD10---  Students: 23 |MDRM-11---  Students: 15 |MEFWR10---  Students: 24 |MFOOD12---  Students: 18 
+MSP--09---  Students: 18 |MIMCB11--L  Students: 14 |YPA--2CX--  Students: 8  |MMUOR12S-L  Students: 10 |XSIEP2B---  Students: 0  |ACSC-2A---  Students: 22 |YED--0AX-L  Students: 0  |MINST12---  Students: 8  
+MEPSS11---  Students: 24 |MDNC-09PT-  Students: 6  |MFOOD12---  Students: 23 |MFOOD10---  Students: 23 |MENST12---  Students: 24 |MENST12---  Students: 16 |MPREC11---  Students: 29 |MWH--12---  Students: 24 
+MMA--09C--  Students: 0  |MTPOW10---  Students: 21 |XSIEP2C---  Students: 0  |MSC--09C--  Students: 14 |MPREC12H--  Students: 29 |MIMCB11--L  Students: 0  |YCPA-0AX-L  Students: 4  |MMEDD12---  Students: 7  
+MFR--09---  Students: 24 |MSC--10C--  Students: 16 |MPHED10B--  Students: 25 |MSC--10C--  Students: 23 |MSP--10---  Students: 29 |MCMPS10C--  Students: 21 |MPH--11---  Students: 23 |MPH--11---  Students: 23 
+YED--1DX--  Students: 10 |MADIT09---  Students: 24 |MPREC1      Students: 0  |AELC-12---  Students: 16 |MMA--09---  Students: 29 |MFMP-10H--  Students: 19 |MMA--09---  Students: 29 |MPREC11H--  Students: 24 
+MSS--09---  Students: 0  |MPHED10B--  Students: 7  |MPHE-09G--  Students: 29 |MADEM10---  Students: 21 |XLEAD09---  Students: 20 |MMACS11---  Students: 11 |MFMP-10---  Students: 29 |MATPH12---  Students: 0  
+MADD-09---  Students: 24 |MTDRF10---  Students: 24 |MSS--10---  Students: 24 |MCLE-10---  Students: 29 |ACAL-12---  Students: 21 |MMA--09---  Students: 29 |MPH--11---  Students: 6  |MSC--10---  Students: 23 
+MADER09---  Students: 21 |MCLE-10---  Students: 29 |MSS--10---  Students: 24 |MSS--09---  Students: 24 |MLST-12---  Students: 24 |MCH--11---  Students: 13 |MEN--09C--  Students: 24 |MCH--12---  Students: 13 
+YLAW-2CX--  Students: 24 |MSS--10---  Students: 24 |                         |MPHED10--L  Students: 3  |MLFSC11---  Students: 23 |MPH--12---  Students: 18 |MCMCL12---  Students: 24 |MWH--12---  Students: 6  
+MCLE-10---  Students: 29 |MSS--09---  Students: 24 |                         |MSS--10---  Students: 24 |MVAPH11---  Students: 17 |MLST-12---  Students: 19 |MSS--10C--  Students: 16 |MLST-12---  Students: 0  
+XBA--09G--  Students: 24 |MSS--09---  Students: 17 |                         |MSS--09---  Students: 11 |MENFP12---  Students: 5  |MENFP12---  Students: 14 |MPH--12---  Students: 23 |MCH--12---  Students: 0  
+MFOOD11---  Students: 23 |MSS--10---  Students: 24 |                         |                         |MEVSC11---  Students: 23 |MLTST11C--  Students: 24 |MCMPS11---  Students: 16 |MMACS11---  Students: 22 
+MPHED10B--  Students: 29 |                         |                         |                         |MADW-09---  Students: 21 |MEVSC11---  Students: 15 |MACLV11---  Students: 26 |MSC--10---  Students: 23 
+MCMPS10C--  Students: 0  |                         |                         |                         |MCMPS10---  Students: 24 |MEN--09---  Students: 24 |MPH--11---  Students: 0  |MPHED10--L  Students: 20 
+MDNC-09C-L  Students: 6  |                         |                         |                         |MSS--10C--  Students: 24 |MWPM-10---  Students: 17 |MPREC11---  Students: 29 |MSP--12---  Students: 18 
+MSC--09C--  Students: 15 |                         |                         |                         |MCH--11---  Students: 23 |MFMP-10---  Students: 29 |MSC--10---  Students: 23 |MSC--10---  Students: 23 
+                         |                         |                         |                         |MEN--09---  Students: 15 |MEFWR10---  Students: 24 |MMACS11---  Students: 24 |                         
+                         |                         |                         |                         |MCMPS11---  Students: 24 |MCMPS11---  Students: 24 |MCTWR11---  Students: 18 |                         
+                         |                         |                         |                         |MCTWR11---  Students: 24 |MFR--11---  Students: 29 |MSS--10---  Students: 20 |                         
+                         |                         |                         |                         |MEFWR10---  Students: 22 |MATPH12D--  Students: 19 |MCH--12---  Students: 23 |                         
+                         |                         |                         |                         |MCMPS11---  Students: 13 |MCMPS10---  Students: 24 |MCH--11---  Students: 23 |                         
+                         |                         |                         |                         |ACAL-12---  Students: 0  |MFMP-10---  Students: 29 |MCH--12---  Students: 20 |                         
+                         |                         |                         |                         |MSC--10---  Students: 23 |MSS--10---  Students: 16 |                         |                         
+                         |                         |                         |                         |                         |                         |                         |                         
+
+Total slots: 8195
+Wasted slots: 3236
+MODED12--- in block 0 was removed for low capacity.
+MDNCM10--L in block 0 was removed for low capacity.
+MMA--09C-- in block 0 was removed for low capacity.
+MSS--09--- in block 0 was removed for low capacity.
+MCMPS10C-- in block 0 was removed for low capacity.
+MDNTP10--- in block 1 was removed for low capacity.
+XLDCB09S-L in block 1 was removed for low capacity.
+MPHE-09--L in block 1 was removed for low capacity.
+MMUOR10S-L in block 1 was removed for low capacity.
+YMIS-1DD-- in block 1 was removed for low capacity.
+YCPA-1AXE- in block 1 was removed for low capacity.
+MIMCB11--L in block 1 was removed for low capacity.
+MPHED10B-- in block 1 was removed for low capacity.
+YCPA-2AX-L in block 2 was removed for low capacity.
+MIMCB12--L in block 2 was removed for low capacity.
+MMUOR11S-L in block 2 was removed for low capacity.
+YED--1EX-L in block 2 was removed for low capacity.
+MDNCM11--L in block 2 was removed for low capacity.
+YPA--2CX-- in block 2 was removed for low capacity.
+XSIEP2C--- in block 2 was removed for low capacity.
+MPREC1 in block 2 was removed for low capacity.
+YMIS-2DD-- in block 3 was removed for low capacity.
+MINST12C-- in block 3 was removed for low capacity.
+YED--2CX-L in block 3 was removed for low capacity.
+YESFL0AX-- in block 3 was removed for low capacity.
+MMUOR12S-L in block 3 was removed for low capacity.
+MPHED10--L in block 3 was removed for low capacity.
+MSS--09--- in block 3 was removed for low capacity.
+XSIEP2F--- in block 4 was removed for low capacity.
+MTEXP10D-- in block 4 was removed for low capacity.
+MGRPR11--L in block 4 was removed for low capacity.
+XSIEP2B--- in block 4 was removed for low capacity.
+MENFP12--- in block 4 was removed for low capacity.
+ACAL-12--- in block 4 was removed for low capacity.
+MPREC12H-- in block 5 was removed for low capacity.
+YED--2DX-L in block 5 was removed for low capacity.
+MACC-12--- in block 5 was removed for low capacity.
+MMUOR10S-L in block 5 was removed for low capacity.
+MIMCB11--L in block 5 was removed for low capacity.
+MMACS11--- in block 5 was removed for low capacity.
+MACLV12G-- in block 6 was removed for low capacity.
+MTROB12--L in block 6 was removed for low capacity.
+MIMCB12--L in block 6 was removed for low capacity.
+YPR--0BX-- in block 6 was removed for low capacity.
+YED--0AX-L in block 6 was removed for low capacity.
+YCPA-0AX-L in block 6 was removed for low capacity.
+MPH--11--- in block 6 was removed for low capacity.
+MPH--11--- in block 6 was removed for low capacity.
+MSTAT12--- in block 7 was removed for low capacity.
+YED--2CX-L in block 7 was removed for low capacity.
+MINST12--- in block 7 was removed for low capacity.
+MMEDD12--- in block 7 was removed for low capacity.
+MATPH12--- in block 7 was removed for low capacity.
+MWH--12--- in block 7 was removed for low capacity.
+MCH--12--- in block 7 was removed for low capacity.
+[Ljava.util.ArrayList;@2e6fb3dc

@@ -39,79 +39,104 @@ public class Timetable {
 
 	} // initializePreMade
 
-	public void initialize() {
-		
-		// Old randomized assignment method
-		/*
-		// Iterate through every course
-		for (int i = 0; i < courses.size(); i++) {
-			
-			// Repeatedly initialize this course for each section it has
-			for (int j = 0; j < courses.get(i).getNumClasses(); j++) {
-				timetable[(int)(Math.random() * 8)].add(new Section(courses.get(i).getCourse(), courses.get(i).getSize()));
-			} // for
-		} // for
-		// */
-		
-		// My attempt at least overlap method
-		
+	public void initialize() throws IOException {
+		Rules rules = new Rules(courses);
+
 		@SuppressWarnings("unchecked")
-		ArrayList<Courses> removable = (ArrayList<Courses>) courses.clone(); // copy of courses with references to the same objects but allows us
-																			 // to remove entries from it without affecting the courses ArrayList
+		ArrayList<Courses> removable = (ArrayList<Courses>) courses.clone(); // copy of courses with references to the
+																				// same objects but allows us
+																				// to remove entries from it without
+																				// affecting the courses ArrayList
 		
-		int currentBlock = 0;
-		int randTemp = 0;
-		int maxOverlap = 0;
-		int tempOverlap = 0;
-		Courses currentClass = null;
-		Courses maxOverlapClass = null;
-		
-		// Get a random course on start and add it
-		randTemp = (int)(Math.random() * removable.size());
-		currentClass = removable.get(randTemp);
-		removable.remove(randTemp);
-		timetable[currentBlock].add(new Section(currentClass.getCourse(), currentClass.getSize()));
-		
-		while(removable.size() > 1) {
-			maxOverlap = 0;
+		ArrayList<Courses> firstSemesterRules = (ArrayList<Courses>) rules.getFirstSemester().clone();
+		ArrayList<Courses> secondSemesterRules = (ArrayList<Courses>) rules.getSecondSemester().clone();
+
+		int mostClasses = 0;
+
+		while (removable.size() != 0) {
+			int currentBlock = (int) (Math.random() * 7); // random block between 0 and 7
+
+			Courses currentClass = removable.get((int) (Math.random() * (removable.size()))); // random course in
+																									// the removable
+																									// courses array
+																									// list
+			ArrayList<Integer> checkedBlocks = new ArrayList<Integer>();
+
+			checkedBlocks.add(currentBlock);
+
+			// check this later it could be wrong
+			while (timetable[currentBlock].size() + 1 > mostClasses) {
+				currentBlock = (int) (Math.random() * 8);
+
+				if (!checkedBlocks.contains(currentBlock)) {
+					checkedBlocks.add(currentBlock);
+				} // if
+
+				if (checkedBlocks.size() >= 8) {
+					break;
+				} // if
+				//System.out.println(currentBlock);
+			} // while
+
+			for (int i = 0; i < firstSemesterRules.size(); i++) {
+				if (currentClass.getCourse().equals(firstSemesterRules.get(i).getCourse())) {
+					if (currentBlock > 3) {
+						currentBlock -= 4;
+						firstSemesterRules.remove(i);
+						break;
+					} // if
+				} // if
+			} // for
+
+			for (int i = 0; i < secondSemesterRules.size(); i++) {
+				if (currentClass.getCourse().equals(secondSemesterRules.get(i).getCourse())) {
+					if (currentBlock <= 3) {
+						currentBlock += 4;
+						secondSemesterRules.remove(i);
+						break;
+					} // if
+				} // if
+			} // for
+
+			timetable[currentBlock].add(new Section(currentClass.getCourse(), currentClass.getSize()));
 			
-			// Find the course with the most overlap (that has a section left) with this course to put immediately after this course
-			maxOverlapClass = removable.get(0);
-			for (Courses i : removable) {
-				tempOverlap = currentClass.compareStudents(i, students);
-				if (tempOverlap > maxOverlap && sectionLeft(maxOverlapClass.getCourse(), maxOverlapClass.getNumClasses())) {
-					maxOverlap = tempOverlap;
-					maxOverlapClass = i;
+			if(currentClass.getCourse().contains("-L")) {
+				if(currentBlock > 3) {
+					timetable[currentBlock - 4].add(new Section(currentClass.getCourse(), currentClass.getSize()));
+				} else {
+					timetable[currentBlock + 4].add(new Section(currentClass.getCourse(), currentClass.getSize()));
+				} // else
+			} // if
+
+			if (timetable[currentBlock].size() > mostClasses) {
+				mostClasses = timetable[currentBlock].size();
+			} // if
+			
+			int index = -1;
+			for(int i = 0; i < removable.size(); i++) {
+				if(currentClass.getCourse().equals(removable.get(i).getCourse())) {
+					index = i;
 				} // if
 			} // for
 			
-			// Add course and set current class to the new course
-			timetable[currentBlock].add(new Section(maxOverlapClass.getCourse(), maxOverlapClass.getSize()));
-			currentClass = maxOverlapClass;
+			removable.get(index).setNumClasses(currentClass.getNumClasses() - 1);
 			
-			// find current class in removable list and remove it if it is out of sections now
-			if (!sectionLeft(currentClass.getCourse(), currentClass.getNumClasses())) {
-				
-				// iterate end to front because of ArrayList shuffling
-				for (int i = removable.size() - 1; i >= 0; i--) {
-					if (removable.get(i).getCourse().equals(currentClass.getCourse())) {
-						removable.remove(i);
-					} // if
-				} // for
+			if(removable.get(index).getNumClasses() <= 0) {
+				removable.remove(index);
 			} // if
 			
-			currentBlock = (currentBlock + 1) % 8; // increment to the next block with looping back to 1 after 7
+			//System.out.println("here");
+
 		} // while
-		// */
-		
+
 	} // initialize
-	
+
 	// Returns whether or not this course has a section left to assign
 	// name - name of the course
 	// max - number of sections allocated to this course
 	private boolean sectionLeft(String name, int max) {
 		int used = 0; // sections used
-		
+
 		for (ArrayList<Section> i : timetable) {
 			for (Section j : i) {
 				if (j.getName().equals(name)) {
@@ -119,17 +144,21 @@ public class Timetable {
 				} // if
 			} // for
 		} // for
-		
+
 		return used < max;
 	}
 
 	public ArrayList<Section>[] getTimetable() {
 		return timetable;
 	}
+	
+	public void setTimetable(ArrayList<Section>[] other) {
+		this.timetable = other;
+	}
 
 	public String toString() {
 		String output = "";
-		
+
 		for (int i = 0; i < 8; i++) {
 			String secs = "";
 			for (Section sec : timetable[i]) {
