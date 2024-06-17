@@ -10,20 +10,20 @@ public class SystemManager {
 	private ArrayList<Courses> courses;
 	private Timetable timetable;
 
-	public SystemManager(boolean preMadeTable, boolean inclAlts) throws IOException {
+	public SystemManager(boolean preMadeTable, boolean inclAlts, boolean evolveTable) throws IOException {
 		students = initStudents();
 		courses = initCourses();
-		timetable = createTable(preMadeTable);
+		// timetable = createTable(preMadeTable);
 		initRules();
-		initializeStudentTables(inclAlts);
+		// initializeStudentTables(inclAlts, evolveTable);
 		
-		// timetable = new Timetable(courses, students);
-		// badTablesInit();
+		timetable = new Timetable(courses, students);
+		badTablesInit();
 	}
 	
 	// Constructs a SystemManager without using a premade table by default
 	public SystemManager() throws IOException {
-		this(false, false);
+		this(false, false, false);
 	}
 	
 	
@@ -39,7 +39,7 @@ public class SystemManager {
 			for (Student student : students) {
 				
 				// If we cannot currently assign this student a course in this block and we are still under the limit for number of sections in this block
-				if (!timetable.assignStudent(student, block) && timetable.getTimetable()[block].size() < 10) {
+				if (!timetable.assignStudent(student, block) && timetable.getTimetable()[block].size() < 30) {
 					
 					// Add the most popular course this student wants into this block
 					//----------------------------------------------------------------------
@@ -205,18 +205,25 @@ public class SystemManager {
 		return students;
 	} // initStudents
 	
-	private void initializeStudentTables(boolean inclAlts) {
+	
+	// Initializes student tables and evolves the master timetable
+	// I just realized my evolution process isn't really swapping as much as it is moving so swap is incorrect.
+	private void initializeStudentTables(boolean inclAlts, boolean evolve) {
 		
 		double bestEights = -1; // Best % of students with 8/8 courses including alternates
 		double tempEights = 0;
 		double netChange = 0;
 		Section swapSection = null;
-		int tempSwapIndex = -1; // Original index of swapSection
-		int swapBlockFrom = 0;
-		int swapBlockTo = 0;
+		int tempFrom = 0;
+		int tempTo = 0;
+		Move swap = null;
 		ArrayList<Section>[] table = null;
+		ArrayList<Section>[] oldTable = null;
+		ArrayList<Move> repeats = new ArrayList<Move>(); // Stores moves we've already tried
+		boolean repeating = false;
 		
 		long lastTime = 0; // The last time the metric improved
+		long tableTime = 0; // How long we're spending on this table
 		
 		do {
 			
@@ -227,7 +234,14 @@ public class SystemManager {
 				} // for
 			} // for
 			
-			// Save old timetable
+			
+			// Give the option to easily run without evolving the table
+			if (!evolve) {
+				break;
+			} // if
+			
+			
+			// Save pre-50%-cull timetable
 			table = (ArrayList<Section>[]) new ArrayList[8];
 			for (int i = 0; i < 8; i++) {
 				table[i] = (ArrayList<Section>) timetable.getTimetable()[i].clone(); // Clone ArrayList so section references are the same but not array refs
@@ -238,32 +252,41 @@ public class SystemManager {
 			
 			
 			// Get metrics
-			tempEights = percentStudentsSatisfied(8, true, false);
-			
-			// Revert removal
-			timetable.setTimetable(table);
+			tempEights = percentStudentsSatisfied(8, false, false);
 			
 			if (tempEights > bestEights) {
 				
 				// Only print every full percent change
 				netChange += tempEights - bestEights;
 				if (netChange >= 1) {
-					System.out.println("Improved from " + bestEights + "% to " + tempEights + "% 8/8 with alts");
+					System.out.println("Improved from " + bestEights + "% to " + tempEights + "% 8/8 without alts");
 					netChange = 0;
 				} // if
 				
 				lastTime = System.currentTimeMillis();
 				
+				// Revert removal
+				timetable.setTimetable(table);
+				
+				// Save this timetable
+				oldTable = (ArrayList<Section>[]) new ArrayList[8];
+				for (int i = 0; i < 8; i++) {
+					oldTable[i] = (ArrayList<Section>) timetable.getTimetable()[i].clone(); // Clone section references are the same but not array refs
+				} // for
+				
+				repeats.clear();
+				
+				// Stop if the metric exceeds 50%
 				bestEights = tempEights;
 				if (bestEights > 50) {
 					break;
 				} // if
 				
-			} else if (tempSwapIndex != -1) { // if this isn't the first run through
+			} else if (swap != null) { // if this isn't the first run through
 				
-				// Undo swap
-				swapSection = table[swapBlockTo].remove(table[swapBlockTo].size() - 1); // swapped item will always be at the end of the list
-				table[swapBlockFrom].add(swapSection);
+				// Revert table
+				timetable.setTimetable(oldTable);
+				
 			} // else
 			
 			
@@ -273,16 +296,49 @@ public class SystemManager {
 			} // if
 			
 			
-			// Pick swap move
+			// Pick a swap move randomly that has not been tried on this table before
+			/*
 			table = timetable.getTimetable();
-			swapBlockFrom = (int)(Math.random()*8);
+			tableTime = System.currentTimeMillis();
 			do {
-				swapBlockTo = (int)(Math.random() * 8);
-			} while (swapBlockFrom == swapBlockTo);
+				tempFrom = (int)(Math.random() * 8);
+				do {
+					tempTo = (int)(Math.random() * 8);
+				} while (tempFrom == tempTo);
+				
+				swap = new Move(tempFrom, tempTo, (int)(Math.random() * table[tempFrom].size()));
+				
+				// See if this random choice has already been tried before
+				repeating = false;
+				for (Move i : repeats) {
+					if (i.equals(swap)) {
+						repeating = true;
+						break;
+					} // if
+				} // for
+				
+				// If we're stuck picking moves for 30 seconds then break
+				if (System.currentTimeMillis() - tableTime > 30000) {
+					System.out.println("Dead end!");
+					break;
+				}
+			} while(!repeating);
+			swapSection = table[swap.getFrom()].remove(swap.getIndex());
+			table[swap.getTo()].add(swapSection);
+			*/
 			
-			tempSwapIndex = (int)(Math.random() * table[swapBlockFrom].size());
-			swapSection = table[swapBlockFrom].remove(tempSwapIndex);
-			table[swapBlockTo].add(swapSection);
+			// Make 10 random swaps
+			for (int i = 0; i < 10; i++) {
+				table = timetable.getTimetable();
+				tempFrom = (int)(Math.random() * 8);
+				do {
+					tempTo = (int)(Math.random() * 8);
+				} while (tempFrom == tempTo);
+				swap = new Move(tempFrom, tempTo, (int)(Math.random() * table[tempFrom].size()));
+				swapSection = table[swap.getFrom()].remove(swap.getIndex());
+				table[swap.getTo()].add(swapSection);
+			} // for
+			
 			
 			// Clear all courses capacities
 			for (ArrayList<Section> i : table) {
@@ -566,6 +622,11 @@ public class SystemManager {
 				print = true;
 			} // if
  		} // for
+	}
+	
+	
+	public void printFileTable() {
+		System.out.println(timetable);
 	}
 
 } // SystemManager
