@@ -13,12 +13,12 @@ public class SystemManager {
 	public SystemManager(boolean preMadeTable, boolean inclAlts, boolean evolveTable) throws IOException {
 		students = initStudents();
 		courses = initCourses();
-		// timetable = createTable(preMadeTable);
+		timetable = createTable(preMadeTable);
 		initRules();
-		// initializeStudentTables(inclAlts, evolveTable);
+		initializeStudentTables(inclAlts, evolveTable);
 		
-		timetable = new Timetable(courses, students);
-		badTablesInit();
+		// timetable = new Timetable(courses, students);
+		// badTablesInit();
 	}
 	
 	// Constructs a SystemManager without using a premade table by default
@@ -34,45 +34,56 @@ public class SystemManager {
 		@SuppressWarnings("unchecked")
 		ArrayList<Courses> removable = (ArrayList<Courses>) courses.clone(); // copy of courses with references to the same objects but allows us
 																			 // to remove entries from it without affecting the courses ArrayList
-		
-		for (int block = 0; block < 8; block++) {
-			for (Student student : students) {
-				
-				// If we cannot currently assign this student a course in this block and we are still under the limit for number of sections in this block
-				if (!timetable.assignStudent(student, block) && timetable.getTimetable()[block].size() < 30) {
+		// Add all courses
+		while(!removable.isEmpty()) {
+			for (int block = 0; block < 8; block++) {
+				for (Student student : students) {
 					
-					// Add the most popular course this student wants into this block
-					//----------------------------------------------------------------------
-					// Find the most popular course this student wants
-					Courses bestCourse = null;
-					String bestName = null; // name of the best course
-					int bestPop = -1; // popularity of the best course
-					for (Map.Entry<String, Boolean> entry : student.getCourses().entrySet()) {
+					// If we cannot currently assign this student a course in this block and we are still below 50% good
+					if (!timetable.assignStudent(student, block) && percentStudentsSatisfied(block + 1, true, false) < 50) {
 						
-						if (getCoursePopularity(entry.getKey()) > bestPop) {
-							bestName = entry.getKey();
-						} // if
-					} // for
-					
-					// If this student wants a course that has any popularity at all????
-					if (bestName != null) {
-						bestCourse = findCourse(bestName, removable);
+						// Add the most popular course this student wants into this block
+						//----------------------------------------------------------------------
+						// Find the most popular course this student wants
+						Courses bestCourse = null;
+						String bestName = null; // name of the best course
+						int bestPop = -1; // popularity of the best course
+						for (Map.Entry<String, Boolean> entry : student.getCourses().entrySet()) {
+							
+							// If this course is in removable and it's more popular than the current most popular
+							if (hasCourse(entry.getKey(), removable) && getCoursePopularity(entry.getKey()) > bestPop) {
+								bestName = entry.getKey();
+							} // if
+						} // for
 						
-						// If we still have this course
-						if (bestCourse != null) {
+						// If this student wants a course that has any popularity at all????
+						if (bestName != null) {
+							bestCourse = findCourse(bestName, removable);
 							
-							// Add the selected course to both the student and master timetables
-							timetable.addCourse(bestCourse, block);
-							timetable.assignStudent(student, block);
-							
-							// Remove courses that are now out of sections
-							trimCourses(removable);
+							// If we still have this course
+							if (bestCourse != null) {
+								
+								// Add the selected course to both the student and master timetables
+								timetable.addCourse(bestCourse, block);
+								timetable.assignStudent(student, block);
+								
+								// Remove courses that are now out of sections
+								trimCourses(removable);
+							} // if
 						} // if
 					} // if
-				} // if
+				} // for
 			} // for
+		} // while
+	}
+	
+	private boolean hasCourse(String name, ArrayList<Courses> list) {
+		for (Courses i : list) {
+			if (name.equals(i.getCourse())) {
+				return true;
+			} // if
 		} // for
-		
+		return false; // section is not in courses
 	}
 	
 	private int getCoursePopularity(String course) {
@@ -335,8 +346,13 @@ public class SystemManager {
 					tempTo = (int)(Math.random() * 8);
 				} while (tempFrom == tempTo);
 				swap = new Move(tempFrom, tempTo, (int)(Math.random() * table[tempFrom].size()));
-				swapSection = table[swap.getFrom()].remove(swap.getIndex());
-				table[swap.getTo()].add(swapSection);
+				
+				// i guess because sometimes we swap everything out of a block?
+				// OK for some reason this makes it remove all the courses and never put them back so I give up on this for now
+				if (table[swap.getFrom()].size() > 0) {
+					swapSection = table[swap.getFrom()].remove(swap.getIndex());
+					table[swap.getTo()].add(swapSection);
+				} // if
 			} // for
 			
 			
@@ -552,6 +568,80 @@ public class SystemManager {
 		
 		return (double) satisfied / studentNum * 100;
 	} // percentStudentsSatisfied
+	
+	// Returns the percent of students with between n and max course requests fulfilled
+	// n = minimum number of requested courses a student must get to be considered
+	// satisfied.
+	// Precondition: 0 <= n <= 8
+	public double percentStudentsSatisfied(int n, int max, boolean inclAlts, boolean print) {
+		int studentNum = 0; // number of students
+		int satisfied = 0; // number of students satisfied
+
+		for (Student i : students) {
+			
+			// Skip students who did not request 8 non alternate courses for this dataset
+			int requests = 0;
+			// HashMap for each loop copied from StackOverflow
+			// Loops over all courses this student requested
+			for (Map.Entry<String, Boolean> entry : i.getCourses().entrySet()) {
+				
+				// If this course is not an alternate OR if we should include alternates
+				if (inclAlts || !entry.getValue()) {
+					requests++;
+				} // if
+				
+			} // for
+			if (requests < 8) { // TEMPORARY change. Used to be != 8 but many people have more than 8 courses
+				continue;
+			} // if
+
+			studentNum++;
+			int fills = 0; // number of requested courses this student got
+			
+			// HashMap for each loop copied from StackOverflow
+			// Loops over all courses this student requested
+			for (Map.Entry<String, Boolean> entry : i.getCourses().entrySet()) {
+				
+				// If this course is not an alternate and the student got it OR if we include alternates
+				if ((inclAlts || !entry.getValue()) && i.inCourse(entry.getKey())) {
+					fills++;
+				} // if
+				
+			} // for
+
+			if (fills >= n && fills <= max) {
+				satisfied++;
+			} // if
+		} // for
+		
+		if (print) {
+			System.out.println("\nTotal Students: " + students.size() + "\tStudents with 8 or more requests"
+			+ (inclAlts ? " including alternates " : "") + ": " + studentNum + "\tStudents with between "
+			+ n + "/8 and " + max + "/8 " + (inclAlts ? "including alternates " : "") + ": " + satisfied);
+		} // if
+		
+		return (double) satisfied / studentNum * 100;
+	} // percentStudentsSatisfied
+	
+	
+	// Returns whether the number of courses in each block exceeds 3
+	public boolean validVariance() {
+		
+		for (int i = 0; i < 7; i++) {
+			if (Math.abs(timetable.getTimetable()[i].size() - timetable.getTimetable()[i + 1].size()) > 3) {
+				return false;
+			} // if
+		} // for
+		
+		return true;
+	}
+	
+	public void printColumnLengths() {
+		for (int i = 0; i < 8; i++) {
+			System.out.println("Block " + i + " has " + timetable.getTimetable()[i].size() + " courses");
+		} // for
+	}
+	
 
 	public int printStudentTables(int n) { // prints and returns number of students with n courses
 		int count = 0;

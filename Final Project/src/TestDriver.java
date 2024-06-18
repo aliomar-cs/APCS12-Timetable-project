@@ -9,7 +9,7 @@ public class TestDriver {
 		// Explains what the SystemManager parameters are
 		boolean preMadeTable = true;
 		boolean includeAlternates = false;
-		boolean evolves = true;
+		boolean evolves = false;
 		
 		SystemManager sm = new SystemManager(preMadeTable, includeAlternates, evolves);
 		
@@ -33,7 +33,13 @@ public class TestDriver {
 		
 		// sm.printEights();
 		
-		sm.printFileTable();
+		System.out.println("6/8 to 7/8: " + sm.percentStudentsSatisfied(6, 7, true, true));
+		System.out.println("0/8 to 3/8: " + sm.percentStudentsSatisfied(0, 5, true, true));
+		
+		System.out.println(sm.validVariance());
+		sm.printColumnLengths();
+		
+		// sm.printFileTable();
 		
 	} // main
  

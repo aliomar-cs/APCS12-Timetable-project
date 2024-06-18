@@ -165,10 +165,12 @@ public class Timetable {
 		
 		for (int i = 0; i < 8; i++) {
 			String secs = "";
-			for (Section sec : timetable[i]) {
-				secs += sec.getName() + " ~" + sec.getMax() + ", ";
-			} // for
-			output += i + ", " + secs.substring(0, secs.length() - 2) + "\n";
+			if (timetable[i].size() > 0) {
+				for (Section sec : timetable[i]) {
+					secs += sec.getName() + " ~" + sec.getMax() + ", ";
+				} // for
+				output += i + ", " + secs.substring(0, secs.length() - 2) + "\n";
+			} // if
 		} // for
 
 		return output;
