@@ -117,10 +117,10 @@ public class SystemManager {
 	private void initializeStudentTables(boolean inclAlts) {
 		for (int i = 0; i < 8; i++) {
 			for (int j = 0; j < students.size(); j++) {
-				students.get(j).createTableForBlock(timetable, courses, i, inclAlts);
+				students.get(j).createStudentTimetables(timetable, courses, i, inclAlts);
 			} // for
 		} // for
-	} // for
+	} // initializeStudentTables
 	
 	// Remove course sections that are less than half full
 	public String removeInvalidSections(boolean reassignToAlts) {
@@ -387,6 +387,21 @@ public class SystemManager {
 			System.out.println();
 		} // for each
 		return count;
+	} // printStudentTables
+	
+	public String getStudentTables() { // prints and returns number of students with n courses
+		String output = "";
+		
+		for(Student student : students) {
+			output += student.getId() + "\n\n";
+			for(Map.Entry<Section, Integer> entry: student.getStudentTimetable().getStudentTable().entrySet()) {
+				output += entry.getKey().getName() + " " + entry.getValue() + "\n";
+			} // for each
+			output += "-------------------------\n";
+		} // for each
+		
+		return output;
+		
 	} // printStudentTables
 	
 	// prints and returns timetable of student with the given id

@@ -39,6 +39,10 @@ public class Student {
 		studentTable.createStudentTableForBlock(masterTable, courses, block, inclAlts);
 	}
 	
+	public void createStudentTimetables(Timetable masterTable, ArrayList<Courses> courses, int block, boolean inclAlts) {
+		studentTable.createStudentTimetables(masterTable, courses, block, inclAlts);
+	}
+	
 	public void printStudentTable() {
 		System.out.println(studentTable);
 	}

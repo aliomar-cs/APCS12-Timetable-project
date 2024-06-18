@@ -100,6 +100,10 @@ public class Timetable {
 
 			timetable[currentBlock].add(new Section(currentClass.getCourse(), currentClass.getSize()));
 			
+			// we need to fix the issue with the linear course distribution
+			// it works as intended however there are a lot of linear courses
+			// that do not meet the size requirement in one of the two semesters
+			// thus it gets removed and no longer acts as a linear course
 			if(currentClass.getCourse().contains("-L")) {
 				if(currentBlock > 3) {
 					timetable[currentBlock - 4].add(new Section(currentClass.getCourse(), currentClass.getSize()));
@@ -130,23 +134,6 @@ public class Timetable {
 		} // while
 
 	} // initialize
-
-	// Returns whether or not this course has a section left to assign
-	// name - name of the course
-	// max - number of sections allocated to this course
-	private boolean sectionLeft(String name, int max) {
-		int used = 0; // sections used
-
-		for (ArrayList<Section> i : timetable) {
-			for (Section j : i) {
-				if (j.getName().equals(name)) {
-					used++;
-				} // if
-			} // for
-		} // for
-
-		return used < max;
-	}
 
 	public ArrayList<Section>[] getTimetable() {
 		return timetable;
