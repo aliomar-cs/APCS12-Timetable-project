@@ -4,12 +4,32 @@ public class Student {
 	private int id;
 	private HashMap<String, Boolean> courses = new HashMap<String, Boolean>(); // Courses this student wants. Boolean true = alternate, false = not alternate
 	private StudentTimetable studentTable;
+	private int fulfilledReqs;
+	private int fulfilledPrimaryReqs;
 	
 	public Student (int id, HashMap<String, Boolean> courses) {
 		this.id = id;
 		this.courses = courses;
+		this.fulfilledReqs = 0;
+		this.fulfilledPrimaryReqs = 0;
 		studentTable = new StudentTimetable(this);
 	} // Student
+
+	public int getFulfilledReqs() {
+		return fulfilledReqs;
+	}
+
+	public void setFulfilledReqs(int fulfilledReqs) {
+		this.fulfilledReqs = fulfilledReqs;
+	}
+
+	public int getFulfilledPrimaryReqs() {
+		return fulfilledPrimaryReqs;
+	}
+
+	public void setFulfilledPrimaryReqs(int fulfilledPrimaryReqs) {
+		this.fulfilledPrimaryReqs = fulfilledPrimaryReqs;
+	}
 
 	public int getId() {
 		return id;
@@ -40,7 +60,7 @@ public class Student {
 	}
 	
 	public void createStudentTimetables(Timetable masterTable, ArrayList<Courses> courses, int block, boolean inclAlts) {
-		studentTable.createStudentTimetables(masterTable, courses, block, inclAlts);
+		studentTable.createStudentTableForBlock(masterTable, courses, block, inclAlts);
 	}
 	
 	public void printStudentTable() {

@@ -10,106 +10,6 @@ public class StudentTimetable {
 		this.student = student;
 	} // Timetable
 
-	@SuppressWarnings("unlikely-arg-type")
-	public void createStudentTimetables(Timetable timetable, ArrayList<Courses> courses, int block, boolean inclAlts) {
-
-		ArrayList<Section> coursesInBlock = timetable.getTimetable()[block]; // the courses in the block passed through
-																				// the parameter
-		ArrayList<Section> potentialCourses = new ArrayList<Section>();
-		
-		for(Map.Entry<Section, Integer> entry : studentTable.entrySet()) {
-			if(entry.getValue() == block) {
-				return;
-			} // if
-		} // for
-		
-		// loop through the courses in the given block
-		for (Section section : coursesInBlock) {
-			// check which course the student wants in the block
-			// if they want the course add it to the list of possible courses in that block
-			if (student.wantsCourse(section.getName(), inclAlts)) {
-				potentialCourses.add(section);
-			} // if
-		} // for each
-		
-		// check to see how many possible courses the student has
-		if(potentialCourses.size() == 0) {
-			return;
-		}
-		
-		// loop through the student's possible courses for the given block
-		for(int i = potentialCourses.size() - 1; i >= 0; i--) {
-			boolean removeCourse = false;
-			// find the section as a course object
-			for(Courses course : courses) {
-				if(course.getCourse().equals(potentialCourses.get(i).getClass())) {
-					// if there is more than one section for the course it doesn't get priority
-					if(course.getNumClasses() > 1) {
-						removeCourse = true;
-					} // if
-					
-				} // if
-			} // for each
-			if(potentialCourses.get(i).isValid()) {
-				removeCourse = true;
-			} // if
-			
-			if(removeCourse) {
-				potentialCourses.remove(i);
-			} // if
-		} // for i
-		
-		Section bestSection = new Section();
-		
-		// loop through the potential courses and find the best course to give the student
-		// priority is given to APS - one block for 8 credits, then linear courses - 8 credits
-		// for two blocks, then to normal courses - 4 credits for one block
-		// subject to change
-		for(Section section : potentialCourses) {
-			// add if ap
-			if(section.getName().charAt(0) == 'A') {
-				studentTable.put(section, block);
-				section.addStudent();
-				return;
-			} // if
-			// make best course equal to the linear course
-			if(section.getName().contains("-L")) {
-				bestSection = section;
-			} // if
-			// make best course normal course
-			if(!bestSection.getName().contains("-L")) {
-				bestSection = section;
-			} // if
-		} // for each
-		
-		// if the best course is not linear add it
-		if(!bestSection.getName().contains("-L")) {
-			studentTable.put(bestSection, block);
-			bestSection.addStudent();
-			return;
-		} // if
-		
-		// add the linear course
-		studentTable.put(bestSection, block);
-		bestSection.addStudent();
-		
-		// add the linear course in the missing semester
-		for(int i = 0; i < 8; i++) {
-			if(i != block) {
-				for(Section section : timetable.getTimetable()[i]) {
-					if(section.getName().equals(bestSection.getName())) {
-						studentTable.put(section, i);
-						section.addStudent();
-						return;
-					} // if
-				} // for each
-			} // if
-		} // for each
-		
-		
-
-	} // createStudentTimetables
-
 	// Assigns this student the least popular course they requested that is
 	// available in the given block
 	// timetable - master timetable
@@ -120,28 +20,91 @@ public class StudentTimetable {
 			boolean inclAlts) {
 
 		ArrayList<Section> blockTable = timetable.getTimetable()[block];
+		ArrayList<Section> invalidCourses = new ArrayList<Section>();
 		Section best = null;
 		int bestPop = Integer.MAX_VALUE;
 		int tempPop = 0;
 
-		for (Section i : blockTable) {
-
-			// If this student wants this course, and the section has space, and the student
-			// is not already in this course
-			if (student.wantsCourse(i.getName(), inclAlts) && i.hasSpace() && !inCourse(i.getName())) {
-				tempPop = getSectionPopularity(i, courses);
-
-				if (tempPop < bestPop) {
-					best = i;
-					bestPop = tempPop;
-				} // if
-			} // if
-		} // for
-
-		if (best != null) {
-			best.addStudent();
-			studentTable.put(best, block);
+		// if the student already has a course in the
+		// given block exit the method
+		if (studentTable.containsValue(block)) {
+			return;
 		} // if
+
+		while (true) {
+			best = null;
+			for (Section i : blockTable) {
+
+				// If this student wants this course, and the section has space, and the student
+				// is not already in this course
+				if (student.wantsCourse(i.getName(), inclAlts) && i.hasSpace() && !inCourse(i.getName()) && !invalidCourses.contains(i)) {
+					tempPop = getSectionPopularity(i, courses);
+					
+					if (tempPop < bestPop) {
+						best = i;
+						bestPop = tempPop;
+					} // if
+				} // if
+			} // for
+
+			if (best != null) {
+				boolean linearIsValid = true;
+				if (best.getName().contains("-L")) {
+					linearIsValid = false;
+					if (block < 4) {
+						for (int i = 4; i < 8; i++) {
+							for (Section section : timetable.getTimetable()[i]) {
+								if (section.getName().equals(best.getName()) && section.hasSpace()) {
+									section.addStudent();
+									studentTable.put(section, i);
+									
+									student.setFulfilledReqs(student.getFulfilledReqs() + 1);
+									if(!inclAlts) {
+										student.setFulfilledPrimaryReqs(student.getFulfilledPrimaryReqs() + 1);
+									} // if
+									
+									linearIsValid = true;
+									break;
+								} // if
+							} // for each
+						} // for
+					} else {
+						for (int i = 0; i < 4; i++) {
+							for (Section section : timetable.getTimetable()[i]) {
+								if (section.getName().equals(best.getName()) && section.hasSpace()) {
+									section.addStudent();
+									studentTable.put(section, i);
+									
+									student.setFulfilledReqs(student.getFulfilledReqs() + 1);
+									if(!inclAlts) {
+										student.setFulfilledPrimaryReqs(student.getFulfilledPrimaryReqs() + 1);
+									} // if
+									
+									linearIsValid = true;
+									break;
+								} // if
+							} // for each
+						} // for
+					} // else
+				} // if
+				
+				if (linearIsValid) {
+					best.addStudent();
+					studentTable.put(best, block);
+					
+					student.setFulfilledReqs(student.getFulfilledReqs() + 1);
+					if(!inclAlts) {
+						student.setFulfilledPrimaryReqs(student.getFulfilledPrimaryReqs() + 1);
+					} // if
+					
+					break;
+				} else {
+					invalidCourses.add(best);
+				} // else
+			} else {
+				break;
+			} // else
+		} // while
 	} // createStudentTable
 
 	private int getSectionPopularity(Section sec, ArrayList<Courses> courses) {

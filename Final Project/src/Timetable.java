@@ -26,15 +26,24 @@ public class Timetable {
 		// improve efficiency
 		// ------------------------------------------------------------------------
 
-		BufferedReader in = new BufferedReader(new FileReader("src/Final Project Data/masterTable.csv"));
+		BufferedReader in = new BufferedReader(new FileReader("src/Final Project Data/best_table"));
 		String[] lines = in.lines().toArray(String[]::new);
 
-		for (int i = 0; i < lines.length; i++) {
-			String[] temp = lines[i].split(", ");
-			for (int j = 1; j < temp.length; j++) {
-				String[] temp2 = temp[j].split(" ~");
-				timetable[Integer.parseInt(temp[0])].add(new Section(temp2[0], Integer.parseInt(temp2[1])));
-			} // for
+		for (int i = 17; i < lines.length; i++) {
+			String[] temp = lines[i].split(" ");
+			for(int j = 0; j < temp.length; j += 2) {
+				if(!temp[j].equals("*")) {
+					int index = -1;
+					for(int k = 0; k < courses.size(); k++) {
+						if(courses.get(k).getCourse().equals(temp[j])) {
+							index = k;
+							break;
+						} // if
+					} // for k
+					if(index != -1)
+						timetable[j % 2].add(new Section(temp[j], courses.get(index).getSize()));
+				} // if
+			} // for j
 		} // for i
 
 	} // initializePreMade

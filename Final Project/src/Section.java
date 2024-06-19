@@ -45,4 +45,8 @@ public class Section {
 		return enrolled < maxCap;
 	}
 	
+	public boolean equals(Section other) {
+		return name.equals(other.getName()) && enrolled == other.getEnrolled() && maxCap == other.getMax();
+	}
+	
 }

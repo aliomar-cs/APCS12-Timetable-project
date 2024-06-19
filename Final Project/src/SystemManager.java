@@ -14,35 +14,37 @@ public class SystemManager {
 		students = initStudents();
 		courses = initCourses();
 		timetable = createTable(preMadeTable);
-		initializeStudentTables(inclAlts);
-		
-	//	removeInvalidSections(inclAlts);
-	//	fillGapsWithAlts();
+		// initializeStudentTables(inclAlts);
+
+		//initializeStudentTablesIterative(inclAlts);
+
+		// removeInvalidSections(inclAlts);
+		// fillGapsWithAlts();
 	}
-	
+
 	// Constructs a SystemManager without using a premade table by default
 	public SystemManager() throws IOException {
 		this(false, false);
 	}
-	
+
 	public Timetable getTimetable() {
 		return this.timetable;
 	}
 
 	private Timetable createTable(boolean preMade) throws IOException {
 		Timetable table = new Timetable(courses, students);
-		
+
 		if (preMade) {
 			table.initializePreMade(); // initializes the pre made table. switch back to tables.initialize() after the
 										// timetable class has been modified
 		} else {
 			table.initialize();
-			//System.out.println(table);
+			// System.out.println(table);
 		}
-		
+
 		return table;
 	}
-	
+
 	private ArrayList<Courses> initCourses() throws IOException {
 		ArrayList<Courses> courses = new ArrayList<Courses>();
 
@@ -59,9 +61,9 @@ public class SystemManager {
 					if (temp[2].contains("AP")) {
 						creds = 8;
 					}
-						courses.add(new Courses(temp[1], creds, Integer.parseInt(temp[11]), Integer.parseInt(temp[7]),
-								Integer.parseInt(temp[8]), Integer.parseInt(temp[13]), num));
-						num++;
+					courses.add(new Courses(temp[1], creds, Integer.parseInt(temp[11]), Integer.parseInt(temp[7]),
+							Integer.parseInt(temp[8]), Integer.parseInt(temp[13]), num));
+					num++;
 				} // if
 			} // for j
 		} // for i
@@ -81,7 +83,7 @@ public class SystemManager {
 			String[] temp = lines[i].split(",");
 			if (temp[0].equals("ID")) {
 				tempList.add(temp[1]);
-				//System.out.println(temp[1]);
+				// System.out.println(temp[1]);
 			} else if (temp[0].equals("Course")) {
 				continue;
 			} else {
@@ -89,23 +91,23 @@ public class SystemManager {
 			} // else
 
 		} // for i
-		
+
 		int id = -1;
 		HashMap<String, Boolean> tempMap = new HashMap<String, Boolean>();
-		for(int i = 0; i < tempList.size(); i++) {
-			if((!tempList.get(i).contains("Y") && !tempList.get(i).contains("N")) && i != 0) {
+		for (int i = 0; i < tempList.size(); i++) {
+			if ((!tempList.get(i).contains("Y") && !tempList.get(i).contains("N")) && i != 0) {
 				students.add(new Student(id, tempMap));
 				tempMap = new HashMap<String, Boolean>();
 				id = Integer.parseInt(tempList.get(i));
-			} else if (i == 0){
+			} else if (i == 0) {
 				id = Integer.parseInt(tempList.get(0));
-			} else if(i == tempList.size() - 1){
-				String [] temp = tempList.get(i).split(" ");
+			} else if (i == tempList.size() - 1) {
+				String[] temp = tempList.get(i).split(" ");
 				boolean isAlternative = temp[1].equals("Y");
 				tempMap.put(temp[0], isAlternative);
 				students.add(new Student(id, tempMap));
 			} else {
-				String [] temp = tempList.get(i).split(" ");
+				String[] temp = tempList.get(i).split(" ");
 				boolean isAlternative = temp[1].equals("Y");
 				tempMap.put(temp[0], isAlternative);
 			} // else
@@ -113,21 +115,61 @@ public class SystemManager {
 
 		return students;
 	} // initStudents
-	
+
 	private void initializeStudentTables(boolean inclAlts) {
 		for (int i = 0; i < 8; i++) {
 			for (int j = 0; j < students.size(); j++) {
-				students.get(j).createStudentTimetables(timetable, courses, i, inclAlts);
+				students.get(j).createTableForBlock(timetable, courses, i, inclAlts);
 			} // for
 		} // for
 	} // initializeStudentTables
-	
+
+	@SuppressWarnings("unchecked")
+	private void initializeStudentTablesIterative(boolean inclAlts) throws IOException {
+		double currentPercentage = -1;
+		ArrayList<Student> bestList = new ArrayList<Student>();
+		int size = students.size();
+
+		for (int j = 0; j < size; j++) {
+			for (int i = 0; i < 8; i++) {
+				for (int k = 0; k < size; k++) {
+					students.get((j + k) % students.size()).createTableForBlock(timetable, courses, i, inclAlts);
+					System.out.println("current student: " + k);
+				} // for k
+				
+			} // for i
+			if (currentPercentage < percentStudentsSatisfied(8, false)) {
+				currentPercentage = percentStudentsSatisfied(8, false);
+				bestList = (ArrayList<Student>) students.clone();
+			} // if
+			System.out.println("additive: " + j);
+			students = initStudents();
+		} // for j
+
+		students = bestList;
+
+	} // initializeStudentTables
+
+//	private void checkPercentages(ArrayList<Student>[] studentLists) {
+//		double bestPercentage = -1;
+//		ArrayList<Student> bestList = new ArrayList<Student>();
+//		for(int i = 0; i < studentLists.length; i++) {
+//			students = studentLists[i];
+//			if(percentStudentsSatisfied(8, false) > bestPercentage) {
+//				bestPercentage = percentStudentsSatisfied(8, false);
+//				bestList = (ArrayList<Student>) students.clone();
+//			} // if
+//		} // for i
+//		
+//		students = bestList;
+//	} // checkPercentages
+
 	// Remove course sections that are less than half full
 	public String removeInvalidSections(boolean reassignToAlts) {
 		ArrayList<Section>[] table = timetable.getTimetable();
-		
+
 		String output = "";
-		
+
 		for (int i = 0; i < 8; i++) {
 			for (int j = 0; j < table[i].size(); j++) {
 				if (!table[i].get(j).isValid()) {
@@ -137,46 +179,49 @@ public class SystemManager {
 				} // if
 			} // for
 		} // for
-		
+
 		timetable.setTimetable(table);
-		
+
 		return output;
 	} // removeInvalidSections
-	
-	
-	
+
 	// Remove this section from the timetables of all students
-	// reassignToAlts - whether or not to include alternate courses in the reassignment after being removed from a course
+	// reassignToAlts - whether or not to include alternate courses in the
+	// reassignment after being removed from a course
 	private void ejectStudents(Section sec, int block, boolean reassignToAlts) {
 		HashMap<Section, Integer> removeTgt = new HashMap<Section, Integer>();
-		
+
 		for (Student i : students) {
-			
+
 			// Iterate through all courses this student is in
 			for (Map.Entry<Section, Integer> entry : i.getStudentTimetable().getStudentTable().entrySet()) {
-				
-				// If this section has the same name as the given section and is in the same block, mark for removal
-				// Can't remove the course here because it causes a ConcurrentModificationException
+
+				// If this section has the same name as the given section and is in the same
+				// block, mark for removal
+				// Can't remove the course here because it causes a
+				// ConcurrentModificationException
 				if (entry.getKey().getName().equals(sec.getName()) && entry.getValue() == block) {
 					removeTgt.put(entry.getKey(), entry.getValue());
 				} // if
 			} // for
-			
-			// Remove all courses marked by removeTgt and reassign the student a course for each block removed
+
+			// Remove all courses marked by removeTgt and reassign the student a course for
+			// each block removed
 			for (Map.Entry<Section, Integer> entry : removeTgt.entrySet()) {
 				i.getStudentTimetable().getStudentTable().remove(entry.getKey(), entry.getValue());
 				i.createTableForBlock(timetable, courses, entry.getValue(), reassignToAlts);
 			} // for
-			
+
 			removeTgt.clear();
 		} // for
-		
+
 	}
-	
-	// If a student doesn't have a course in a block, check if you can assign an alternate there
+
+	// If a student doesn't have a course in a block, check if you can assign an
+	// alternate there
 	public void fillGapsWithAlts() {
 		HashMap<Section, Integer> inCourses = null;
-		
+
 		for (Student i : students) {
 			inCourses = i.getStudentTimetable().getStudentTable();
 			for (int j = 0; j < 8; j++) {
@@ -185,114 +230,119 @@ public class SystemManager {
 				} // if
 			} // for
 		} // for
-		
+
 	}
 
 	// Prints the master timetable in tabular form
 	public void printTable() {
-		
+
 		ArrayList<Section>[] table = timetable.getTimetable();
 		boolean hasCourses = true;
 		boolean[] hasBlock = new boolean[8];
-		
+
 		// Print header
-		System.out.printf("%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s%n"
-				, "S1 A", "S1 B", "S1 C", "S1 D", "S2 A", "S2 B", "S2 C", "S2 D");
+		System.out.printf("%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s%n", "S1 A", "S1 B",
+				"S1 C", "S1 D", "S2 A", "S2 B", "S2 C", "S2 D");
 		// %-30.30s meaning:
 		// % to start a thing
 		// - to left align it
 		// 30 to say min 30 characters
 		// other 30 to say max 30 characters
 		// s to say string
-		
+
 		// Print horizontal rule
 		for (int i = 0; i < 207; i++) { // print (length of each column) * 8 + 7 (lines separating columns) "-"s
 			System.out.print("-");
 		} // for
 		System.out.println();
-		
+
 		// Print courses
 		int i = 0; // i iterates through courses
 		String[] printBlock = new String[8]; // What to print for each block in each column
-		while(hasCourses) {
-			
+		while (hasCourses) {
+
 			// j iterates through blocks
 			hasCourses = false; // Stops the loop if no more courses are found
 			for (int j = 0; j < 8; j++) {
-				
+
 				// If there is still a course left in this block's ArrayList
 				if (table[j].size() > i) {
 					hasBlock[j] = true;
 					hasCourses = true;
-					printBlock[j] = String.format("%-12.12s%-13.13s", table[j].get(i).getName(), "Students: " + table[j].get(i).getEnrolled());
+					printBlock[j] = String.format("%-12.12s%-13.13s", table[j].get(i).getName(),
+							"Students: " + table[j].get(i).getEnrolled());
 				} else {
 					printBlock[j] = "";
 				} // else
 			} // for
-			
-			System.out.printf("%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s%n"
-					, printBlock[0], printBlock[1], printBlock[2], printBlock[3], printBlock[4], printBlock[5], printBlock[6], printBlock[7]);
-			
+
+			System.out.printf("%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s%n",
+					printBlock[0], printBlock[1], printBlock[2], printBlock[3], printBlock[4], printBlock[5],
+					printBlock[6], printBlock[7]);
+
 			i++;
 		} // while
-		
+
 	}
-	
+
 	// Prints the master timetable in tabular form
-		public String getFormattedTable() {
-			
-			ArrayList<Section>[] table = timetable.getTimetable();
-			boolean hasCourses = true;
-			boolean[] hasBlock = new boolean[8];
-			String output = "";
-			
-			// Print header
-			output = String.format("%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s%n"
-					, "S1 A", "S1 B", "S1 C", "S1 D", "S2 A", "S2 B", "S2 C", "S2 D");
-			// %-30.30s meaning:
-			// % to start a thing
-			// - to left align it
-			// 30 to say min 30 characters
-			// other 30 to say max 30 characters
-			// s to say string
-			
-			// Print horizontal rule
-			for (int i = 0; i < 207; i++) { // print (length of each column) * 8 + 7 (lines separating columns) "-"s
-				output += ("-");
+	public String getFormattedTable() {
+
+		ArrayList<Section>[] table = timetable.getTimetable();
+		boolean hasCourses = true;
+		boolean[] hasBlock = new boolean[8];
+		String output = "";
+
+		// Print header
+		output = String.format("%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s%n", "S1 A",
+				"S1 B", "S1 C", "S1 D", "S2 A", "S2 B", "S2 C", "S2 D");
+		// %-30.30s meaning:
+		// % to start a thing
+		// - to left align it
+		// 30 to say min 30 characters
+		// other 30 to say max 30 characters
+		// s to say string
+
+		// Print horizontal rule
+		for (int i = 0; i < 207; i++) { // print (length of each column) * 8 + 7 (lines separating columns) "-"s
+			output += ("-");
+		} // for
+		output += "\n";
+
+		// Print courses
+		int i = 0; // i iterates through courses
+		String[] printBlock = new String[8]; // What to print for each block in each column
+		while (hasCourses) {
+
+			// j iterates through blocks
+			hasCourses = false; // Stops the loop if no more courses are found
+			for (int j = 0; j < 8; j++) {
+
+				// If there is still a course left in this block's ArrayList
+				if (table[j].size() > i) {
+					hasBlock[j] = true;
+					hasCourses = true;
+					printBlock[j] = String.format("%-12.12s%-13.13s", table[j].get(i).getName(),
+							"Students: " + table[j].get(i).getEnrolled());
+				} else {
+					printBlock[j] = "";
+				} // else
 			} // for
-			output += "\n";
-			
-			// Print courses
-			int i = 0; // i iterates through courses
-			String[] printBlock = new String[8]; // What to print for each block in each column
-			while(hasCourses) {
-				
-				// j iterates through blocks
-				hasCourses = false; // Stops the loop if no more courses are found
-				for (int j = 0; j < 8; j++) {
-					
-					// If there is still a course left in this block's ArrayList
-					if (table[j].size() > i) {
-						hasBlock[j] = true;
-						hasCourses = true;
-						printBlock[j] = String.format("%-12.12s%-13.13s", table[j].get(i).getName(), "Students: " + table[j].get(i).getEnrolled());
-					} else {
-						printBlock[j] = "";
-					} // else
-				} // for
-				
-				output += String.format("%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s%n"
-						, printBlock[0], printBlock[1], printBlock[2], printBlock[3], printBlock[4], printBlock[5], printBlock[6], printBlock[7]);
-				
-				i++;
-			} // while
-			
-			return output;
-			
-		}
+
+			output += String.format("%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s%n",
+					printBlock[0], printBlock[1], printBlock[2], printBlock[3], printBlock[4], printBlock[5],
+					printBlock[6], printBlock[7]);
+
+			i++;
+		} // while
+
+		return output;
+
+	}
 
 	// Returns the percent of course requests fulfilled
-	// Stats including alternates are weird, likely because including alternates means each student is requesting more courses than they can take
+	// Stats including alternates are weird, likely because including alternates
+	// means each student is requesting more courses than they can take
 	public double percentCoursesSatisfied(boolean inclAlts) {
 		int requests = 0; // number of courses requested
 		int fills = 0; // number of requests satisfied
@@ -302,11 +352,11 @@ public class SystemManager {
 			// HashMap for each loop copied from StackOverflow
 			// Loops over all courses this student requested
 			for (Map.Entry<String, Boolean> entry : i.getCourses().entrySet()) {
-				
+
 				// If this course is not an alternate OR we include alternates
 				if (inclAlts || !entry.getValue()) {
 					requests++;
-					
+
 					// if the student got this course
 					if (i.inCourse(entry.getKey())) {
 						fills++;
@@ -315,7 +365,7 @@ public class SystemManager {
 
 			} // for
 		} // for
-		
+
 		return (double) fills / requests * 100;
 	}
 
@@ -328,18 +378,18 @@ public class SystemManager {
 		int satisfied = 0; // number of students satisfied
 
 		for (Student i : students) {
-			
+
 			// Skip students who did not request 8 non alternate courses for this dataset
 			int requests = 0;
 			// HashMap for each loop copied from StackOverflow
 			// Loops over all courses this student requested
 			for (Map.Entry<String, Boolean> entry : i.getCourses().entrySet()) {
-				
+
 				// If this course is not an alternate OR if we should include alternates
 				if (inclAlts || !entry.getValue()) {
 					requests++;
 				} // if
-				
+
 			} // for
 			if (requests < 8) { // TEMPORARY change. Used to be != 8 but many people have more than 8 courses
 				continue;
@@ -347,16 +397,17 @@ public class SystemManager {
 
 			studentNum++;
 			int fills = 0; // number of requested courses this student got
-			
+
 			// HashMap for each loop copied from StackOverflow
 			// Loops over all courses this student requested
 			for (Map.Entry<String, Boolean> entry : i.getCourses().entrySet()) {
-				
-				// If this course is not an alternate and the student got it OR if we include alternates
+
+				// If this course is not an alternate and the student got it OR if we include
+				// alternates
 				if ((inclAlts || !entry.getValue()) && i.inCourse(entry.getKey())) {
 					fills++;
 				} // if
-				
+
 			} // for
 
 			if (fills >= n) {
@@ -374,7 +425,7 @@ public class SystemManager {
 		for (Student student : students) {
 			System.out.println(student.getId());
 			student.printStudentTable();
-			if(student.getStudentTimetable().getStudentTable().size() == n) {
+			if (student.getStudentTimetable().getStudentTable().size() == n) {
 				count++;
 				System.out.println("Student with " + n + " courses:\nWants:");
 				for (Map.Entry<String, Boolean> entry : student.getCourses().entrySet()) {
@@ -388,22 +439,22 @@ public class SystemManager {
 		} // for each
 		return count;
 	} // printStudentTables
-	
+
 	public String getStudentTables() { // prints and returns number of students with n courses
 		String output = "";
-		
-		for(Student student : students) {
+
+		for (Student student : students) {
 			output += student.getId() + "\n\n";
-			for(Map.Entry<Section, Integer> entry: student.getStudentTimetable().getStudentTable().entrySet()) {
+			for (Map.Entry<Section, Integer> entry : student.getStudentTimetable().getStudentTable().entrySet()) {
 				output += entry.getKey().getName() + " " + entry.getValue() + "\n";
 			} // for each
 			output += "-------------------------\n";
 		} // for each
-		
+
 		return output;
-		
+
 	} // printStudentTables
-	
+
 	// prints and returns timetable of student with the given id
 	public void printOneStudentTable(int id) {
 		for (Student student : students) {
@@ -413,44 +464,44 @@ public class SystemManager {
 			}
 		} // for each
 	}
-	
+
 	// prints the total number of slots for students and the number of slots wasted
 	public void printWaste() {
 		int waste = 0;
 		int total = 0;
 		ArrayList<Section>[] table = timetable.getTimetable();
-		
+
 		for (ArrayList<Section> i : table) {
 			for (Section j : i) {
 				waste += j.getMax() - j.getEnrolled();
 				total += j.getMax();
 			} // for
 		} // for
-		
+
 		System.out.println("Total slots: " + total);
 		System.out.println("Wasted slots: " + waste);
 	}
-	
+
 	public String getWaste() {
 		int waste = 0;
 		int total = 0;
 		String output = "";
-		
+
 		ArrayList<Section>[] table = timetable.getTimetable();
-		
+
 		for (ArrayList<Section> i : table) {
 			for (Section j : i) {
 				waste += j.getMax() - j.getEnrolled();
 				total += j.getMax();
 			} // for
 		} // for
-		
+
 		output += ("Total slots: " + total + "\n");
 		output += ("Wasted slots: " + waste);
-		
+
 		return output;
 	}
-	
+
 	// prints all students with 8/8 requested (NON ALTERNATE) courses
 	public void printEights() {
 		HashMap<Section, Integer> tempTable = null;
@@ -459,20 +510,20 @@ public class SystemManager {
 			tempTable = i.getStudentTimetable().getStudentTable();
 			if (tempTable.size() == 8) {
 				for (Map.Entry<Section, Integer> entry : tempTable.entrySet()) {
-					
+
 					// If any one of the courses this student is in is an alternate
 					if (!i.wantsCourse(entry.getKey().getName(), false)) {
 						print = false;
 					} // if
 				} // for
-				
+
 				if (print) {
 					System.out.println(i.getStudentTimetable());
 				} // if
-				
+
 				print = true;
 			} // if
- 		} // for
+		} // for
 	}
 
 } // SystemManager

@@ -7,7 +7,7 @@ public class TestDriver {
 	public static void main(String[] args) throws IOException {
 
 		// Explains what the SystemManager parameters are
-		boolean preMadeTable = false;
+		boolean preMadeTable = true;
 		boolean includeAlternates = false;
 
 		double prevBest = 0;
@@ -16,21 +16,26 @@ public class TestDriver {
 		String[] lines = in.lines().toArray(String[]::new);
 		prevBest = Double.parseDouble(lines[0]);
 		
+//		SystemManager s = new SystemManager(preMadeTable, includeAlternates);
+//		
+//		System.out.println(s.getStudentTables());
+//		System.out.println(s.percentStudentsSatisfied(8, false));
+		
 		SystemManager s = new SystemManager(preMadeTable, includeAlternates);
-		
-		System.out.println(s.getStudentTables());
-		System.out.println(s.percentStudentsSatisfied(8, false));
+		s.printTable();
 		
 		
-		for (int j = 0; j < 000; j++) {
-
-			System.out.println(j);
-
+		for (int j = 0; j < 00; j++) {
+						
 			SystemManager sm = new SystemManager(preMadeTable, includeAlternates);
-
+			
 			sm.removeInvalidSections(false);
 			sm.fillGapsWithAlts();
-
+			
+			System.out.println("---------------------------------------------------------------");
+			System.out.println(sm.percentStudentsSatisfied(8, false));
+			System.out.println("---------------------------------------------------------------");
+			
 			if (sm.percentStudentsSatisfied(8, false) > prevBest) {
 
 				FileWriter myWriter = new FileWriter("src/Final Project Data/output.txt");
