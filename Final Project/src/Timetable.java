@@ -18,7 +18,7 @@ public class Timetable {
 		}
 	} // Timetable
 
-	public void initializePreMade() throws IOException {
+	public ArrayList<Section>[] initializePreMade(boolean changeTable) throws IOException {
 
 		// ------------------------------------------------------------------------
 		// this is where the csv or txt file with the timetable we already made
@@ -26,27 +26,112 @@ public class Timetable {
 		// improve efficiency
 		// ------------------------------------------------------------------------
 
-		BufferedReader in = new BufferedReader(new FileReader("src/Final Project Data/best_table"));
+		BufferedReader in = new BufferedReader(new FileReader("src/Final Project Data/changedTable"));
 		String[] lines = in.lines().toArray(String[]::new);
 
-		for (int i = 17; i < lines.length; i++) {
+		for (int i = 0; i < lines.length; i++) {
 			String[] temp = lines[i].split(" ");
-			for(int j = 0; j < temp.length; j += 2) {
-				if(!temp[j].equals("*")) {
+			for (int j = 0; j < temp.length; j += 2) {
+				if (!temp[j].equals("*")) {
 					int index = -1;
-					for(int k = 0; k < courses.size(); k++) {
-						if(courses.get(k).getCourse().equals(temp[j])) {
+					for (int k = 0; k < courses.size(); k++) {
+						if (courses.get(k).getCourse().equals(temp[j])) {
 							index = k;
 							break;
 						} // if
 					} // for k
-					if(index != -1)
-						timetable[j % 2].add(new Section(temp[j], courses.get(index).getSize()));
+					if (index != -1)
+						timetable[j / 2].add(new Section(temp[j], courses.get(index).getSize(), j / 2));
 				} // if
 			} // for j
 		} // for i
 
+		if (changeTable) {
+			return changeTable();
+		} // if
+		
+		return timetable;
+
 	} // initializePreMade
+
+	public ArrayList<Section>[] changeTable() throws IOException {
+		
+		Rules rules = new Rules(courses);
+		ArrayList<Section>[] tempTable = this.timetable.clone();
+		
+		Section temp1 = new Section();
+		int index1 = -1;
+		boolean rulesBroken = false;
+		
+		while(temp1.getName().equals("Default") || temp1.getName().contains("-L") || rulesBroken) {
+			rulesBroken = false;
+			int block = (int)(Math.random() * 8);
+			index1 = (int)(Math.random() * timetable[block].size());
+			temp1 = timetable[block].get(index1);
+			
+			if((block >= 0 && block <= 3)) {
+				for(Courses course : rules.getFirstSemester()) {
+					if(course.getCourse().equals(temp1.getName())) {
+						rulesBroken = true;
+						break;
+					} // if
+				} // for each
+			} // if
+			
+			if((block >= 4 && block <= 7)) {
+				for(Courses course : rules.getSecondSemester()) {
+					if(course.getCourse().equals(temp1.getName())) {
+						rulesBroken = true;
+						break;
+					} // if
+				} // for each
+			} // if			
+		} // while
+		
+		Section temp2 = new Section();
+		int index2 = -1;
+		rulesBroken = false;
+		
+		while(temp2.getName().equals("Default") || temp2.getName().contains("-L") || rulesBroken) {
+			rulesBroken = false;
+			int block = (int)(Math.random() * 8);
+			index2 = (int)(Math.random() * timetable[block].size());
+			
+			if(block != temp1.getBlock()) {
+				temp2 = timetable[block].get(index2);
+				
+				if((block >= 0 && block <= 3)) {
+					for(Courses course : rules.getFirstSemester()) {
+						if(course.getCourse().equals(temp2.getName())) {
+							rulesBroken = true;
+							break;
+						} // if
+					} // for each
+				} // if
+				
+				if((block >= 4 && block <= 7)) {
+					for(Courses course : rules.getSecondSemester()) {
+						if(course.getCourse().equals(temp2.getName())) {
+							rulesBroken = true;
+							break;
+						} // if
+					} // for each
+				} // if		
+			} else {
+				rulesBroken = true;
+			} // else
+		} // while
+				
+		tempTable[temp1.getBlock()].set(index1, temp2);
+		tempTable[temp2.getBlock()].set(index2, temp1);
+		
+		int temp = temp1.getBlock();
+		temp1.setBlock(temp2.getBlock());
+		temp2.setBlock(temp);
+		
+		return tempTable;
+		
+	} // changeTable
 
 	public void initialize() throws IOException {
 		Rules rules = new Rules(courses);
@@ -56,7 +141,7 @@ public class Timetable {
 																				// same objects but allows us
 																				// to remove entries from it without
 																				// affecting the courses ArrayList
-		
+
 		ArrayList<Courses> firstSemesterRules = (ArrayList<Courses>) rules.getFirstSemester().clone();
 		ArrayList<Courses> secondSemesterRules = (ArrayList<Courses>) rules.getSecondSemester().clone();
 
@@ -66,9 +151,9 @@ public class Timetable {
 			int currentBlock = (int) (Math.random() * 7); // random block between 0 and 7
 
 			Courses currentClass = removable.get((int) (Math.random() * (removable.size()))); // random course in
-																									// the removable
-																									// courses array
-																									// list
+																								// the removable
+																								// courses array
+																								// list
 			ArrayList<Integer> checkedBlocks = new ArrayList<Integer>();
 
 			checkedBlocks.add(currentBlock);
@@ -84,7 +169,7 @@ public class Timetable {
 				if (checkedBlocks.size() >= 8) {
 					break;
 				} // if
-				//System.out.println(currentBlock);
+					// System.out.println(currentBlock);
 			} // while
 
 			for (int i = 0; i < firstSemesterRules.size(); i++) {
@@ -107,47 +192,45 @@ public class Timetable {
 				} // if
 			} // for
 
-			timetable[currentBlock].add(new Section(currentClass.getCourse(), currentClass.getSize()));
-			
+			timetable[currentBlock].add(new Section(currentClass.getCourse(), currentClass.getSize(), currentBlock));
+
 			// we need to fix the issue with the linear course distribution
 			// it works as intended however there are a lot of linear courses
 			// that do not meet the size requirement in one of the two semesters
 			// thus it gets removed and no longer acts as a linear course
-			if(currentClass.getCourse().contains("-L")) {
-				if(currentBlock > 3) {
-					timetable[currentBlock - 4].add(new Section(currentClass.getCourse(), currentClass.getSize()));
+			if (currentClass.getCourse().contains("-L")) {
+				if (currentBlock > 3) {
+					timetable[currentBlock - 4].add(new Section(currentClass.getCourse(), currentClass.getSize(), currentBlock - 4));
 				} else {
-					timetable[currentBlock + 4].add(new Section(currentClass.getCourse(), currentClass.getSize()));
+					timetable[currentBlock + 4].add(new Section(currentClass.getCourse(), currentClass.getSize(), currentBlock + 4));
 				} // else
 			} // if
 
 			if (timetable[currentBlock].size() > mostClasses) {
 				mostClasses = timetable[currentBlock].size();
 			} // if
-			
+
 			int index = -1;
-			for(int i = 0; i < removable.size(); i++) {
-				if(currentClass.getCourse().equals(removable.get(i).getCourse())) {
+			for (int i = 0; i < removable.size(); i++) {
+				if (currentClass.getCourse().equals(removable.get(i).getCourse())) {
 					index = i;
 				} // if
 			} // for
-			
+
 			removable.get(index).setNumClasses(currentClass.getNumClasses() - 1);
-			
-			if(removable.get(index).getNumClasses() <= 0) {
+
+			if (removable.get(index).getNumClasses() <= 0) {
 				removable.remove(index);
 			} // if
-			
-			//System.out.println("here");
 
 		} // while
 
 	} // initialize
-
+	
 	public ArrayList<Section>[] getTimetable() {
 		return timetable;
 	}
-	
+
 	public void setTimetable(ArrayList<Section>[] other) {
 		this.timetable = other;
 	}

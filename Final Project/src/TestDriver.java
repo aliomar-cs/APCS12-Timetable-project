@@ -9,6 +9,7 @@ public class TestDriver {
 		// Explains what the SystemManager parameters are
 		boolean preMadeTable = true;
 		boolean includeAlternates = false;
+		boolean changeTable = false;
 
 		double prevBest = 0;
 
@@ -16,18 +17,28 @@ public class TestDriver {
 		String[] lines = in.lines().toArray(String[]::new);
 		prevBest = Double.parseDouble(lines[0]);
 		
-//		SystemManager s = new SystemManager(preMadeTable, includeAlternates);
+		SystemManager s = new SystemManager(preMadeTable, includeAlternates, changeTable);
 //		
 //		System.out.println(s.getStudentTables());
 //		System.out.println(s.percentStudentsSatisfied(8, false));
 		
-		SystemManager s = new SystemManager(preMadeTable, includeAlternates);
-		s.printTable();
+//		for (int i = 8; i >= 0; i--) {
+//			System.out.print(i + "/8: " + s.percentStudentsSatisfied(i, false) + "%\n");
+//		} // for
+//		
+		System.out.println(s.percentStudentsSatisfied(0, 5, false, true));
+		System.out.println(s.percentStudentsSatisfied(6, 7, false, true));
+		System.out.println();
 		
+		for (int i = 8; i >= 0; i--) {
+			System.out.print(i + "/8: " + s.percentStudentsSatisfied(i, false) + "%\n");
+		} // for
+		
+		s.printTable();
 		
 		for (int j = 0; j < 00; j++) {
 						
-			SystemManager sm = new SystemManager(preMadeTable, includeAlternates);
+			SystemManager sm = new SystemManager(preMadeTable, includeAlternates, changeTable);
 			
 			sm.removeInvalidSections(false);
 			sm.fillGapsWithAlts();
@@ -68,8 +79,14 @@ public class TestDriver {
 				myWriter.write(sm.getStudentTables());
 
 				myWriter.close();
+				
+				myWriter = new FileWriter("src/Final Project Data/changedTable");
+				myWriter.write(sm.getReadableTable());
+				myWriter.close();
 
 			} // if
+			
+			changeTable = true;
 
 			// sm.printOneStudentTable(1499);
 

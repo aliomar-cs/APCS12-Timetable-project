@@ -1,408 +1,386 @@
 1000
 
+MSC--10--- 6
+MFOOD10--- 2
 MFMP-10--- 3
 MMAP-11--- 4
 MTDRF10--- 0
-MPHED10B-- 7
 MEFWR10--- 5
-MFOOD10--- 2
-MSC--10--- 6
+MPHED10B-- 7
 -------------------------
 1001
 
-MSS--09--- 5
+MMA--09--- 6
 MADEM10--- 3
 MPHE-09B-- 4
 XLDCB09M-- 1
 MADER09--- 2
-MSC--09--- 0
-MMA--09--- 6
 MEN--09--- 7
+MSC--09--- 0
+MSS--09--- 5
 -------------------------
 1002
 
 ACSC-2A--- 6
-MMACS12--- 5
+MENST12C-- 3
 MPREC12H-- 7
 ASTA-12--- 1
-MENST12C-- 3
+MMACS12--- 5
 MCH--11--- 0
 -------------------------
 1003
 
-MSS--10--- 3
 MSC--10--- 0
+MSS--10--- 3
 -------------------------
 1004
 
 MDRM-12--- 3
-MCMCL12--- 2
-MIMCB12--L 3
-YED--2FX-L 0
-MIMCB12--L 7
-YED--2FX-L 4
-MVAST12--- 5
 MTDRF11--- 6
+MCMCL12--- 2
+MVAST12--- 5
 -------------------------
 1005
 
-MMUOR10S-L 3
-MTDRF10--- 0
-MMUOR10S-L 7
+MMEDD10--- 6
 MFOOD10--- 2
-MCMPS10C-- 4
+MTDRF10--- 0
 MSC--10C-- 1
+MCMPS10C-- 4
 -------------------------
 1006
 
+MCH--11--- 3
+MINST12C-- 0
 MPH--11--- 6
 MLTST11C-- 2
-MMACS12--- 5
-MINST12C-- 0
-ASTA-12--- 1
 MCLE-10--- 4
 MPREC11H-- 7
-MCH--11--- 3
+ASTA-12--- 1
+MMACS12--- 5
 -------------------------
 1007
 
 MSC--09--- 4
-MSS--09--- 5
 MADEM10--- 1
 MADD-09--- 0
-MMA--09H-- 3
 MEN--09--- 2
+MSS--09--- 5
+MMA--09H-- 3
 -------------------------
 1008
 
-MAE--09--- 3
-MPHE-09--L 7
-XC---09--L 4
-MMA--09--- 2
 MSC--09--- 5
-XC---09--L 0
-MEN--09--- 1
 MFR--12--- 6
+MPHE-09--L 7
+MEN--09--- 1
 MPHE-09--L 3
+MSS--09--- 0
+MAE--09--- 3
+MMA--09--- 2
 -------------------------
 1009
 
 MEVSC12C-- 1
 MODED12--- 4
-MEVSC11--- 5
 MATPH12--- 3
+MEVSC11--- 5
 -------------------------
 1010
 
 MMACS11--- 5
-MEFWR10--- 6
 MFMP-10H-- 7
-YCPA-0AX-L 0
-MSS--10--- 3
-YCPA-0AX-L 4
 MFOOD10--- 2
+MEFWR10--- 6
 MPHED10G-- 1
+MSS--10--- 3
 -------------------------
 1011
 
-YCPA-1AXE- 1
-XBA--09G-- 0
+MACLV11--- 2
 MPREC11--- 4
-MSP--11--- 5
-YED--1EX-L 2
+XBA--09G-- 0
+YCPA-1AXE- 1
 MCMPS11--- 3
+MSP--11--- 5
 MPH--11--- 7
-YED--1EX-L 6
 -------------------------
 1012
 
-MGRPR12--L 1
-MIMJB12--L 0
-MCH--12--- 2
-MIMCB12--L 3
-ACAL-12--- 6
-MGRPR12--L 5
-MIMCB12--L 7
-MIMJB12--L 4
 MLTST12--- 3
+AELC-12--- 5
+ACAL-12--- 6
+MCH--12--- 2
+MGMT-12L-- 1
 -------------------------
 1013
 
-MDR--09--- 5
-XLDCB09M-- 1
-MPHE-09G-- 0
-MSS--09--- 7
 MMA--09--- 6
-XLEAD09--- 4
-MEN--09E-- 2
 MSC--09--- 3
+MSS--09--- 7
+XLDCB09M-- 1
+XLEAD09--- 4
+MPHE-09G-- 0
+MEN--09E-- 2
+MDR--09--- 5
 -------------------------
 1014
 
-MFMP-10--- 7
-MSS--10--- 5
-MEFWR10--- 4
 MSC--10--- 2
-MIMG-12--- 3
-MFOOD10--- 0
+MEFWR10--- 4
+MSS--10--- 5
 YPA--0CX-- 1
+MIMG-12--- 3
+MFMP-10--- 7
+MFOOD10--- 0
 -------------------------
 1015
 
-YLRA-1AX-L 6
-MWEX-2A--L 3
-MFOOD11--- 5
 MWEX-2A--L 7
-YLRA-1AX-L 2
+MFOOD11--- 5
 MPREC11--- 0
 MDRM-11--- 1
+MDCF-11--- 3
 -------------------------
 1016
 
 MPH--11--- 1
 MLFSC11--- 0
-MCMCL12--- 2
-YLRA-2AX-L 7
-MSP--12--- 5
-YLRA-2AX-L 3
-MATPH12--- 6
 MENFP12--- 4
+MSP--12--- 5
+MCH--12--- 7
+MCMCL12--- 2
+MATPH12--- 6
 -------------------------
 1017
 
-MTEXP10D-- 6
 MEFWR10--- 4
 MSC--10--- 0
-MDCF-10--- 3
-YLRA-0AX-L 3
-MBIT-11 5
-YLRA-0AX-L 7
 MPHED10G-- 1
+MBIT-11 5
+MTEXP10D-- 6
+MFMP-10--- 7
+MDCF-10--- 3
 -------------------------
 1018
 
 MINST12--- 5
-YCPA-1AXE- 1
-MCMCC11--L 2
-MLFSC11--- 0
-MIMG-12--- 3
-MCMCC11--L 6
 MCLE-10--- 4
+MCMCC11--L 6
 MPREC11H-- 7
+MLFSC11--- 0
+YCPA-1AXE- 1
+MIMG-12--- 3
 -------------------------
 1019
 
-MSC--09--- 4
-MSS--09--- 5
-MFR--09--- 3
-MPHE-09G-- 0
 MMA--09--- 6
-MEN--09--- 1
 MADIT09--- 2
+MSC--09--- 4
+MPHE-09G-- 0
+MEN--09--- 1
+MFR--09--- 3
+MSS--09--- 5
 -------------------------
 1020
 
-MWBDV10IT- 2
-MMAP-11--- 4
+MSP--10--- 7
 MSS--10C-- 3
 MSC--10C-- 0
-YED--0BX-L 1
-MSP--10--- 7
-YED--0BX-L 5
+MMAP-11--- 4
+MWBDV10IT- 2
 -------------------------
 1021
 
 MMACS11--- 5
+MADEM10--- 2
+MSP--10--- 7
 MPHED10--- 0
 MCMPR11W-- 4
-YLRA-0AX-L 3
 MSC--10C-- 1
-YLRA-0AX-L 7
 -------------------------
 1022
 
-XBA--09G-- 0
+MFOOD12--- 1
 MWWK-12--- 5
 MWPM-11--- 4
-MFOOD12--- 1
-MFR--11--- 6
 MVAPH12--- 7
+XBA--09G-- 0
+MFR--11--- 6
 -------------------------
 1023
 
-MFMP-10--- 7
 MPHED10B-- 4
-MEFWR10--- 5
-MFOOD10--- 2
-MWWK-10--- 3
-MSP--10--- 0
 MSC--10--- 6
+MFOOD10--- 2
+MEFWR10--- 5
+MSP--10--- 0
+MFMP-10--- 7
+MWWK-10--- 3
+MTPOW10--- 1
 -------------------------
 1024
 
+MCMPS11--- 6
 MACLV11--- 2
+MEPSS11--- 0
 MPREC11--- 4
 MTAUT12--- 1
-MEPSS11--- 0
-MCMPS11--- 6
 MWWK-11--- 3
 MCH--11--- 5
 -------------------------
 1025
 
-MAE--09--- 3
-MEN--09--- 4
-MADW-09--- 1
-MMA--09--- 2
-MPHE-09G-- 0
 MSC--09--- 5
+MEN--09--- 4
+MPHE-09G-- 0
+MADW-09--- 1
+MAE--09--- 3
 MSS--09--- 6
+MMA--09--- 2
 -------------------------
 1026
 
-MWEX-2A--L 3
-MWEX-2B--L 6
-MWEX-2A--L 7
+YLAW-2CX-- 0
 MFOOD12--- 1
+MWEX-2A--L 7
+MLST-12--- 3
 MENFP12--- 4
-MWEX-2B--L 2
 -------------------------
 1027
 
 MMACS11--- 5
-MEFWR10--- 6
 MFMP-10H-- 7
-MTPOW10--- 1
-MSS--10--- 3
-MCMPR11W-- 4
+MEFWR10--- 6
 MSC--10--- 0
+MCMPR11W-- 4
+MSS--10--- 3
+MTPOW10--- 1
 -------------------------
 1028
 
-MFMP-10H-- 7
-MCMPS10--- 2
-MMACS11--- 4
 MTEAR10--L 5
-YCPA-0AXE- 0
-MTEAR10--L 1
 MSC--10--- 6
+MFMP-10H-- 7
+YCPA-0AXE- 0
+MCMPS10--- 2
 MTDRF10--- 3
+MTEAR10--L 1
+MMACS11--- 4
 -------------------------
 1029
 
-MFMP-10--- 3
 MPHED10B-- 4
+MSC--10--- 6
+MFOOD10--- 2
+MFMP-10--- 3
 MSS--10--- 7
 MEFWR10--- 5
 YPA--0CX-- 1
-MFOOD10--- 2
 MSP--10--- 0
-MSC--10--- 6
 -------------------------
 1030
 
-MFOOD12--- 2
-MTEAD12--- 7
 MEVSC12C-- 1
 YLAW-2CX-- 0
-MENFP12--- 4
+MTEAD12--- 7
 MACLV12--- 6
+MENFP12--- 4
+MFOOD12--- 2
 -------------------------
 1031
 
-MPH--11--- 6
-YCPA-1AXE- 1
-MACLV11--- 2
-MPREC11--- 4
-MCLE-10--- 7
 MFOOD11--- 5
+MPH--11--- 6
+MACLV11--- 2
 MEPSS11--- 0
+MCLE-10--- 7
+MPREC11--- 4
+YCPA-1AXE- 1
 MCMPS11--- 3
 -------------------------
 1032
 
+MINST12--- 6
+MPH--12--- 1
+MPH--11--- 2
+MCALC12--- 7
 MENFP12--Y 3
 MMACS11--- 4
-MCALC12--- 7
-MPH--11--- 2
 MSPLG11--- 5
-MPH--12--- 1
-MINST12--- 6
 -------------------------
 1033
 
-MPREC11--- 4
 MPH--11--- 1
 MEPSS11--- 0
+MPREC11--- 4
 MCMPS11--- 3
 -------------------------
 1034
 
 MADEM10--- 2
-MFMP-10H-- 7
-MTPOW10--- 1
-MFOOD10--- 3
 MPHED10B-- 4
-YCPA-0AXE- 0
-MEFWR10--- 5
 MSC--10--- 6
+MFMP-10H-- 7
+YCPA-0AXE- 0
+MFOOD10--- 3
+MEFWR10--- 5
+MTPOW10--- 1
 -------------------------
 1035
 
 MADEM10--- 1
+MSS--09C-- 0
 MPHE-09--L 7
-XBA--09C-L 0
-XBA--09C-L 4
+MPHE-09--L 3
 MSC--09C-- 2
 MFR--11--- 6
-MPHE-09--L 3
+MEN--09C-- 4
 -------------------------
 1036
 
-MSJ--12--- 3
-MCTWR11--- 6
-MCLE-10--- 2
-MPREC11--- 4
 MPH--11--- 1
-MLFSC11--- 0
-MSP--11--- 5
 MACC-12--- 7
+MLFSC11--- 0
+MCLE-10--- 2
+MSJ--12--- 3
+MPREC11--- 4
+MSP--11--- 5
+MCTWR11--- 6
 -------------------------
 1037
 
+MMEDD10--- 6
 MFMP-10H-- 7
-YCPA-0AX-L 0
 MVAPH10--- 2
 MFOOD10--- 3
-YCPA-0AX-L 4
-MMEDD10--- 6
-MSC--10--- 5
 MPHED10G-- 1
+MSC--10--- 5
 -------------------------
 1038
 
-MCLE-10--- 0
-MCTWR11--- 6
 MODED11--- 5
-MEVSC11--- 7
 MTAUT11--- 3
-MFOM-11--- 4
+MCLE-10--- 0
 MFOOD11--- 2
+MFOM-11--- 4
+MEVSC11--- 7
+MCTWR11--- 6
 -------------------------
 1039
 
-MSS--10--- 3
-MPHED10B-- 7
 MMEDD10--- 6
-MEFWR10--- 5
-MFOOD10--- 2
-MSP--10--- 0
 MWPM-10--- 4
+MFOOD10--- 2
+MSS--10--- 3
+MEFWR10--- 5
+MPHED10B-- 7
+MSP--10--- 0
 -------------------------
 1040
 
-MSS--10--- 3
 MSC--10--- 0
+MSS--10--- 3
 -------------------------
 1041
 
@@ -412,508 +390,486 @@ MVAPH12--- 7
 -------------------------
 1042
 
+MSC--10--- 0
+MADEM10--- 1
+MEFWR10--- 5
 MMACS11--- 4
 MSS--10--- 6
-MADEM10--- 1
-MSC--10--- 0
-YLRA-0AX-L 3
-MEFWR10--- 5
-YLRA-0AX-L 7
+MFR--10--- 7
 -------------------------
 1043
 
-MMAP-11--- 4
-MLST-12--- 3
-YED--1DX-- 0
 MCMPS11--- 6
-MEVSC11--- 5
+MLST-12--- 3
+MMAP-11--- 4
+YED--1DX-- 0
 MFOOD11--- 2
 MVAPH11--- 1
+MEVSC11--- 5
 -------------------------
 1044
 
-XC---09--L 4
-MPHE-09G-- 3
+MADGE09D-- 7
 MSC--09C-- 2
 MFR--11--- 6
-XC---09--L 0
-MADGE09D-- 7
+MEN--09C-- 4
+MPHE-09G-- 3
+MSP--09--- 1
 -------------------------
 1045
 
-YLRA-1AX-L 6
-YED--1DX-- 0
 MSC--10--- 4
-YLRA-1AX-L 2
-MTROB11--- 1
+MACLV11--- 2
+MTDRF11--- 6
+YED--1DX-- 0
 MWWK-11--- 3
+MTROB11--- 1
 -------------------------
 1046
 
 MPREC12H-- 5
-MIMJB12--L 0
-MCH--12--- 2
-MIMCB12--L 3
+YLAW-2CX-- 0
 ACAL-12--- 6
-MIMCB12--L 7
-MIMJB12--L 4
+MCH--12--- 2
 -------------------------
 1047
 
-MFMP-10--- 3
-MEFWR10--- 4
-MMEDD10--- 6
-MSS--10--- 7
 MDRM-10--- 2
-MSP--10--- 0
-MSC--10--- 5
+MMEDD10--- 6
+MEFWR10--- 4
+MFMP-10--- 3
+MSS--10--- 7
 MPHED10G-- 1
+MSC--10--- 5
+MSP--10--- 0
 -------------------------
 1048
 
-MCLE-10--- 0
 MINST12--- 5
-MCTWR11--- 6
-YCPA-1AX-L 7
+MCLE-10--- 0
 MCMPR11W-- 4
-YCPA-1AX-L 3
 MFOOD11--- 2
 MVAPH11--- 1
+MPH--11--- 7
+MCTWR11--- 6
 -------------------------
 1049
 
+MLFSC11--- 6
+MEPSS11--- 3
+YPA--1CX-- 1
 MCLE-10--- 2
 MFOM-11--- 4
 MSP--10--- 0
-YPA--1CX-- 1
-MEPSS11--- 3
-MLFSC11--- 6
+MFR--10--- 7
 -------------------------
 1050
 
-MSS--09C-- 4
+MSC--09C-- 2
+MADEM10--- 3
 MMA--09C-- 7
 MADD-09--- 0
-MSC--09C-- 2
+MSS--09C-- 4
 MFR--11--- 6
+MSP--09--- 1
 -------------------------
 1051
 
-MIMCB11--L 2
-MIMJB11--L 1
-MIMJB11--L 5
-MIMCB11--L 6
 MINST12C-- 0
+MPREC11H-- 7
 MCH--12--- 4
 MATPH12--- 3
-MPREC11H-- 7
+MCLE-10--L 6
+MCLE-10--L 2
+MCH--11--- 5
 -------------------------
 1052
 
-MPHED10--L 5
-YED--0AX-L 3
-YED--0AX-L 7
-MPHED10--L 1
-MEFWR10--- 4
-MFOOD10--- 2
-MAC--11--- 0
 MSC--10--- 6
+MFOOD10--- 2
+MEFWR10--- 4
+MPHED10--L 1
+MSS--10--- 3
+MFMP-10H-- 7
+MAC--11--- 0
+MPHED10--L 5
 -------------------------
 1053
 
-MFOOD12--- 2
-MENFP12--- 6
-MENT-12--- 4
 YLAW-2CX-- 0
-YCPA-2AX-L 5
-YCPA-2AX-L 1
 MACC-12--- 7
+MENT-12--- 4
+MENFP12--- 6
+MSP--12--- 5
+MFOOD12--- 2
 -------------------------
 1054
 
-MFMP-10--- 3
-MCMPS10--- 2
-MCLE-10--- 5
 MPHED10B-- 4
-MFOOD10--- 0
+MFMP-10--- 3
+MCLE-10--- 5
+MCMPS10--- 2
 MFR--12--- 6
 MSC--10--- 7
+MFOOD10--- 0
 -------------------------
 1055
 
-MFMP-10--- 3
 MSPLG10--L 2
+MFMP-10--- 3
+MSC--10--- 5
 MMACS11--- 4
 MPHED10B-- 7
-MSPLG10--L 6
 MSP--10--- 0
-MSC--10--- 5
+MSPLG10--L 6
 -------------------------
 1056
 
-MLST-12--- 1
-MSP--12--- 5
 MTDRF12--- 2
-MPREC11--- 0
+MLST-12--- 1
 MATPH12--- 3
 MENFP12--- 4
+MPREC11--- 0
+MSP--12--- 5
+MEVSC11--- 7
 -------------------------
 1057
 
-MPH--11--- 6
-MPREC11--- 4
-MCLE-10--- 7
-MFOOD11--- 5
-MCMCL12--- 2
-MCMPS11--- 0
-YPA--1CX-- 1
 MCH--11--- 3
+MFOOD11--- 5
+MPH--11--- 6
+YPA--1CX-- 1
+MCLE-10--- 7
+MCMPS11--- 0
+MPREC11--- 4
+MCMCL12--- 2
 -------------------------
 1058
 
-MFOOD12--- 2
-MWWK-12--- 5
-MTAUT12--- 1
-MENFP12--- 4
-MACLV12--- 6
 YED--2CX-- 7
+MWWK-12--- 5
+MACLV12--- 6
+MENFP12--- 4
+MTAUT12--- 1
+MFOOD12--- 2
 -------------------------
 1059
 
-MCLE-10--- 0
-MLST-12--- 2
-MSP--12--- 5
+MINST12--- 6
 MPH--12--- 1
+MLST-12--- 2
+MCLE-10--- 0
 MATPH12--- 3
 MENFP12--- 4
+MSP--12--- 5
 -------------------------
 1060
 
-XLDCB09S-L 5
-MSS--09C-- 4
-XLDCB09S-L 1
+MSC--09C-- 2
 MMA--09C-- 7
 MADD-09--- 0
-MPHE-09G-- 3
-MSC--09C-- 2
+MSS--09C-- 4
 MFR--11--- 6
+MPHE-09G-- 3
 -------------------------
 1061
 
+MFOOD12--- 1
+ACAL-12--- 6
+MCH--12--- 4
+MPREC12H-- 7
 APHM-12--- 3
 MMACS12--- 5
-MPREC12H-- 7
-YED--2DX-L 2
-MCH--12--- 4
-MFOOD12--- 1
-YED--2DX-L 6
 -------------------------
 1062
 
-MSJ--12--- 3
 MINST12--- 5
-MCALC12--- 7
 MFOOD12--- 1
+MSJ--12--- 3
 MENFP12--- 4
+MCALC12--- 7
 -------------------------
 1063
 
 MLST-12--- 1
-APHM-12--- 3
-MCALC12--- 5
 MCH--12--- 2
+MCALC12--- 5
 MPGEO12--- 7
+APHM-12--- 3
 -------------------------
 1064
 
-MMUOR10S-L 3
-MPHED10--- 0
-MMUOR10S-L 7
-MMEDD10--- 6
 MDRM-10--- 2
-MCMPS10C-- 4
+MMEDD10--- 6
+MSP--10--- 7
+MPHED10--- 0
 MSC--10C-- 1
+MCMPS10C-- 4
 -------------------------
 1065
 
-MENST12--- 5
-MPH--11--- 2
-MCMCC12--L 0
 MPH--12--- 3
+YLAW-2CX-- 0
+MPH--11--- 2
+MENST12--- 5
 MTAUT12--- 1
-MCMCC12--L 4
 -------------------------
 1066
 
-MMUCB10--L 4
-MEFWR10--- 6
-MPHED10--L 5
-MFOOD10--- 3
-MFMP-10--- 7
-MMUCB10--L 0
-MPHED10--L 1
 MDRM-10--- 2
+MFOOD10--- 3
+MEFWR10--- 6
+MPHED10--L 1
+MPHED10--L 5
+MFMP-10--- 7
 -------------------------
 1067
 
+MADEM10--- 3
 MSS--09C-- 0
-MMA--09C-- 7
 MADER09--- 2
+MFR--12--- 6
+MMA--09C-- 7
 MEN--09C-- 4
 MSP--09--- 1
-MFR--12--- 6
 -------------------------
 1068
 
 MADEM10--- 2
-MSS--09--- 5
-MSP--09--- 3
 MPHE-09B-- 4
-MSC--09--- 0
+MSP--09--- 3
 MEN--09--- 7
+MSC--09--- 0
+MSS--09--- 5
 XLDCE09NM- 1
 -------------------------
 1069
 
-MSS--09--- 5
 MPHE-09B-- 4
-MADW-09--- 1
 MADER09--- 2
-MSC--09--- 0
-MEN--09--- 7
+MADW-09--- 1
 MFR--12--- 6
+MEN--09--- 7
+MSC--09--- 0
+MSS--09--- 5
 -------------------------
 1070
 
-MSP--12--- 5
-YED--2DX-L 2
-MCH--12--- 7
+YPSYC1AX-- 6
 MPH--12--- 1
+MLST-12--- 3
 MENFP12--- 4
 MATPH12D-- 0
-YED--2DX-L 6
+MSP--12--- 5
+MCH--12--- 7
 -------------------------
 1071
 
-MFMP-10--- 3
 MPHED10B-- 4
-MEFWR10--- 5
 MFOOD10--- 2
-YED--0AX-- 0
+MFMP-10--- 3
 MFR--12--- 6
+YED--0AX-- 0
+MEFWR10--- 5
 MSC--10--- 7
 -------------------------
 1072
 
+MDRM-10--- 2
+MMA--09--- 6
+MSC--10--- 0
 MMAP-11--- 4
 MSS--10--- 3
-YPR--0BX-- 5
 MPHED10B-- 7
-MSC--10--- 0
-MMA--09--- 6
-MDRM-10--- 2
+YPR--0BX-- 5
+MTPOW10--- 1
 -------------------------
 1073
 
-MWWK-12--- 5
 MCH--12--- 2
-MIT--11--- 1
+MWWK-12--- 5
 MATPH12--- 3
-MENFP12--- 4
 MACLV12--- 6
+MENFP12--- 4
+MIT--11--- 1
 -------------------------
 1074
 
+XSIEP2F--- 5
 XSIEP2D--- 4
 XSIEP2C--- 1
-XSIEP2G--- 0
 XSIEP2H--- 7
-XSIEP2F--- 5
+XSIEP2G--- 0
 -------------------------
 1075
 
-MTROB11--L 5
-MCTWR11--- 3
-MPH--11--- 7
 MTDRF12--- 2
+MCTWR11--- 3
+MTDRF11--- 6
 MCMCL12--- 4
 MPREC11--- 0
-MTROB11--L 1
-MTDRF11--- 6
+MPH--11--- 7
 -------------------------
 1076
 
 MMACS11--- 5
-MVAPH10--- 2
 YCPA-0AXE- 0
+MVAPH10--- 2
 MSS--10C-- 3
-MCMPS10C-- 4
 MSC--10C-- 1
+MCMPS10C-- 4
 MFOOD10--- 6
 -------------------------
 1077
 
-MDNC-09M-L 5
-MDNC-09M-L 1
 MEN--09--- 4
-MMA--09--- 2
 MPHE-09G-- 0
 MDNC-09PT- 3
 MSS--09--- 6
+MMA--09--- 2
+MSP--09--- 1
 -------------------------
 1078
 
-MDNCM10--L 2
-MFMP-10--- 7
-MDNC-10--L 0
-MDNC-10--L 4
-MEFWR10--- 5
-MDNCM10--L 6
+MDMD-12D-- 6
 MTDRF10--- 3
+MEFWR10--- 5
+MFMP-10--- 7
+MWBDV10IT- 2
 -------------------------
 1079
 
-MSS--09--- 5
-MADEM10--- 1
-MPHE-09B-- 4
-MSC--09--- 0
 MMA--09--- 6
+MPHE-09B-- 4
+MADEM10--- 1
 MEN--09E-- 2
+MSC--09--- 0
+MSS--09--- 5
 -------------------------
 1080
 
 MADEM10--- 2
-MFR--09--- 3
+MSC--09--- 5
 MEN--09--- 4
 MPHE-09G-- 0
+MFR--09--- 3
 MDNC-09F-- 1
-MSC--09--- 5
 MSS--09--- 6
 -------------------------
 1081
 
-MWH--12--- 5
-MTROB12--L 0
-MENFP12--- 6
-MTROB12--L 4
-MCH--12--- 2
-MIMCB12--L 3
+YLAW-2CX-- 0
+YCPA-2AXE- 7
 MPH--12--- 1
-MIMCB12--L 7
+MCH--12--- 2
+MCALC12--- 5
+MENFP12--- 6
 -------------------------
 1082
 
-MVAPH10--- 2
-MSS--10--- 3
 MMEDD10--- 6
-MFOOD10--- 0
+MWPM-10--- 4
+MVAPH10--- 2
 MCMPS10--- 7
 MSC--10--- 5
-MWPM-10--- 4
+MSS--10--- 3
+MFOOD10--- 0
 -------------------------
 1083
 
 MDNCM12--L 1
-MDNC-12--L 0
-MDNCM12--L 5
-MDNCN12--- 3
-MDNC-12--L 4
-MATPH12--- 6
 MACC-12--- 7
+MDNCN12--- 3
+MAC--11--- 0
+MSP--12--- 5
+MATPH12--- 6
 -------------------------
 1084
 
-MMACS11--- 5
 MIDS-0C--- 0
+MMACS11--- 5
 MCLE-10--- 2
-YLRA-0AX-L 3
-MCMPS10C-- 4
-MFR--11--- 6
 MSC--10C-- 1
-YLRA-0AX-L 7
+MCMPS10C-- 4
+MPHED10B-- 7
+MFR--11--- 6
 -------------------------
 1085
 
+MPHED10B-- 4
 MFMP-10H-- 7
 MVAPH10--- 2
-XBA--09G-- 0
-MSS--10--- 3
-MPHED10B-- 4
 MSC--10--- 5
+MSS--10--- 3
+XBA--09G-- 0
 -------------------------
 1086
 
-MDNCM10--L 2
-MDNTP10--- 5
 MFOOD10--- 3
-MDNC-10--L 0
-MDNC-10--L 4
 MCMPS10--- 7
-MDNCM10--L 6
+MMAP-11--- 4
+MDNTP10--- 5
 -------------------------
 1087
 
-MCMPS10--- 2
-MSS--10--- 6
+MWPM-10--- 4
 MADEM10--- 3
 MPHED10B-- 7
+MCMPS10--- 2
+MSC--10--- 5
 YPA--0CX-- 1
 MSP--10--- 0
-MSC--10--- 5
-MWPM-10--- 4
+MSS--10--- 6
 -------------------------
 1088
 
-XBA--09G-- 0
+MCTWR11--- 3
 MCLE-10--- 7
 MWPM-11--- 4
-MCTWR11--- 3
-MEVSC11--- 5
 MFOOD11--- 2
+XBA--09G-- 0
+MEVSC11--- 5
 -------------------------
 1089
 
-MFMP-10--- 3
-MEFWR10--- 4
-MMEDD10--- 6
-MSS--10--- 7
 MDRM-10--- 2
-MSP--10--- 0
-MSC--10--- 5
+MMEDD10--- 6
+MEFWR10--- 4
+MFMP-10--- 3
+MSS--10--- 7
 MPHED10G-- 1
+MSC--10--- 5
+MSP--10--- 0
 -------------------------
 1090
 
-MCTWR11--- 6
+MEPSS11--- 3
 MCLE-10--- 2
 MENT-12--- 4
-MEPSS11--- 3
 MSC--10--- 5
 MAC--11--- 0
+MCTWR11--- 6
 -------------------------
 1091
 
-MENFP12--- 5
+MTDRF12--- 2
 MCLC-12--- 4
-MAC--11--- 0
+MENFP12--- 5
 MACLV12--- 6
+MAC--11--- 0
 -------------------------
 1092
 
-MWBDV10IT- 2
 MIDS-0C--- 0
-YCPA-0AX-L 0
 MTEAR10--L 5
 MSS--10C-- 3
-YCPA-0AX-L 4
 MTEAR10--L 1
+MWBDV10IT- 2
 -------------------------
 1093
 
+YLAW-2CX-- 0
 MDNCM12--L 1
-MDNC-12--L 0
-MDNCM12--L 5
-MDNC-12--L 4
 MATPH12--- 7
 MENST12C-- 3
 MTDRF11--- 6
@@ -923,779 +879,749 @@ MTDRF11--- 6
 MADEM10--- 2
 MMACS11--- 5
 MSS--10C-- 3
-MPHED10B-- 7
 MSC--10C-- 0
-MFMP-10C-- 1
+MPHED10B-- 7
 MCMPS10C-- 4
+MFMP-10C-- 1
 -------------------------
 1095
 
-YCPA-1AX-L 7
+ACSC-2A--- 6
 MPH--11--- 1
-MMACS12--- 5
-YCPA-1AX-L 3
-YED--1EX-L 2
+MPREC11H-- 7
 MCMCL12--- 4
+MCLE-10--- 3
+MMACS12--- 5
 MCH--11--- 0
-YED--1EX-L 6
 -------------------------
 1096
 
-MTPOW10--- 1
-MSPLG10--L 2
-MFMP-10--- 7
 MPHED10B-- 4
-MSS--10--- 5
+MSPLG10--L 2
 MSC--10--- 0
+MSS--10--- 5
 MSPLG10--L 6
+MFMP-10--- 7
+MTPOW10--- 1
 MWWK-10--- 3
 -------------------------
 1097
 
-MFMP-10--- 3
-YCPA-0AX-L 0
-YCPA-0AX-L 4
 MMEDD10--- 6
-MEFWR10--- 5
 MFOOD10--- 2
-MSC--10--- 7
+MFMP-10--- 3
 MPHED10G-- 1
+MCMPR11W-- 4
+MEFWR10--- 5
+MSC--10--- 7
 -------------------------
 1098
 
-MDNCM11--L 0
-MWH--12--- 5
-MCH--11--- 1
-MDNC-11--L 6
-MDNCM11--L 4
-MCLE-10--- 7
-MDNC-11--L 2
 MCTWR11--- 3
+MDNCM11--L 4
+YPSYC1AX-- 6
+MDNCM11--L 0
+MCLE-10--- 7
+MCH--11--- 1
+MWH--12--- 5
 -------------------------
 1099
 
-YPSYC1AX-- 6
-MCH--11--- 1
-YCPA-1AX-L 7
-MPREC11--- 4
-MLTST11C-- 2
-MMACS12--- 5
-YCPA-1AX-L 3
 MINST12C-- 0
+YPSYC1AX-- 6
+MLTST11C-- 2
+MPREC11--- 4
+MCH--11--- 1
+MCLE-10--- 3
+MMACS12--- 5
 -------------------------
 1100
 
+MSC--09C-- 2
 MADEM10--- 1
+MSS--09C-- 0
 MFR--09--- 3
 MMA--09C-- 7
-XBA--09C-L 0
-XBA--09C-L 4
-MSC--09C-- 2
+MEN--09C-- 4
 -------------------------
 1101
 
-YCPA-1AXE- 1
-YCPA-1AX-L 7
 ACSC-2A--- 6
-MMACS12--- 5
-YCPA-1AX-L 3
-MCMCL12--- 2
-MCMPS11--- 0
 MCMPR12W-- 4
+MCMPS11--- 0
+MPREC12H-- 7
+YCPA-1AXE- 1
+MCLE-10--- 3
+MCMCL12--- 2
+MMACS12--- 5
 -------------------------
 1102
 
-MMUCB10--L 4
 MFMP-10H-- 7
-MPHED10--L 5
-MMUCB10--L 0
-MSS--10--- 3
-MPHED10--L 1
 MSC--10--- 2
+MPHED10--L 1
 MFR--12--- 6
+MSS--10--- 3
+MPHED10--L 5
+MVAST10--- 0
 -------------------------
 1103
 
-MDNCM10--L 2
 MFMP-10H-- 7
-MCH--11--- 1
-MSS--10--- 3
-MDNC-10--L 0
-MDNC-10--L 4
+MPH--11--- 6
+MLFSC11--- 4
 MSC--10--- 5
-MDNCM10--L 6
+MSS--10--- 3
+MCH--11--- 1
+MCMPS10--- 2
 -------------------------
 1104
 
+MMA--09--- 6
+MADIT09--- 2
 MSC--09--- 4
-MSS--09--- 5
+MEN--09--- 1
 MFR--09--- 3
 MADD-09--- 0
-MMA--09--- 6
-MEN--09--- 1
-MADIT09--- 2
+MSS--09--- 5
 -------------------------
 1105
 
+MCMPS11--- 6
+MEPSS11--- 3
 MLST-12--- 1
 MCLE-10--- 2
 MFOM-11--- 4
-MCMPS11--- 6
-MEVSC11--- 5
 MSP--10--- 0
-MEPSS11--- 3
+MEVSC11--- 5
 -------------------------
 1106
 
-MSJ--12--- 3
-YCPA-2AXE- 7
-MENFP12--- 5
-MCMCL12--- 2
-MFOOD12--- 1
-MLST-12--- 6
 MACLV12G-- 4
+YCPA-2AXE- 7
+MFOOD12--- 1
+MENFP12--- 5
+MSJ--12--- 3
+MLST-12--- 6
+MCMCL12--- 2
 -------------------------
 1107
 
-MDR--09--- 5
-MFR--09--- 3
-MSS--09C-- 0
-MMA--09C-- 7
-MPHE-09B-- 6
-MEN--09C-- 4
 MSC--09C-- 2
+MSS--09C-- 0
+MFR--09--- 3
+MPHE-09B-- 6
+MMA--09C-- 7
+MEN--09C-- 4
+MDR--09--- 5
 -------------------------
 1108
 
-MFMP-10H-- 7
-MSPLG10--L 2
-YCPA-0AXE- 0
-MSS--10--- 5
-MSC--10--- 4
-MSPLG10--L 6
-MPHED10G-- 1
 MCH--11--- 3
+MSPLG10--L 2
+MFMP-10H-- 7
+YCPA-0AXE- 0
+MSC--10--- 4
+MPHED10G-- 1
+MSS--10--- 5
+MSPLG10--L 6
 -------------------------
 1109
 
-MCTWR11--- 6
-MWH--12--- 5
-YCPA-1AX-L 7
 MPH--11--- 1
-YCPA-1AX-L 3
+MCLE-10--- 4
+MPREC11H-- 7
 MLFSC11--- 0
 MFOOD11--- 2
-MCLE-10--- 4
+MWH--12--- 5
+MCTWR11--- 6
 -------------------------
 1110
 
-MWBDV10IT- 2
-MFMP-10--- 3
-MTEAR10--- 1
-MSS--10--- 6
 MEFWR10--- 4
-MVAST10--- 0
+MFMP-10--- 3
 MSC--10--- 5
+MTEAR10--- 1
+MVAST10--- 0
+MWBDV10IT- 2
+MSS--10--- 6
 -------------------------
 1111
 
 MPREC12H-- 5
-MIMJB12--L 0
-MCH--12--- 2
-MIMCB12--L 3
 ACAL-12--- 6
 MPH--12--- 1
-MIMCB12--L 7
-MIMJB12--L 4
+MCH--12--- 2
+MENT-12--- 4
 -------------------------
 1112
 
-MENFP12--Y 3
-MLFSC11--- 4
 YPSYC1AX-- 6
-MFOOD12--- 2
-MGRPR12--L 1
-MGRPR12--L 5
+MLFSC11--- 4
 MATPH12D-- 0
+MENFP12--Y 3
 YESFL1CX-- 7
+MFOOD12--- 2
+MCH--11--- 5
 -------------------------
 1113
 
-MENFP12--- 5
-MIMG-12--- 3
-MODED12--- 4
-MPGEO12--- 7
 MFOOD12--- 1
+MODED12--- 4
+MENFP12--- 5
 MACLV12--- 6
+MPGEO12--- 7
+MIMG-12--- 3
 -------------------------
 1114
 
-MWH--12--- 5
+MINST12C-- 0
+MLTST11C-- 2
 MLST-12--- 3
 MPREC11--- 4
-MINST12C-- 0
+MWH--12--- 5
 MIT--11--- 1
-YED--1EX-L 2
-YED--1EX-L 6
 -------------------------
 1115
 
-MWBDV10IT- 2
-MFMP-10--- 3
 MPHED10B-- 4
-MSS--10--- 5
 MMEDD10--- 6
+MFMP-10--- 3
 MSC--10--- 0
+MSS--10--- 5
+MWBDV10IT- 2
 -------------------------
 1116
 
-MWWK-12--- 5
-MCMCL12--- 2
-MENT-12--- 4
-ACAL-12--- 7
-MMACS12--- 6
 MPH--12--- 1
+ACAL-12--- 7
+MWWK-12--- 5
+MENT-12--- 4
+MCMCL12--- 2
+MMACS12--- 6
 -------------------------
 1117
 
-MCLE-10--- 0
-MEFWR10--- 6
-MPH--11--- 1
-MSS--10--- 3
-MPHED10B-- 4
-MPREC11H-- 5
 MDRM-10--- 2
+MPHED10B-- 4
+MPH--11--- 1
+MEFWR10--- 6
+MCLE-10--- 0
+MSS--10--- 3
 MSC--10--- 7
+MPREC11H-- 5
 -------------------------
 1118
 
-MTDRF10--- 0
-MCMPS10--- 2
-MTEAR10--- 1
-MSS--10--- 3
 MPHED10B-- 4
-MFR--10--- 7
+MCMPS10--- 2
+MTDRF10--- 0
 MSC--10--- 5
+MSS--10--- 3
+MTEAR10--- 1
+MFR--10--- 7
 -------------------------
 1119
 
+MPHED10B-- 4
 MFMP-10H-- 7
 MCMPS10--- 2
 MFR--09--- 3
-MPHED10B-- 4
 MCH--11--- 6
 MFOOD10--- 0
-YED--0BX-L 1
-YED--0BX-L 5
 -------------------------
 1120
 
 MCMPS10--- 2
-MSS--10--- 6
-MDCF-10--- 3
-MVAST10--- 0
-MSC--10--- 5
-MFMP-10--- 4
 MPHED10G-- 1
+MSC--10--- 5
+MVAST10--- 0
+MDCF-10--- 3
+MFMP-10--- 4
+MSS--10--- 6
 -------------------------
 1121
 
-MPHE-09G-- 0
-MADER09--- 2
-MMA--09H-- 3
-XLEAD09--- 4
 MSC--09--- 5
+MADER09--- 2
+XLEAD09--- 4
+MPHE-09G-- 0
 MEN--09--- 1
 MSS--09--- 6
+MMA--09H-- 3
 -------------------------
 1122
 
-MENST12--- 4
-MDRM-12--- 3
-XBA--09G-- 0
-MCALC12--- 7
-MMACS12--- 6
+MTDRF12--- 2
 MPH--12--- 1
+MDRM-12--- 3
+MENST12--- 4
+MCALC12--- 7
+XBA--09G-- 0
 MVAST12--- 5
+MMACS12--- 6
 -------------------------
 1123
 
 MADEM10--- 2
-MSS--09--- 5
-MFR--09--- 3
+MMA--09--- 6
 MPHE-09B-- 4
 MADW-09--- 1
-MSC--09--- 0
-MMA--09--- 6
+MFR--09--- 3
 MEN--09--- 7
+MSC--09--- 0
+MSS--09--- 5
 -------------------------
 1124
 
-MCTWR11--- 6
-MCLE-10--- 5
-MLST-12--- 2
-YED--1DX-- 0
 MEVSC12C-- 1
 MTAUT11--- 3
+MLST-12--- 2
+MCLE-10--- 5
+YED--1DX-- 0
 MFOM-11--- 4
+MCTWR11--- 6
 -------------------------
 1125
 
-MSS--09--- 5
-MPHE-09Y-- 2
-MSP--09--- 3
+MMA--09--- 6
 MPHE-09B-- 4
 MADW-09--- 1
-MSC--09--- 0
-MMA--09--- 6
+MSP--09--- 3
+MPHE-09Y-- 2
 MEN--09--- 7
+MSC--09--- 0
+MSS--09--- 5
 -------------------------
 1126
 
-MWH--12--- 5
-MFOOD12--- 2
-MENFP12--- 6
-MTAUT12--- 1
 MTEAD12--- 7
-MFOM-11--- 4
 YMIS-2DD-- 3
+MENFP12--- 6
+MFOM-11--- 4
+MWH--12--- 5
+MTAUT12--- 1
+MFOOD12--- 2
 -------------------------
 1127
 
-MCLE-10--- 2
+MCH--11--- 3
 MODED11--- 5
 MPH--11--- 1
 MCMPS11--- 0
+MCLE-10--- 2
 MPGEO12--- 7
 MFR--11--- 6
-MCH--11--- 3
 -------------------------
 1128
 
-MIMCB11--L 2
-YED--1DX-- 0
-MIMCB11--L 6
-MWPM-11--- 4
 MCTWR11--- 3
+MWPM-11--- 4
+YED--1DX-- 0
+MCLE-10--L 6
 MVAPH11--- 1
+MCLE-10--L 2
 -------------------------
 1129
 
-MDNCM12--L 1
-MENFP12--- 6
-MDNC-12--L 0
 MPH--12--- 3
-MDNCM12--L 5
-MCMCL12--- 2
+MDNCM12--L 1
+MPH--11--- 5
+MENFP12--- 6
 MCH--12--- 7
-MDNC-12--L 4
+MCMCL12--- 2
+MCH--11--- 0
 -------------------------
 1130
 
-YPSYC1AX-- 0
-MCH--12--- 2
-MSP--12--- 5
-MATPH12--- 3
 MACLV12G-- 4
+MCH--12--- 2
+MATPH12--- 3
+YPSYC1AX-- 0
+MSP--12--- 5
 -------------------------
 1131
 
-MTPOW10--- 1
-MSS--10--- 6
-MFMP-10--- 7
 MPHED10B-- 4
 MSC--10--- 2
 MEFWR10--- 5
-MWWK-10--- 3
 MSP--10--- 0
+MFMP-10--- 7
+MTPOW10--- 1
+MWWK-10--- 3
+MSS--10--- 6
 -------------------------
 1132
 
-MSS--09--- 5
-MADEM10--- 1
-MEN--09--- 4
 MMA--09--- 6
 MPHE-09--- 2
-MADIT09--- 0
 MSC--09--- 3
+MEN--09--- 4
+MADEM10--- 1
+MADIT09--- 0
+MSS--09--- 5
 -------------------------
 1133
 
-MFMP-10--- 3
-MSS--10--- 6
-MEFWR10--- 4
-YPA--0CX-- 1
 MFOOD10--- 2
-MSP--10--- 0
+MEFWR10--- 4
+MFMP-10--- 3
 MSC--10--- 5
+YPA--0CX-- 1
+MSP--10--- 0
+MSS--10--- 6
 -------------------------
 1134
 
-MSC--09--- 4
-MSS--09--- 5
-MADD-09--- 0
-MMA--09H-- 3
-MFR--11--- 6
-MEN--09--- 1
+MADGE09D-- 7
 MADIT09--- 2
+MSC--09--- 4
+MEN--09--- 1
+MADD-09--- 0
+MSS--09--- 5
+MFR--11--- 6
+MMA--09H-- 3
 -------------------------
 1135
 
-MDR--09--- 5
-MPHE-09B-- 4
-MADER09--- 2
-MSS--09--- 7
 MMA--09--- 6
-MEN--09--- 1
-MADIT09--- 0
 MSC--09--- 3
+MPHE-09B-- 4
+MSS--09--- 7
+MADER09--- 2
+MADIT09--- 0
+MEN--09--- 1
+MDR--09--- 5
 -------------------------
 1136
 
+MCH--11--- 3
+MINST12C-- 0
 MPH--11--- 6
-MMACS11--- 4
 MLTST11C-- 2
 MCLE-10--- 7
+MMACS11--- 4
 MPREC11H-- 5
-MINST12C-- 0
 ASTA-12--- 1
-MCH--11--- 3
 -------------------------
 1137
 
+MCTWR11--- 3
 MCLE-10--- 5
+MWPM-11--- 4
 MLFSC11--- 0
 MACLV11G-- 1
 MCMCL12--- 2
-MWPM-11--- 4
-MCTWR11--- 3
 -------------------------
 1138
 
-MCLE-10--- 5
-MCH--11--- 1
-MPREC11--- 4
-MSPLG10--L 2
-MSPLG10--L 6
 MEPSS11--- 3
-MAC--11--- 0
+MSPLG10--L 2
+MCLE-10--- 5
 MVAST11--- 2
+MPREC11--- 4
+MCH--11--- 1
+MAC--11--- 0
+MSPLG10--L 6
 -------------------------
 1139
 
+MINST12--- 5
 MCLE-10--- 0
 MENST12--- 4
-MINST12--- 5
 MIT--12--- 6
 MTAUT12--- 1
 MCMCL12--- 2
 -------------------------
 1140
 
-YED--1DX-- 0
-MDNTP11--- 3
 MCMPS11--- 6
-MEVSC11--- 5
+MDNTP11--- 3
 MDNCN11--- 4
 MVAST11--- 2
+YED--1DX-- 0
+MEVSC11--- 5
 -------------------------
 1141
 
-MENFP12--- 5
-MFOOD12--- 3
-MTAUT12--- 1
-MCMCL12--- 2
-MWPM-11--- 4
 YLAW-2CX-- 0
 YED--2CX-- 7
+MENFP12--- 5
+MFOOD12--- 3
+MWPM-11--- 4
+MTAUT12--- 1
+MCMCL12--- 2
 -------------------------
 1142
 
-MDR--09--- 5
 MMA--09--- 6
-MEN--09--- 1
-MPHE-09--- 2
-MADIT09--- 0
-MSC--09--- 3
 MADGE09D-- 7
+MPHE-09--- 2
+MSC--09--- 3
+MADIT09--- 0
+MEN--09--- 1
+MDR--09--- 5
 -------------------------
 1143
 
-MSS--09--- 5
-MPHE-09Y-- 2
+MMA--09--- 6
+MSC--09--- 3
 MEN--09--- 4
 MPHE-09G-- 0
-MMA--09--- 6
+MPHE-09Y-- 2
+MSS--09--- 5
 MDNC-09F-- 1
-MSC--09--- 3
 -------------------------
 1144
 
 MIDS-0C--- 0
-MVAPH10--- 2
-YCPA-0AX-L 0
-MTEAR10--L 5
-MSS--10C-- 3
-YCPA-0AX-L 4
 MMEDD10--- 6
+MTEAR10--L 5
+MVAPH10--- 2
+MSS--10C-- 3
+MMAP-11--- 4
 MTEAR10--L 1
 -------------------------
 1145
 
-YCPA-0AX-L 0
-MPHED10--L 5
-YCPA-0AX-L 4
 MPHED10--L 1
 MTDRF10--- 3
+MPHED10--L 5
 -------------------------
 1146
 
-MWH--12--- 5
-MCLE-10--- 7
-MLFSC11--- 0
-MWPM-11--- 4
 MCMPS11--- 6
+MCLE-10--- 7
+MWPM-11--- 4
+MLFSC11--- 0
 MFOOD11--- 2
+MVAPH11--- 1
+MWH--12--- 5
 MWWK-11--- 3
 -------------------------
 1147
 
-XBA--09G-- 0
-MPREC11--- 4
 MPH--11--- 5
-MCLE-10--- 7
-MCH--11--- 6
-MCMCL12--- 2
-MCMPS11--- 3
 MAC--11--- 1
+MCLE-10--- 7
+MPREC11--- 4
+XBA--09G-- 0
+MCMPS11--- 3
+MCMCL12--- 2
+MCH--11--- 6
 -------------------------
 1148
 
-MPHE-09--L 7
-XC---09--L 4
 MADER09--- 2
-MSP--09--- 1
-XC---09--L 0
+MPHE-09--L 7
 MPHE-09--L 3
+MEN--09C-- 4
+MSP--09--- 1
 -------------------------
 1149
 
-MSS--09--- 5
-MPHE-09G-- 0
-MDNC-09F-- 1
-MEN--09--- 2
 MSC--09--- 3
+MPHE-09G-- 0
+MEN--09--- 2
+MSS--09--- 5
+MDNC-09F-- 1
 -------------------------
 1150
 
-MSS--10--- 6
-MFMP-10--- 7
 MPHED10B-- 4
 MSC--10--- 2
-MIMG-12--- 3
-MFOOD10--- 0
 MEFWR10--- 5
+MIMG-12--- 3
+MFMP-10--- 7
+MFOOD10--- 0
+MSS--10--- 6
 -------------------------
 1151
 
 MADEM10--- 2
-MSS--09--- 5
-MSP--09--- 3
+MMA--09--- 6
 MPHE-09B-- 4
 MADW-09--- 1
-MSC--09--- 0
-MMA--09--- 6
+MSP--09--- 3
 MEN--09--- 7
+MSC--09--- 0
+MSS--09--- 5
 -------------------------
 1152
 
-MENST12--- 4
 ACSC-2A--- 6
-MMACS12--- 5
-MCH--12--- 2
 MPH--12--- 1
+MCH--12--- 2
+MENST12--- 4
 MVAPH12--- 7
+MATPH12D-- 0
+MMACS12--- 5
 -------------------------
 1153
 
+MSC--09--- 5
 XBA--09J-L 6
 MPHE-09--L 7
-MADD-09--- 0
-XBA--09C-L 0
-XBA--09J-L 2
-MMA--09H-- 3
-XBA--09C-L 4
-MSC--09--- 5
 MEN--09--- 1
 MPHE-09--L 3
+MADD-09--- 0
+MMA--09H-- 3
 -------------------------
 1154
 
-YPR--0BX-- 5
-MSC--10C-- 0
-MFMP-10C-- 1
-YLRA-0AX-L 3
 MFOOD10--- 2
+MSC--10C-- 0
+MPHED10B-- 7
 MCMPS10C-- 4
-YLRA-0AX-L 7
+MFMP-10C-- 1
+YPR--0BX-- 5
 -------------------------
 1155
 
-MWBDV10IT- 2
-MTPOW10--- 1
 MPHED10B-- 4
-MSS--10--- 5
 MSC--10--- 0
-MWWK-10--- 3
 MCMPS10--- 7
+MSS--10--- 5
+MTPOW10--- 1
+MWBDV10IT- 2
+MWWK-10--- 3
 -------------------------
 1156
 
-MSJ--12--- 3
-MCTWR11--- 6
-MCLE-10--- 2
 YLAW-2CX-- 0
-MEVSC11--- 5
 MDNCN11--- 4
+MCLE-10--- 2
+MSJ--12--- 3
+MEVSC11--- 5
 MDRM-11--- 1
+MCTWR11--- 6
 -------------------------
 1157
 
-MENST12--- 4
-MFOOD12--- 2
-MWWK-12--- 5
-MTAUT12--- 1
-MACLV12--- 6
 YED--2CX-- 7
+MWWK-12--- 5
+MENST12--- 4
+MACLV12--- 6
+MTAUT12--- 1
+MFOOD12--- 2
 -------------------------
 1158
 
 MADEM10--- 2
-MSS--09--- 5
-MFR--09--- 3
+MMA--09--- 6
 MPHE-09B-- 4
 MADW-09--- 1
-MSC--09--- 0
-MMA--09--- 6
+MFR--09--- 3
 MEN--09--- 7
+MSC--09--- 0
+MSS--09--- 5
 -------------------------
 1159
 
-MMUOR12S-L 2
-MIMCB12--L 3
-YCPA-2AX-L 5
-YED--2FX-L 0
-YCPA-2AX-L 1
-MIMCB12--L 7
-MMUOR12S-L 6
-YED--2FX-L 4
+MCALC12--- 5
+MGMT-12L-- 1
+MENST12C-- 3
+MCH--12--- 4
 -------------------------
 1160
 
-MMUOR10S-L 3
 MMACS11--- 5
-MPHED10--- 0
-MMUOR10S-L 7
 MFOOD10--- 2
-MCMPS10C-- 4
+MPHED10--- 0
 MSC--10C-- 1
+MCMPS10C-- 4
+MFR--10--- 7
 -------------------------
 1161
 
-MSS--09--- 5
-MAE--09--- 3
-MSC--09--- 0
 MMA--09--- 6
-MEN--09--- 7
-MSP--09--- 1
-XLEAD09--- 4
 MPHE-09--- 2
+XLEAD09--- 4
+MEN--09--- 7
+MSC--09--- 0
+MAE--09--- 3
+MSS--09--- 5
+MSP--09--- 1
 -------------------------
 1162
 
-MSS--10--- 3
+MWPM-10--- 4
+MSC--10--- 6
+MFOOD10--- 2
 MPHED10B-- 7
+MSS--10--- 3
 MEFWR10--- 5
 YPA--0CX-- 1
-MFOOD10--- 2
 MSP--10--- 0
-MSC--10--- 6
-MWPM-10--- 4
 -------------------------
 1163
 
-MACLV11--- 2
 MODED11--- 5
-MLFSC11--- 0
-MWPM-11--- 4
-MPGEO12--- 7
 MCTWR11--- 3
 YPA--1CX-- 1
+MACLV11--- 2
+MWPM-11--- 4
+MLFSC11--- 0
+MPGEO12--- 7
 -------------------------
 1164
 
 MMACS11--- 5
-MPH--11--- 1
-MLTST11C-- 2
-MCMPR11W-- 4
 MINST12C-- 0
+MLTST11C-- 2
+MPH--11--- 1
+MCMPR11W-- 4
 MCLE-10--- 3
 MFR--11--- 6
 -------------------------
 1165
 
-MFR--09--- 3
-MSS--09C-- 0
-MEN--09C-- 4
-MSC--09C-- 2
 MADGE09D-- 7
+MSC--09C-- 2
+MSS--09C-- 0
+XLDCB09M-- 1
+MFR--09--- 3
+MEN--09C-- 4
 -------------------------
 1166
 
-MIMCB11--L 2
-MIMJB11--L 1
-MIMJB11--L 5
-MIMCB11--L 6
-MCMPS11--- 0
-MPH--11--- 7
-MCMCL12--- 4
 MCH--11--- 3
+MCMPS11--- 0
+MCMCL12--- 4
+MCLE-10--L 6
+MPH--11--- 7
+MSP--11--- 5
+MCLE-10--L 2
 -------------------------
 1167
 
-MDR--09--- 5
 XBA--09J-L 6
 MPHE-09--L 7
-XC---09--L 4
-XBA--09J-L 2
-MSP--09--- 1
-XC---09--L 0
 MPHE-09--L 3
+MSS--09--- 0
+MEN--09--- 2
+MSP--09--- 1
+MDR--09--- 5
 -------------------------
 1168
 
-MLST-12--- 2
-MPREC12H-- 7
 MSTAT12--- 5
-ASTA-12--- 1
 ACAL-12--- 6
-YED--2FX-L 0
+MLST-12--- 2
 MENST12C-- 3
-YED--2FX-L 4
+MCH--12--- 4
+MPREC12H-- 7
+ASTA-12--- 1
 -------------------------
 1169
 
-MDNCM10--L 2
-MFMP-10--- 3
-MDNC-10--L 0
-MMUCC10--L 5
 MEFWR10--- 7
-MDNC-10--L 4
-MMUCC10--L 1
-MDNCM10--L 6
+MFMP-10--- 3
+MDNTP10--- 5
 -------------------------
 1170
 
+MVAST11--- 2
 MLFSC11--- 0
 MFOM-11--- 4
 MCMPS11--- 3
@@ -1704,4764 +1630,4464 @@ MFR--11--- 6
 1171
 
 MADEM10--- 2
-MPHE-09--L 7
-XBA--09C-L 0
 MMA--09--- 6
-XBA--09C-L 4
-MSP--09--- 1
 MSC--09--- 5
+MPHE-09--L 7
 MPHE-09--L 3
+MSS--09--- 0
+MSP--09--- 1
 -------------------------
 1172
 
-MSS--09--- 5
-MDNC-09C-L 0
-MDNC-09C-L 4
-MEN--09--- 1
+MADGE09D-- 7
 MPHE-09--- 2
-MFR--12--- 6
 MSC--09--- 3
+MFR--12--- 6
+MEN--09--- 1
+MSS--09--- 5
 -------------------------
 1173
 
-XC---09--L 4
-MPHE-09G-- 3
-MSC--09C-- 2
-XC---09--L 0
-MFR--12--- 6
 MADGE09D-- 7
+MSC--09C-- 2
+MFR--12--- 6
+MEN--09C-- 4
+MPHE-09G-- 3
 -------------------------
 1174
 
-MCALC12--- 5
-MCH--12--- 2
 YLAW-2CX-- 0
 MPH--12--- 1
+MCH--12--- 2
+MCALC12--- 5
 MATPH12--- 3
 MENFP12--- 4
 -------------------------
 1175
 
-MDNC-09M-L 5
-MDNC-09M-L 1
-MMA--09--- 2
-MDNC-09C-L 0
 MEN--09--- 7
-MDNC-09C-L 4
 MDNC-09PT- 3
 MSS--09--- 6
+MMA--09--- 2
+MSP--09--- 1
 -------------------------
 1176
 
-MLST-12--- 1
-MPH--11--- 5
-MCMCC11--L 2
-MCMPS11--- 0
-MCMCC11--L 6
 MCH--11--- 3
 MMEDD11--- 4
+MPH--11--- 5
+MLST-12--- 1
+MCMCC11--L 6
+MCMPS11--- 0
 -------------------------
 1177
 
 MVAPH10--- 2
 MFOOD10--- 3
-MSS--10--- 6
-MVAST10--- 0
 MCMPS10--- 7
-MSC--10--- 5
-MFMP-10--- 4
 MPHED10G-- 1
+MSC--10--- 5
+MVAST10--- 0
+MFMP-10--- 4
+MSS--10--- 6
 -------------------------
 1178
 
-MGRPR12--L 1
-MPREC12H-- 7
-MCH--12--- 2
-ACAL-12--- 6
-MGRPR12--L 5
-YED--2FX-L 0
-YED--2FX-L 4
 MLTST12--- 3
+AELC-12--- 5
+ACAL-12--- 6
+MCH--12--- 2
+MPREC12H-- 7
+MCH--11--- 0
 -------------------------
 1179
 
-MFR--09--- 3
-MPHE-09--L 7
-XBA--09C-L 0
 MMA--09--- 6
-XBA--09C-L 4
 MSC--09--- 5
-MEN--09--- 1
-MPHE-09--L 3
 MADIT09--- 2
+MPHE-09--L 7
+MEN--09--- 1
+MFR--09--- 3
+MPHE-09--L 3
+MSS--09--- 0
 -------------------------
 1180
 
-MFMP-10--- 3
 MPHED10B-- 4
-MEFWR10--- 7
-YPR--0BX-- 5
 MMEDD10--- 6
 MSC--10--- 2
+MFMP-10--- 3
+MEFWR10--- 7
+YPR--0BX-- 5
 MFOOD10--- 0
 -------------------------
 1181
 
-MCH--11--- 1
-MPREC11--- 4
-MCLE-10--- 7
-MFOOD11--- 5
-MLFSC11--- 0
-MCMCL12--- 2
 MCTWR11--- 3
+MFOOD11--- 5
+MCLE-10--- 7
+MLFSC11--- 0
+MPREC11--- 4
+MCH--11--- 1
+MCMCL12--- 2
 -------------------------
 1182
 
-MDNCM11--L 0
-MDNC-11--L 6
+MDNTP11--- 3
 MDNCM11--L 4
 MFOOD11--- 5
-MDNTP11--- 3
-MDNC-11--L 2
+MDNCM11--L 0
 MDRM-11--- 1
 -------------------------
 1183
 
-MSS--09--- 5
-MPHE-09B-- 4
-MADD-09--- 0
 MMA--09--- 6
-MEN--09E-- 2
 MSC--09--- 3
+MPHE-09B-- 4
+MEN--09E-- 2
+MADD-09--- 0
+MSS--09--- 5
 -------------------------
 1184
 
-MPH--11--- 1
-MMACS12--- 5
 MCTWR11--- 3
-MFOOD11--- 2
-MCLE-10--- 4
 MINST12--- 6
+MPH--11--- 1
+MCLE-10--- 4
 MPREC11H-- 7
+MFOOD11--- 2
+MMACS12--- 5
 MCH--11--- 0
 -------------------------
 1185
 
+MSC--10--- 4
 MCMPS10--- 2
 MSS--10--- 5
-MSC--10--- 4
-YLRA-0AX-L 3
 YPA--0CX-- 1
-MVAST10--- 0
-YLRA-0AX-L 7
 MFOOD10--- 6
+MFMP-10H-- 7
+MVAST10--- 0
 -------------------------
 1186
 
-MACLV11--- 2
-MPH--11--- 1
-MCLE-10--- 7
-MEFWR10--- 4
-MEPSS11--- 0
-MCMPS11--- 3
 MPREC11--- 6
+MEFWR10--- 4
+MPH--11--- 1
+MACLV11--- 2
+MEPSS11--- 0
+MCLE-10--- 7
+MCMPS11--- 3
 MCH--11--- 5
 -------------------------
 1187
 
+MDNTP11--- 3
+MDNCM11--L 4
 MDNCM11--L 0
 MLST-12--- 1
-MDNC-11--L 6
-MEVSC11--- 7
-MDNCM11--L 4
-MDNTP11--- 3
-MDNC-11--L 2
 MBIT-11 5
+MEVSC11--- 7
 -------------------------
 1188
 
-MSS--09--- 5
-MSP--09--- 3
-MPHE-09B-- 4
-MADW-09--- 1
-MADER09--- 2
-MSC--09--- 0
 MMA--09--- 6
+MPHE-09B-- 4
+MADER09--- 2
+MADW-09--- 1
+MSP--09--- 3
 MEN--09--- 7
+MSC--09--- 0
+MSS--09--- 5
 -------------------------
 1189
 
+MFOOD10--- 2
+MEFWR10--- 4
 MFMP-10--- 3
 MIDS-0B--- 6
-MEFWR10--- 4
 MSS--10--- 7
-MFOOD10--- 2
-MSP--10--- 0
-MSC--10--- 5
 MPHED10G-- 1
+MSC--10--- 5
+MSP--10--- 0
 -------------------------
 1190
 
-MLST-12--- 2
-MPREC11--- 0
-MVAPH11--- 1
 MMEDD11--- 4
+YPSYC1AX-- 6
+MLST-12--- 2
+MVAPH11--- 1
+MPREC11--- 0
 -------------------------
 1191
 
-MWH--12--- 5
 MCMPS11--- 0
+MCH--12--- 4
 MATPH12--- 3
+MWH--12--- 5
 -------------------------
 1192
 
-MMUJB10--L 0
-MPHED10--L 5
+MIDS-0C--- 0
+MSP--10--- 7
 MSS--10C-- 3
 MPHED10--L 1
-MMUJB10--L 4
 MFR--12--- 6
+MPHED10--L 5
 -------------------------
 1193
 
+MDMD-12D-- 6
+MPH--12--- 1
+MCH--12--- 2
+MCALC12--- 7
 MENFP12--Y 3
 MMACS11--- 4
-MCALC12--- 7
 MSPLG11--- 5
-MCH--12--- 2
-MPH--12--- 1
 -------------------------
 1194
 
-MFMP-10--- 3
-MSS--09--- 5
-MADEM10--- 1
 MPHED10B-- 4
-MSC--09--- 0
+MFMP-10--- 3
+MADEM10--- 1
 MEN--09E-- 2
+MSC--09--- 0
+MSS--09--- 5
 -------------------------
 1195
 
-MSC--09--- 4
-MSS--09--- 5
-MAE--09--- 3
-MADD-09--- 0
 MMA--09--- 6
+MSC--09--- 4
 MEN--09E-- 2
+MADD-09--- 0
+MAE--09--- 3
+MSS--09--- 5
 -------------------------
 1196
 
-MPHE-09Y-- 2
-MSP--09--- 3
-MEN--09--- 4
-MADW-09--- 1
-MPHE-09G-- 0
-MSS--09--- 7
 MMA--09--- 6
 MSC--09--- 5
+MEN--09--- 4
+MSS--09--- 7
+MPHE-09G-- 0
+MADW-09--- 1
+MSP--09--- 3
+MPHE-09Y-- 2
 -------------------------
 1197
 
 MLST-12--- 1
-MSP--12--- 5
 MENFP12--- 4
+MSP--12--- 5
 -------------------------
 1198
 
-MMACS11--- 4
 MTAUT11--- 3
 MFOOD11--- 2
+MMACS11--- 4
 MTROB11--- 1
 -------------------------
 1199
 
-MDNCM11--L 0
-MCTWR11--- 7
-MLST-12--- 1
-MDNC-11--L 6
-MDNCM11--L 4
 MDNTP11--- 3
-MDNC-11--L 2
+MDNCM11--L 4
+MDNCM11--L 0
+MLST-12--- 1
 MBIT-11 5
+MCTWR11--- 7
 -------------------------
 1200
 
-MENST12--- 4
 MPH--12--- 1
+MENST12--- 4
 MACLV12--- 6
 -------------------------
 1201
 
-MCTWR11--- 6
-MACLV11--- 2
-MCLE-10--- 7
-MEPSS11--- 0
 MTAUT11--- 3
+MACLV11--- 2
+MEPSS11--- 0
+MCLE-10--- 7
 MWPM-11--- 4
 MEVSC11--- 5
+MCTWR11--- 6
 -------------------------
 1202
 
-MLFSC11--- 4
+MPH--11--- 5
 YPSYC1AX-- 6
-MCLE-10--- 2
-YCPA-1AX-L 7
-YCPA-1AX-L 3
 YED--1DX-- 0
+MCLE-10--- 2
+MLFSC11--- 4
+MSJ--12--- 3
 MDRM-11--- 1
+MCTWR11--- 7
 -------------------------
 1203
 
+MPREC11--- 6
 MACLV11--- 2
 MCLE-10--- 7
 MCMPS11--- 0
-MEVSC11--- 5
 MCMCL12--- 4
-MPREC11--- 6
+MEVSC11--- 5
 MWWK-11--- 3
 -------------------------
 1204
 
-MSS--09C-- 4
+MSC--09C-- 2
+MPHE-09B-- 6
 MMA--09C-- 7
 MADD-09--- 0
-MPHE-09B-- 6
+MSS--09C-- 4
 MSP--09--- 1
-MSC--09C-- 2
 -------------------------
 1205
 
-MSS--09--- 5
+MADGE09D-- 7
 MPHE-09B-- 4
 XLDCB09M-- 1
 MSC--09--- 0
-MMA--09H-- 3
 MEN--09--- 2
-MADGE09D-- 7
+MSS--09--- 5
+MMA--09H-- 3
 -------------------------
 1206
 
-YLRA-1AX-L 6
+MINST12C-- 0
+ACSC-2A--- 6
+MLTST11C-- 2
 MPH--11--- 1
 MCMPR11W-- 4
-MPREC11H-- 5
-MINST12C-- 0
 MCLE-10--- 3
-YLRA-1AX-L 2
+MPREC11H-- 5
 -------------------------
 1207
 
+YED--2CX-- 7
+MFOOD12--- 1
 MDRM-12--- 3
-MCLE-10--- 2
-MENFP12--- 6
 MEPSS11--- 0
 MWPM-11--- 4
+MCLE-10--- 2
+MENFP12--- 6
 MEVSC11--- 5
-MFOOD12--- 1
-YED--2CX-- 7
 -------------------------
 1208
 
-MPH--11--- 6
-MCALC12--- 5
-MCH--12--- 2
-MPH--12--- 1
 MEPSS11--- 3
+MPH--11--- 6
+MPH--12--- 1
+MCH--12--- 2
+MCALC12--- 5
 MENFP12--- 4
 MAC--11--- 0
 -------------------------
 1209
 
-MSS--09--- 5
-MADEM10--- 1
-MPHE-09B-- 4
 MMA--09--- 6
+MSC--09--- 3
+MPHE-09B-- 4
+MADEM10--- 1
 MADIT09--- 0
 MEN--09E-- 2
-MSC--09--- 3
+MSS--09--- 5
 -------------------------
 1210
 
-MDRM-12--- 3
-YCPA-2AXE- 7
-MFOOD12--- 2
-MCMCC12--L 0
-YCPA-2AX-L 5
-MCMCC12--L 4
-YCPA-2AX-L 1
 MTAUT12--- 6
+YCPA-2AXE- 7
+MDRM-12--- 3
+MENFP12--- 5
+MFOOD12--- 2
 -------------------------
 1211
 
-MMAP-11--- 4
 MACLV11--- 2
-MCH--11--- 1
+MMAP-11--- 4
 MPREC11--- 0
+MCH--11--- 1
 -------------------------
 1212
 
+ACAL-12--- 6
+MCMPR11W-- 4
+MPREC12H-- 7
 APHM-12--- 3
 MMACS12--- 5
-MPREC12H-- 7
-YED--2DX-L 2
-YED--2FX-L 0
-YED--2FX-L 4
-YED--2DX-L 6
 -------------------------
 1213
 
-MADEM10--- 1
-MPHE-09G-- 0
-MMA--09H-- 3
-XLEAD09--- 4
+MADGE09D-- 7
 MSC--09--- 5
+MADEM10--- 1
+XLEAD09--- 4
+MPHE-09G-- 0
 MEN--09--- 2
 MSS--09--- 6
+MMA--09H-- 3
 -------------------------
 1214
 
+MCTWR11--- 3
 MLST-12--- 1
 MACLV11--- 2
 MCLE-10--- 7
 MWPM-11--- 4
-MCTWR11--- 3
-MEVSC11--- 5
 MSP--10--- 0
+MEVSC11--- 5
 -------------------------
 1215
 
-MCLE-10--- 5
-MCH--12--- 6
-MCMCL12--- 2
-MCMPS11--- 0
 MPH--12--- 1
+MCLE-10--- 5
+MCMPS11--- 0
 MATPH12--- 3
 MENFP12--- 4
+MCMCL12--- 2
+MCH--12--- 6
 -------------------------
 1216
 
+MINST12C-- 0
 MPH--11--- 6
-YCPA-1AXE- 1
-MLFSC11--- 4
 MLTST11C-- 2
 MCLE-10--- 7
-MPREC11H-- 5
-MINST12C-- 0
 MATPH12--- 3
+MLFSC11--- 4
+YCPA-1AXE- 1
+MPREC11H-- 5
 -------------------------
 1217
 
+MPREC11--- 6
 MFMP-10H-- 7
+MSC--10--- 2
+MEFWR10--- 4
+MPHED10G-- 1
 MTDRF10--- 0
 MSS--10--- 5
-MEFWR10--- 4
-MSC--10--- 2
 MWWK-10--- 3
-MPREC11--- 6
-MPHED10G-- 1
 -------------------------
 1218
 
-MFMP-10H-- 7
-MTEAR10--- 1
-MSS--10--- 3
-MPHED10B-- 4
-MSC--10--- 0
 MDRM-10--- 2
+MPHED10B-- 4
+MFMP-10H-- 7
+MSC--10--- 0
+MSS--10--- 3
+MTEAR10--- 1
 -------------------------
 1219
 
+MSC--09--- 5
 XBA--09J-L 6
 MADEM10--- 1
-MFR--09--- 3
 MPHE-09--L 7
-XBA--09C-L 0
-XBA--09C-L 4
-XBA--09J-L 2
-MSC--09--- 5
+MFR--09--- 3
 MPHE-09--L 3
+MSS--09--- 0
+MEN--09--- 2
 -------------------------
 1220
 
-MMAP-11--- 4
+MPREC11--- 6
 MLST-12--- 1
 MCMPS11--- 0
-MPREC11--- 6
+MMAP-11--- 4
 -------------------------
 1221
 
+MSP--10--- 7
 MFMP-10--- 3
 MCMPS10--- 2
 YPSYC1AX-- 0
-MSP--10--- 7
 -------------------------
 1222
 
-MFMP-10--- 3
-MPHED10--L 5
-MDNC-10--L 0
-MEFWR10--- 7
-MPHED10--L 1
-MDNC-10--L 4
 MSC--10--- 2
+MFMP-10--- 3
+MPHED10--L 1
 MFR--12--- 6
+MCMPR11W-- 4
+MEFWR10--- 7
+MPHED10--L 5
 -------------------------
 1223
 
-MWBDV10IT- 2
-MPHED10--L 5
-YED--0AX-L 3
-MSS--10--- 6
-YED--0AX-L 7
-MPHED10--L 1
 MEFWR10--- 4
 MSC--10--- 0
+MPHED10--L 1
+MTDRF10--- 3
+MPHED10--L 5
+MSS--10--- 6
+MFMP-10--- 7
+MWBDV10IT- 2
 -------------------------
 1224
 
-MPH--11--- 1
-MGRPR11--L 3
-MGRPR11--L 7
-MPREC11H-- 5
 MINST12C-- 0
-YED--1EX-L 2
-YED--1EX-L 6
+MPH--11--- 1
+MATPH12--- 7
+MCLE-10--L 6
+MPREC11H-- 5
+MCLE-10--L 2
 -------------------------
 1225
 
-MDR--09--- 5
-XC---09--L 4
-MMA--09--- 2
-XBA--09B-L 7
-XBA--09B-L 3
-MSP--09--- 1
-XC---09--L 0
+MSC--09--- 3
+MEN--09--- 7
 MSS--09--- 6
+MMA--09--- 2
+MSP--09--- 1
+MDR--09--- 5
 -------------------------
 1226
 
-MCMPS10--- 2
+MMEDD10--- 6
+MWPM-10--- 4
 MFOOD10--- 3
 MPHED10--- 0
-YPR--0BX-- 5
-MMEDD10--- 6
+MCMPS10--- 2
 MSC--10--- 7
-MWPM-10--- 4
+YPR--0BX-- 5
 -------------------------
 1227
 
-YLRA-1AX-L 6
-MPH--11--- 1
-YLAW-2CX-- 5
-MINST12C-- 0
-YLRA-1AX-L 2
-MDNCN11--- 4
 MCH--11--- 3
+MINST12C-- 0
+YLAW-2CX-- 5
+YPSYC1AX-- 6
+MLTST11C-- 2
+MPH--11--- 1
+MDNCN11--- 4
 -------------------------
 1228
 
-XLDCB09S-L 5
-XLDCB09S-L 1
-MPHE-09Y-- 2
 MEN--09--- 4
 MSS--09--- 7
+MPHE-09Y-- 2
 MSC--09--- 0
-MFR--11--- 6
 MDNC-09PT- 3
+MFR--11--- 6
 -------------------------
 1229
 
-MCTWR11--- 7
-MCLE-10--- 2
-MTAUT12--- 1
 MEPSS11--- 0
 MWPM-11--- 4
-MEVSC11--- 5
-MWWK-11--- 3
 MTDRF11--- 6
+MCLE-10--- 2
+MTAUT12--- 1
+MEVSC11--- 5
+MCTWR11--- 7
+MWWK-11--- 3
 -------------------------
 1230
 
-MCMPS10--- 2
+MAC--11--- 1
 MPHED10--- 0
+MCMPS10--- 2
+MSC--10--- 5
 MMACS11--- 4
 MSS--10--- 6
 MFMP-10--- 7
 MWWK-10--- 3
-MSC--10--- 5
-MAC--11--- 1
 -------------------------
 1231
 
-MLFSC11--- 4
-MWH--12--- 5
+MPREC11--- 6
+YPA--1CX-- 1
 MCLE-10--- 2
+MLFSC11--- 4
 YPSYC1AX-- 0
 MCMPS11--- 3
-YPA--1CX-- 1
-MPREC11--- 6
+MWH--12--- 5
 -------------------------
 1232
 
+MCTWR11--- 3
 MINST12--- 5
-MCH--11--- 1
+YED--1DX-- 0
 MCLE-10--- 2
 MPREC11--- 4
-YED--1DX-- 0
 MPGEO12--- 7
-MCTWR11--- 3
+MCH--11--- 1
 -------------------------
 1233
 
-MACLV11--- 2
-MCH--11--- 1
-MCMPS11--- 0
-MEVSC11--- 5
-MCLE-10--- 3
-MCMCL12--- 4
 MPREC11--- 6
+MACLV11--- 2
+MCMPS11--- 0
+MCMCL12--- 4
+MCH--11--- 1
+MCLE-10--- 3
+MEVSC11--- 5
 -------------------------
 1234
 
-MCLE-10--- 2
-YCPA-1AX-L 7
-YCPA-1AX-L 3
-MEPSS11--- 0
-MEVSC11--- 5
-MVAPH11--- 1
 MMEDD11--- 4
+MEPSS11--- 0
 MTDRF11--- 6
+MCLE-10--- 2
+MVAPH11--- 1
+MEVSC11--- 5
+MCTWR11--- 7
 -------------------------
 1235
 
-MPHED10--- 0
-MSS--10--- 6
-MCMPR11W-- 4
-MSC--10--- 2
-MEFWR10--- 5
-MWWK-10--- 3
 MSP--10--- 7
+MSC--10--- 2
+MPHED10--- 0
+MCMPR11W-- 4
+MEFWR10--- 5
+MSS--10--- 6
+MWWK-10--- 3
 -------------------------
 1236
 
-YLRA-1AX-L 6
-MPH--11--- 1
-YLAW-2CX-- 5
-MINST12C-- 0
-YLRA-1AX-L 2
-MDNCN11--- 4
 MCH--11--- 3
+MINST12C-- 0
+YLAW-2CX-- 5
+MLTST11C-- 2
+MPH--11--- 1
+MDNCN11--- 4
 -------------------------
 1237
 
-XBA--09G-- 0
-MLST-12--- 3
-MPREC11--- 4
-MCLE-10--- 7
 MCMPS11--- 6
-MFOOD11--- 2
 YPA--1CX-- 1
+MLST-12--- 3
+MCLE-10--- 7
+MPREC11--- 4
+MFOOD11--- 2
+XBA--09G-- 0
 MCH--11--- 5
 -------------------------
 1238
 
-MDNC-09M-L 5
-MDNC-09M-L 1
-MPHE-09--L 7
-XC---09--L 4
 MMA--09--- 2
-XC---09--L 0
+MPHE-09--L 7
 MPHE-09--L 3
 MSS--09--- 6
+MSP--09--- 1
 -------------------------
 1239
 
-MAE--09--- 3
-MEN--09--- 4
-MADD-09--- 0
-MMA--09--- 2
-MSP--09--- 1
 MSC--09--- 5
+MEN--09--- 4
+MMA--09--- 2
+MADD-09--- 0
+MAE--09--- 3
 MSS--09--- 6
+MSP--09--- 1
 -------------------------
 1240
 
-MINST12--- 5
 MEVSC12C-- 1
-MENT-12--- 4
+MINST12--- 5
 MATPH12--- 3
 MACLV12--- 6
+MENT-12--- 4
 -------------------------
 1241
 
-MFMP-10H-- 7
-MTDRF10--- 0
-MCMPS10--- 2
-MMACS11--- 4
-MSS--10--- 3
 MTEAR10--L 5
-MTEAR10--L 1
 MSC--10--- 6
+MFMP-10H-- 7
+MCMPS10--- 2
+MTDRF10--- 0
+MSS--10--- 3
+MTEAR10--L 1
+MMACS11--- 4
 -------------------------
 1242
 
-MCLE-10--- 7
-MEPSS11--- 0
-MWPM-11--- 4
 MCMPS11--- 6
-MEVSC11--- 5
+MEPSS11--- 0
+MCLE-10--- 7
+MWPM-11--- 4
 MFOOD11--- 2
+MEVSC11--- 5
 MWWK-11--- 3
 -------------------------
 1243
 
+MSC--10--- 4
 MFMP-10--- 3
 XBA--09G-- 0
-MSS--09--- 5
-MSC--10--- 4
 MEN--09E-- 2
+MSS--09--- 5
 -------------------------
 1244
 
-MACLV11--- 2
-MWH--12--- 5
-MMACS11--- 4
-MCMPS11--- 0
-MPH--11--- 7
-MTROB11--- 1
-MPREC11--- 6
 MCH--11--- 3
+MPREC11--- 6
+MACLV11--- 2
+MCMPS11--- 0
+MMACS11--- 4
+MPH--11--- 7
+MWH--12--- 5
+MTROB11--- 1
 -------------------------
 1245
 
-MMACS11--- 4
-MCMPS11--- 0
-MMUOR11S-L 1
-YED--1EX-L 2
-MPREC11H-- 7
-MMUOR11S-L 5
-YED--1EX-L 6
 MCH--11--- 3
+MPH--11--- 6
+MACLV11--- 2
+MPREC11H-- 7
+MCMPS11--- 0
+MVAPH11--- 1
+MMACS11--- 4
 -------------------------
 1246
 
-MLST-12--- 2
 MPREC12H-- 5
+YLAW-2CX-- 0
 ACAL-12--- 6
 MPH--12--- 1
-YED--2FX-L 0
+MLST-12--- 2
 MATPH12--- 7
 MENST12C-- 3
-YED--2FX-L 4
 -------------------------
 1247
 
+ACAL-12--- 6
+MGMT-12L-- 1
 MENST12--- 4
-APHM-12--- 3
-MPREC12H-- 7
-YED--2DX-L 2
-YCPA-2AX-L 5
-YCPA-2AX-L 1
 MATPH12D-- 0
-YED--2DX-L 6
+MPREC12H-- 7
+APHM-12--- 3
 -------------------------
 1248
 
-MADEM10--- 1
+MSC--09C-- 2
 MSS--09C-- 0
+MADEM10--- 1
+MFR--12--- 6
 MMA--09C-- 7
 MEN--09C-- 4
-MSC--09C-- 2
-MFR--12--- 6
 -------------------------
 1249
 
-MMUOR12S-L 2
 ACAL-12--- 7
-YCPA-2AX-L 5
-YCPA-2AX-L 1
-MCH--12--- 4
 MENST12C-- 3
-MMUOR12S-L 6
+MCH--12--- 4
 -------------------------
 1250
 
 MSPLG10--L 2
+MPHED10G-- 1
 MADEM10--- 3
-MMUCC10--L 5
 MSC--10--- 0
-MSPLG10--L 6
 MSS--10--- 7
-MMUCC10--L 1
+MSPLG10--L 6
 MFMP-10--- 4
 -------------------------
 1251
 
-MSC--09--- 4
-MADD-09--- 0
-MSS--09--- 7
-MMA--09H-- 3
-MFR--11--- 6
-MEN--09--- 1
 MADIT09--- 2
+MSC--09--- 4
+MSS--09--- 7
+MEN--09--- 1
+MADD-09--- 0
+MFR--11--- 6
+MMA--09H-- 3
 -------------------------
 1252
 
-MTDRF10--- 0
-MCMPS10--- 2
 MFOOD10--- 3
+MPHED10B-- 7
+MCMPS10--- 2
+MTDRF10--- 0
+MSC--10--- 5
 MMACS11--- 4
 MSS--10--- 6
-MPHED10B-- 7
-MSC--10--- 5
 -------------------------
 1253
 
+MMA--09--- 6
+MSC--09--- 3
 MPHE-09B-- 4
 MSS--09--- 7
-MMA--09--- 6
 MADIT09--- 0
 MEN--09E-- 2
-MSC--09--- 3
 -------------------------
 1254
 
-MAE--09--- 3
-MPHE-09--L 7
-MDNC-09C-L 0
 MMA--09--- 6
-MDNC-09C-L 4
 MSC--09--- 5
+MPHE-09--L 7
 MEN--09--- 1
 MPHE-09--L 3
+MAE--09--- 3
 MADIT09--- 2
 -------------------------
 1255
 
+MACLV12G-- 4
 YCPA-2AXE- 7
+MCH--12--- 2
 MPH--11--- 1
 MCALC12--- 5
-MCH--12--- 2
-YED--2FX-L 0
 MATPH12--- 3
-YED--2FX-L 4
 -------------------------
 1256
 
 MVAPH10--- 2
 MFOOD10--- 3
 MPHED10--- 0
-MSS--10--- 6
 MADEM10--- 1
 MCMPS10--- 7
 MSC--10--- 5
+MSS--10--- 6
 MFMP-10--- 4
 -------------------------
 1257
 
-MENFP12--Y 3
-MLST-12--- 2
-MSPLG11--- 5
 ACAL-12--- 6
-MPH--11--- 7
 MPH--12--- 1
+MLST-12--- 2
 MCH--12--- 4
+MENFP12--Y 3
+MSPLG11--- 5
+MPH--11--- 7
 -------------------------
 1258
 
-MCLE-10--- 2
-MPREC11--- 4
-MSS--10--- 6
 MPH--11--- 1
 MLFSC11--- 0
+MCLE-10--- 2
+MPREC11--- 4
 MCMPS11--- 3
+MSS--10--- 6
 MCH--11--- 5
 -------------------------
 1259
 
-MGRPR12--L 1
+MWWK-12--- 5
 MEPSS11--- 0
-MGRPR12--L 5
-MTROB11--- 1
-MENFP12--- 4
 MTDRF11--- 6
+MENFP12--- 4
+MTROB11--- 1
 -------------------------
 1260
 
-MIMCB11--L 2
-MFMP-10--- 7
-MEPSS11--- 0
-MIMCB11--L 6
 MCTWR11--- 3
-MEVSC11--- 5
+MEPSS11--- 0
 MDNCN11--- 4
+MCLE-10--L 6
+MEVSC11--- 5
+MFMP-10--- 7
+MCLE-10--L 2
 -------------------------
 1261
 
-MFR--09--- 3
-MSC--09--- 0
 MMA--09--- 6
-MEN--09--- 7
-MSP--09--- 1
-XLEAD09--- 4
 MPHE-09--- 2
+XLEAD09--- 4
+MFR--09--- 3
+MEN--09--- 7
+MSC--09--- 0
+MSP--09--- 1
 -------------------------
 1262
 
-MTPOW10--- 1
-MSS--10--- 6
-MFMP-10--- 7
 MPHED10B-- 4
 MSC--10--- 2
-MFOOD10--- 0
 MEFWR10--- 5
+MSS--10--- 6
+MFMP-10--- 7
+MFOOD10--- 0
+MTPOW10--- 1
 MWWK-10--- 3
 -------------------------
 1263
 
-MIMCB11--L 2
-MPREC11--- 4
-MIMJB11--L 1
-MGRPR11--L 3
-MIMJB11--L 5
-MGRPR11--L 7
 MLFSC11--- 0
-MIMCB11--L 6
+MPREC11--- 4
+MCLE-10--L 6
+MWH--12--- 5
+MEVSC11--- 7
+MCLE-10--L 2
 -------------------------
 1264
 
+YLAW-2CX-- 0
 MDNCM12--L 1
+MPH--11--- 5
 MLST-12--- 2
-MENFP12--- 6
-MCMCC12--L 0
-MPH--12--- 7
-MDNCM12--L 5
-MCMCC12--L 4
 MATPH12--- 3
+MENFP12--- 6
+MPH--12--- 7
 -------------------------
 1265
 
 XBA--09J-L 6
+XLDCB09M-- 1
 MFR--09--- 3
 MMA--09C-- 7
-XC---09--L 4
-XLDCB09M-- 1
-XBA--09J-L 2
-XC---09--L 0
+MEN--09C-- 4
 -------------------------
 1266
 
+MSC--10--- 2
 MFMP-10--- 3
-MMACS11--- 4
-MSS--10--- 6
 MADEM10--- 1
 MPHED10B-- 7
-MSC--10--- 2
-MFOOD10--- 0
 MEFWR10--- 5
+MMACS11--- 4
+MSS--10--- 6
+MFOOD10--- 0
 -------------------------
 1267
 
-XLDCB09S-L 5
-MAE--09--- 3
 MEN--09--- 4
-XLDCB09S-L 1
 MMA--09--- 2
 MPHE-09G-- 0
-MDNC-09H-- 1
+MAE--09--- 3
 MSS--09--- 6
 -------------------------
 1268
 
-MTDRF10--- 0
-MCMPS10--- 2
-MMACS11--- 4
-MSS--10--- 6
 MADEM10--- 1
-YLRA-0AX-L 3
+MCMPS10--- 2
+MTDRF10--- 0
 MSC--10--- 5
-YLRA-0AX-L 7
+MMACS11--- 4
+MFMP-10H-- 7
+MSS--10--- 6
 -------------------------
 1269
 
-MENFP12--Y 3
-MCALC12--- 7
-MSPLG11--- 5
-MCH--12--- 2
-MATPH12--- 6
 MFOOD12--- 1
+MCH--12--- 2
+MCALC12--- 7
+MCMCL12--- 4
+MENFP12--Y 3
+MSPLG11--- 5
+MATPH12--- 6
 -------------------------
 1270
 
-APHM-12--- 3
-MPREC12H-- 7
-YED--2DX-L 2
-YCPA-2AX-L 5
-YCPA-2AX-L 1
+ACSC-2A--- 6
 MCH--12--- 4
-YED--2DX-L 6
+MPREC12H-- 7
+APHM-12--- 3
 -------------------------
 1271
 
-MCH--11--- 1
-MMACS11--- 4
+MCMPS11--- 6
+MPH--11--- 5
 MFR--09--- 3
 YPSYC1AX-- 0
-MCMPS11--- 6
+MCH--11--- 1
+MMACS11--- 4
 -------------------------
 1272
 
-YCPA-2AXE- 7
-MTROB12--L 0
-AELC-12--- 5
-MTROB12--L 4
-MCH--12--- 2
 MLTST12--- 3
+AELC-12--- 5
+YCPA-2AXE- 7
+MCH--12--- 2
 -------------------------
 1273
 
-YED--1DX-L 3
-MCLE-10--L 2
-MCLE-10--L 6
-MTAUT12--- 1
-YED--1DX-L 7
+MLST-12--- 3
 MCMPS11--- 0
 MWPM-11--- 4
+MCLE-10--L 6
+MTAUT12--- 1
+MCLE-10--L 2
 MEVSC11--- 5
 -------------------------
 1274
 
-MFOOD12--- 2
 MWWK-12--- 5
-MTAUT12--- 1
 MODED12--- 4
 MACLV12--- 6
+MTAUT12--- 1
+MFOOD12--- 2
 -------------------------
 1275
 
+MADEM10--- 1
 MCMPS10--- 2
+MSC--10--- 5
 XBA--09G-- 0
 MSS--10--- 6
-MADEM10--- 1
 MDCF-10--- 3
-MSC--10--- 5
 MFMP-10--- 4
 -------------------------
 1276
 
-APHM-12--- 3
-MSP--12--- 5
 ACAL-12--- 7
-YED--2DX-L 2
-YED--2FX-L 0
-YED--2FX-L 4
-YED--2DX-L 6
+MSP--12--- 5
+APHM-12--- 3
+MATPH12--- 6
 -------------------------
 1277
 
-MCALC12--- 5
 ACSC-2A--- 6
-MIMJB12--L 0
-MCH--12--- 2
-MIMCB12--L 3
 MPH--12--- 1
-MIMCB12--L 7
-MIMJB12--L 4
+MCH--12--- 2
+MCALC12--- 5
 -------------------------
 1278
 
-MFMP-10H-- 7
-MCMPS10--- 2
-MFOOD10--- 3
 MPHED10B-- 4
 MMEDD10--- 6
-MSP--10--- 0
+MFMP-10H-- 7
+MFOOD10--- 3
+MCMPS10--- 2
 MSC--10--- 5
+MSP--10--- 0
 -------------------------
 1279
 
-MGRPR12--L 1
-MFOOD12--- 3
-MGRPR12--L 5
 MTDRF12--- 2
-YED--2FX-L 0
-MATPH12--- 7
 MTAUT12--- 6
-YED--2FX-L 4
+MATPH12--- 7
+MFOOD12--- 3
+MENFP12--- 5
 -------------------------
 1280
 
-MMUCB10--L 4
-MWBDV10IT- 2
-MMUCB10--L 0
 MTEAR10--L 5
+MSP--10--- 7
 MSS--10C-- 3
 MTEAR10--L 1
-MSP--10--- 7
+MWBDV10IT- 2
 -------------------------
 1281
 
 MTEAR10--L 5
 MSS--10C-- 3
-MPHED10B-- 7
 MSC--10C-- 0
+MPHED10B-- 7
 MTEAR10--L 1
 MCMPS10C-- 4
 MFR--11--- 6
 -------------------------
 1282
 
+MSC--10--- 2
 MFMP-10--- 3
 MEFWR10--- 6
-MMUJB10--L 0
-MPHED10--L 5
 MPHED10--L 1
-MSC--10--- 2
-MMUJB10--L 4
+MPHED10--L 5
+MVAST10--- 0
 MFR--10--- 7
 -------------------------
 1283
 
+MCH--11--- 3
+YLAW-2CX-- 0
 MLST-12--- 2
 MWWK-12--- 5
-MTAUT12--- 1
-YLAW-2CX-- 0
-MENFP12--- 4
 MACLV12--- 6
-MCH--11--- 3
+MENFP12--- 4
+MTAUT12--- 1
 -------------------------
 1284
 
-MSS--10--- 6
-MDCF-10--- 3
 MDRM-10--- 2
-MVAST10--- 0
 MCMPS10--- 7
-MSC--10--- 5
-MFMP-10--- 4
 MPHED10G-- 1
+MSC--10--- 5
+MSS--10--- 6
+MVAST10--- 0
+MDCF-10--- 3
+MFMP-10--- 4
 -------------------------
 1285
 
-MSJ--12--- 3
-MCTWR11--- 6
-MPREC11--- 4
-MPH--11--- 1
 YLAW-2CX-- 5
-YPSYC1AX-- 0
+MPH--11--- 1
+MSJ--12--- 3
+MPREC11--- 4
 MFOOD11--- 2
+YPSYC1AX-- 0
+MCTWR11--- 6
 -------------------------
 1286
 
-MDRM-12--- 3
-MFOOD12--- 2
-YLAW-2CX-- 5
-MEPSS11--- 0
 MEVSC12C-- 1
-MENFP12--- 4
-MTAUT12--- 6
 YED--2CX-- 7
+YLAW-2CX-- 5
+MTAUT12--- 6
+MDRM-12--- 3
+MEPSS11--- 0
+MENFP12--- 4
+MFOOD12--- 2
 -------------------------
 1287
 
 MDNCM12--L 1
 MENFP12--- 6
-MDNC-12--L 0
-MDNCM12--L 5
 MDNCN12--- 3
-MDNC-12--L 4
+MVAST12--- 5
 -------------------------
 1288
 
 MPREC12H-- 5
 MGMT-12L-- 1
-MMUOR12S-L 2
-MIMJB12--L 0
-MIMCB12--L 3
-MIMCB12--L 7
-MIMJB12--L 4
-MMUOR12S-L 6
+MENST12C-- 3
+MCMPR11W-- 4
+MAC--11--- 0
 -------------------------
 1289
 
-MWBDV10IT- 2
 MMACS11--- 5
 MSC--10C-- 0
-MFMP-10C-- 1
-YLRA-0AX-L 3
+MPHED10B-- 7
 MCMPS10C-- 4
-YLRA-0AX-L 7
+MFMP-10C-- 1
+MWBDV10IT- 2
 -------------------------
 1290
 
-MFOOD12--- 2
-MCALC12--- 7
 ACSC-2A--- 6
-YCPA-2AX-L 5
-YCPA-2AX-L 1
-MENST12C-- 3
 MCMPR12W-- 4
+MENST12C-- 3
+MCALC12--- 7
+MFOOD12--- 2
 -------------------------
 1291
 
-MFOOD10--- 3
 MSPLG10--L 2
-MSPLG10--L 6
+MFOOD10--- 3
 MSS--10--- 7
-MSP--10--- 0
-MSC--10--- 5
-MFMP-10--- 4
 MPHED10G-- 1
+MSC--10--- 5
+MSP--10--- 0
+MSPLG10--L 6
+MFMP-10--- 4
 -------------------------
 1292
 
 MADEM10--- 2
 MFMP-10H-- 7
-YCPA-0AX-L 0
-MSS--10--- 3
-MTEXP10D-- 6
-YCPA-0AX-L 4
-MEFWR10--- 5
 MPHED10G-- 1
+MSS--10--- 3
+MEFWR10--- 5
+MTEXP10D-- 6
 -------------------------
 1293
 
-MWBDV10IT- 2
-MTDRF10--- 0
 MPHED10B-- 4
 MTEAR10--L 5
-MTEAR10--L 1
-YLRA-0AX-L 3
-YLRA-0AX-L 7
 MSC--10--- 6
+MTDRF10--- 0
+MTEAR10--L 1
+MFMP-10H-- 7
+MWBDV10IT- 2
 -------------------------
 1294
 
-YCPA-0AX-L 0
-YCPA-0AX-L 4
-MEFWR10--- 5
-MFOOD10--- 2
-MSP--10--- 7
 MSC--10--- 6
-MPHED10G-- 1
+MSP--10--- 7
+MFOOD10--- 2
 MTDRF10--- 3
+MPHED10G-- 1
+MEFWR10--- 5
 -------------------------
 1295
 
-MTPOW10--- 1
 MPHED10B-- 4
-YLRA-0AX-L 3
-MEFWR10--- 5
-MFOOD10--- 2
-MAC--11--- 0
-YLRA-0AX-L 7
 MSC--10--- 6
+MFOOD10--- 2
+MEFWR10--- 5
+MAC--11--- 0
+MFMP-10--- 7
+MTPOW10--- 1
 -------------------------
 1296
 
-MSP--09--- 3
-MPHE-09B-- 4
-MADD-09--- 0
-XLDCB09M-- 1
-MMA--09--- 2
-MEN--09--- 7
 MSC--09--- 5
+MPHE-09B-- 4
+MMA--09--- 2
+XLDCB09M-- 1
+MSP--09--- 3
+MEN--09--- 7
+MADD-09--- 0
 MSS--09--- 6
 -------------------------
 1297
 
-MFMP-10--- 3
-MEFWR10--- 6
-MTPOW10--- 1
 MPHED10B-- 4
 MSC--10--- 2
+MFMP-10--- 3
+MEFWR10--- 6
 MSS--10--- 7
-MFOOD10--- 0
 MBIT-11 5
+MFOOD10--- 0
+MTPOW10--- 1
 -------------------------
 1298
 
-MADEM10--- 1
-MPHE-09G-- 0
-MSS--09--- 7
 MMA--09--- 6
-MEN--09E-- 2
 MSC--09--- 3
+MADEM10--- 1
+MSS--09--- 7
+MPHE-09G-- 0
+MEN--09E-- 2
 -------------------------
 1299
 
-MWH--12--- 5
-MCLE-10--- 2
-MCTWR11--- 3
-MTROB11--- 1
-MPREC11H-- 7
-MCH--11--- 0
 MMEDD11--- 4
+MCTWR11--- 3
+MPREC11H-- 7
+MCLE-10--- 2
+MWH--12--- 5
+MCH--11--- 0
+MTROB11--- 1
 -------------------------
 1300
 
-MACLV11--- 2
-MSS--10--- 5
 MCMPS11--- 6
-YED--0AX-- 0
-MFOOD12--- 1
 MEPSS11--- 3
-MENFP12--- 4
 YED--2CX-- 7
+MFOOD12--- 1
+MACLV11--- 2
+YED--0AX-- 0
+MENFP12--- 4
+MSS--10--- 5
 -------------------------
 1301
 
-MFR--09--- 3
+MADGE09D-- 7
+MSC--09--- 5
 MEN--09--- 4
 MMA--09--- 2
 MPHE-09G-- 0
-MSP--09--- 1
-MSC--09--- 5
+MFR--09--- 3
 MSS--09--- 6
-MADGE09D-- 7
+MSP--09--- 1
 -------------------------
 1302
 
-MPREC11--- 4
-MCLE-10--- 7
-MCH--11--- 6
-MEPSS11--- 0
-MSP--11--- 5
-MCMPS11--- 3
-MFOOD11--- 2
 YPA--1CX-- 1
+MEPSS11--- 0
+MCLE-10--- 7
+MPREC11--- 4
+MFOOD11--- 2
+MCMPS11--- 3
+MSP--11--- 5
+MCH--11--- 6
 -------------------------
 1303
 
 MFOOD11--- 5
-MDCF-11--- 3
+MMAP-11--- 4
 MVAST11--- 2
 MVAPH11--- 1
+MDCF-11--- 3
 -------------------------
 1304
 
-MSJ--12--- 3
+MFOOD11--- 5
 MLST-12--- 1
 MCH--12--- 2
-MPGEO12--- 7
+MSJ--12--- 3
 MENFP12--- 4
+MPGEO12--- 7
 -------------------------
 1305
 
-MCH--11--- 1
-MENFP12--- 5
 YLAW-2CX-- 0
-MATPH12--- 3
-MPREC11--- 6
 MACLV12G-- 4
+MENFP12--- 5
+MATPH12--- 3
+MCH--11--- 1
+MPREC11--- 6
 -------------------------
 1306
 
-MWBDV10IT- 2
+MEFWR10--- 4
+MSC--10--- 5
 MFOOD10--- 3
+YED--0AX-- 0
 MSS--10--- 6
 MFMP-10--- 7
-MEFWR10--- 4
-YED--0AX-- 0
-MSC--10--- 5
+MWBDV10IT- 2
 -------------------------
 1307
 
+MADGE09D-- 7
 MSC--09--- 4
-MADD-09--- 0
 MADW-09--- 1
-MMA--09H-- 3
+MADD-09--- 0
 MEN--09--- 2
 MSS--09--- 6
+MMA--09H-- 3
 -------------------------
 1308
 
-MTROB11--L 5
-MCMCL12--- 2
-MCMPS11--- 0
+MCH--11--- 3
 MCLE-10--- 4
 MPREC11H-- 7
-MTROB11--L 1
-MCH--11--- 3
+MCMPS11--- 0
 MTDRF11--- 6
+MCMCL12--- 2
 -------------------------
 1309
 
-MGRPR12--L 1
 MPH--12--- 3
-ACAL-12--- 7
 MDMD-12D-- 6
-MGRPR12--L 5
 MCMPR12W-- 4
+ACAL-12--- 7
+MBIT-11 5
 -------------------------
 1310
 
-MSJ--12--- 3
-XBA--09G-- 0
-MMEDD12--- 7
-MGRPR12--L 1
-MCH--12--- 2
 MDMD-12D-- 6
-MGRPR12--L 5
-YED--2FX-L 0
-YED--2FX-L 4
+MCH--12--- 2
+MENFP12--- 5
+MSJ--12--- 3
+MMEDD12--- 7
+XBA--09G-- 0
 -------------------------
 1311
 
-MPH--11--- 1
-MLTST11C-- 2
-MMACS12--- 5
-MINST12C-- 0
-MCLE-10--- 4
-MFR--11--- 6
-MPREC11H-- 7
 MCH--11--- 3
+MINST12C-- 0
+MLTST11C-- 2
+MPH--11--- 1
+MCLE-10--- 4
+MPREC11H-- 7
+MFR--11--- 6
+MMACS12--- 5
 -------------------------
 1312
 
-MDR--09--- 5
-MSC--09--- 4
-MMA--09H-- 3
-MEN--09--- 1
+MADGE09D-- 7
 MPHE-09--- 2
+MSC--09--- 4
 MADIT09--- 0
+MEN--09--- 1
 MSS--09--- 6
+MMA--09H-- 3
+MDR--09--- 5
 -------------------------
 1313
 
-MCLE-10--- 2
-MEVSC11--- 7
-MMACS12--- 5
 YLAW-2CX-- 0
 MCTWR11--- 3
 MINST12--- 6
 MCMPR12W-- 4
+MCLE-10--- 2
+MEVSC11--- 7
+MMACS12--- 5
 -------------------------
 1314
 
-MPREC11--- 4
-MPH--11--- 1
-MLTST11C-- 2
-MGRPR11--L 3
-MGRPR11--L 7
-MMACS12--- 5
-MCH--11--- 6
 MINST12C-- 0
+MLTST11C-- 2
+MPH--11--- 1
+MPREC11--- 4
+MCLE-10--- 3
+MCH--11--- 6
+MMACS12--- 5
 -------------------------
 1315
 
+MSC--09C-- 2
+MSS--09C-- 0
 MADEM10--- 1
 MFR--09--- 3
-MSS--09C-- 0
 MMA--09C-- 7
 MEN--09C-- 4
-MSC--09C-- 2
 -------------------------
 1316
 
+MPHED10B-- 4
 MFMP-10H-- 7
-MTPOW10--- 1
+MSC--10--- 5
 MCMPS10--- 2
 MSS--10--- 6
-MPHED10B-- 4
 MFOOD10--- 0
+MTPOW10--- 1
 MWWK-10--- 3
-MSC--10--- 5
 -------------------------
 1317
 
-MFMP-10--- 3
 MMACS11--- 5
-MTDRF10--- 0
-MCMPS10--- 2
-MCMPR11W-- 4
-MSS--10--- 7
 MSC--10--- 6
+MFMP-10--- 3
+MSS--10--- 7
+MCMPS10--- 2
 MPHED10G-- 1
+MCMPR11W-- 4
+MTDRF10--- 0
 -------------------------
 1318
 
-MENST12--- 4
-MFOOD12--- 2
-MLST-12--- 3
-MEVSC11--- 7
 YLAW-2CX-- 0
-YCPA-2AX-L 5
-YCPA-2AX-L 1
+MWWK-12--- 5
+MLST-12--- 3
+MGMT-12L-- 1
+MENST12--- 4
+MEVSC11--- 7
+MFOOD12--- 2
 -------------------------
 1319
 
-APHM-12--- 3
 MPREC12H-- 5
 ACAL-12--- 7
-YED--2DX-L 2
 MCMCL12--- 4
-YED--2DX-L 6
+APHM-12--- 3
+MCH--12--- 6
 -------------------------
 1320
 
-MMUOR10S-L 3
-MCLE-10--- 5
-MPHED10--- 0
-MMUOR10S-L 7
 MFOOD10--- 2
-MCMPS10C-- 4
+MPHED10--- 0
+MCLE-10--- 5
 MSC--10C-- 1
+MCMPS10C-- 4
 -------------------------
 1321
 
-XLDCB09S-L 5
-XBA--09G-- 0
-XLDCB09S-L 1
+MMA--09--- 6
+MSC--09--- 3
 MPHE-09B-- 4
 MADER09--- 2
-MMA--09--- 6
 MEN--09--- 7
-MSC--09--- 3
+XBA--09G-- 0
 -------------------------
 1322
 
-MENST12--- 4
-MMACS12--- 5
 MEVSC12C-- 1
+MENST12--- 4
 MPREC11--- 0
+MMACS12--- 5
 -------------------------
 1323
 
-MSP--09--- 3
 MPHE-09B-- 4
 MADER09--- 2
-MSC--09--- 0
+MSP--09--- 3
 MEN--09--- 7
+MSC--09--- 0
 XLDCE09NM- 1
 MSS--09--- 6
 -------------------------
 1324
 
-MMAP-11--- 4
-MCTWR11--- 6
-YCPA-1AXE- 1
 MPH--11--- 5
-MGRPR11--L 3
-MGRPR11--L 7
 MCMPS11--- 0
+MMAP-11--- 4
 MFOOD11--- 2
+MSJ--12--- 3
+YCPA-1AXE- 1
+MCTWR11--- 6
 -------------------------
 1325
 
 MLST-12--- 2
-MMACS11--- 4
-MSP--11--- 5
 MCMPS11--- 0
-MPH--11--- 7
+MMACS11--- 4
 MCLE-10--- 3
-MPREC11--- 6
+MSP--11--- 5
+MPH--11--- 7
 MDRM-11--- 1
+MPREC11--- 6
 -------------------------
 1326
 
-MIT--12--- 6
-YCPA-2AXE- 7
-MGRPR12--L 1
-MGRPR12--L 5
-MTDRF12--- 2
-YED--2FX-L 0
-YED--2FX-L 4
 MLTST12--- 3
+AELC-12--- 5
+MTDRF12--- 2
+YCPA-2AXE- 7
+MIT--12--- 6
 -------------------------
 1327
 
-MCTWR11--- 7
-MPH--11--- 1
 MTAUT11--- 3
-MSP--11--- 5
-MFOOD11--- 2
-MCLE-10--- 4
 MINST12--- 6
+MPH--11--- 1
+MCLE-10--- 4
+MFOOD11--- 2
 MPREC11--- 0
+MSP--11--- 5
+MCTWR11--- 7
 -------------------------
 1328
 
-MADEM10--- 1
+MSC--09C-- 2
 MSS--09C-- 0
+MADEM10--- 1
 MMA--09C-- 7
 MEN--09C-- 4
-MSC--09C-- 2
 MFR--11--- 6
 -------------------------
 1329
 
-MENT-12--- 4
-MSP--12--- 5
 YPA--2CX-- 1
 MACC-12--- 7
+MENT-12--- 4
+MSP--12--- 5
 -------------------------
 1330
 
+MADEM10--- 2
 XBA--09J-L 6
+MSS--09C-- 0
 MPHE-09--L 7
-XBA--09C-L 0
-XBA--09C-L 4
-XBA--09J-L 2
-MSP--09--- 1
 MPHE-09--L 3
+MEN--09C-- 4
+MSP--09--- 1
 -------------------------
 1331
 
-YCPA-1AXE- 1
-MIMCB11--L 2
-MWH--12--- 5
-MLFSC11--- 0
-MIMCB11--L 6
 MCTWR11--- 3
 MPREC11H-- 7
+MLFSC11--- 0
+MCLE-10--L 6
+YCPA-1AXE- 1
+MWH--12--- 5
+MCLE-10--L 2
 -------------------------
 1332
 
-MCALC12--- 7
 MFOOD12--- 3
-MMUOR12S-L 2
-YCPA-2AX-L 5
-YED--2FX-L 0
-YCPA-2AX-L 1
-MMUOR12S-L 6
-YED--2FX-L 4
+MCALC12--- 7
+XBA--09G-- 0
+MVAST12--- 5
 -------------------------
 1333
 
+MPHED10B-- 4
+MSC--10--- 2
 MFMP-10--- 3
 MEFWR10--- 6
-MTPOW10--- 1
-MPHED10B-- 4
-YPR--0BX-- 5
-MSC--10--- 2
 MSS--10--- 7
+YPR--0BX-- 5
 MFOOD10--- 0
+MTPOW10--- 1
 -------------------------
 1334
 
-MVAPH10--- 2
-MSS--10--- 3
-MPHED10B-- 7
 MMEDD10--- 6
-MEFWR10--- 5
-YED--0AX-- 0
 MWPM-10--- 4
+MVAPH10--- 2
+MPHED10B-- 7
+YED--0AX-- 0
+MSS--10--- 3
+MEFWR10--- 5
 -------------------------
 1335
 
 MADEM10--- 2
-MDNTP10--- 5
-MFOOD10--- 3
-MFMP-10--- 7
+MSC--10--- 6
 YCPA-0AXE- 0
 MEFWR10--- 4
-MSC--10--- 6
+MFOOD10--- 3
 MPHED10G-- 1
+MFMP-10--- 7
+MDNTP10--- 5
 -------------------------
 1336
 
-MWBDV10IT- 2
-MMACS11--- 4
+MSC--10--- 0
 MADEM10--- 1
 MSS--10--- 5
-MSC--10--- 0
-YLRA-0AX-L 3
-YLRA-0AX-L 7
+MMACS11--- 4
+MFMP-10H-- 7
+MWBDV10IT- 2
 -------------------------
 1337
 
-MPH--11--- 2
-MIMCB12--L 3
-ACAL-12--- 6
 YLAW-2CX-- 0
-YCPA-2AX-L 5
-YCPA-2AX-L 1
-MIMCB12--L 7
+ACAL-12--- 6
+MWWK-12--- 5
+MGMT-12L-- 1
+MPH--11--- 2
+MENFP12--Y 3
+YESFL1CX-- 7
 -------------------------
 1338
 
 MLST-12--- 1
-MWH--12--- 5
-MCMCL12--- 2
+MACLV12--- 6
 MENT-12--- 4
 MAC--11--- 0
-MACLV12--- 6
+MWH--12--- 5
+MCMCL12--- 2
 -------------------------
 1339
 
-MDNCM11--L 0
-MCTWR11--- 7
-MDNC-11--L 6
-MDNCM11--L 4
 MDNTP11--- 3
-MDNC-11--L 2
-MEVSC11--- 5
+MDNCM11--L 4
 YPA--1CX-- 1
+MDNCM11--L 0
+MEVSC11--- 5
+MCTWR11--- 7
 -------------------------
 1340
 
-YCPA-1AXE- 1
-MCMPR11W-- 4
-MMACS12--- 5
-MINST12C-- 0
-YED--1EX-L 2
-MPREC11H-- 7
-YED--1EX-L 6
 MCH--11--- 3
+MINST12C-- 0
+YPSYC1AX-- 6
+MLTST11C-- 2
+MPREC11H-- 7
+MCMPR11W-- 4
+YCPA-1AXE- 1
+MMACS12--- 5
 -------------------------
 1341
 
-MDNC-09M-L 5
-MDNC-09M-L 1
-MPHE-09Y-- 2
-MSP--09--- 3
-MDNC-09C-L 0
 MMA--09--- 6
+MSC--09--- 4
+MSP--09--- 3
+MPHE-09Y-- 2
 MEN--09--- 7
-MDNC-09C-L 4
 -------------------------
 1342
 
-MDNCM11--L 0
-MDNC-11--L 6
-MDNCM11--L 4
 MDNTP11--- 3
-MDNC-11--L 2
+MDNCM11--L 4
 YPA--1CX-- 1
+MPH--11--- 6
+MDNCM11--L 0
 MPREC11H-- 7
 MBIT-11 5
 -------------------------
 1343
 
-YCPA-0AX-L 0
-MCLE-10--- 2
 MTEAR10--L 5
-YCPA-0AX-L 4
 MSS--10C-- 3
 MPHED10B-- 7
+MCLE-10--- 2
+MCMPR11W-- 4
 MTEAR10--L 1
 -------------------------
 1344
 
-MDNCM11--L 0
-MDNC-11--L 6
+MCTWR11--- 3
 MDNCM11--L 4
+MDNCM11--L 0
 MCLE-10--- 7
 MSP--11--- 5
-MDNC-11--L 2
-MCTWR11--- 3
 MDRM-11--- 1
 -------------------------
 1345
 
-MENST12--- 4
-MCALC12--- 5
-MPREC12H-- 7
-MCH--12--- 2
 MPH--12--- 1
+MCH--12--- 2
+MCALC12--- 5
 MATPH12--- 3
+MENST12--- 4
+MPREC12H-- 7
 -------------------------
 1346
 
-MCTWR11--- 7
+MLFSC11--- 6
+MEPSS11--- 3
 MACLV11--- 2
+MFOM-11--- 4
 YPSYC1AX-- 0
 MSP--11--- 5
-MFOM-11--- 4
-MEPSS11--- 3
-MLFSC11--- 6
+MCTWR11--- 7
 -------------------------
 1347
 
-MWBDV10IT- 2
-MFMP-10--- 3
-MTDRF10--- 0
 MPHED10B-- 4
-MCLE-10--- 7
-MEFWR10--- 5
 MSC--10--- 6
+MFMP-10--- 3
+MCLE-10--- 7
+MTDRF10--- 0
+MEFWR10--- 5
+MWBDV10IT- 2
 -------------------------
 1348
 
-MAE--09--- 3
-MPHE-09B-- 4
-MADW-09--- 1
-MADER09--- 2
-MSC--09--- 0
 MMA--09--- 6
+MPHE-09B-- 4
+MADER09--- 2
+MADW-09--- 1
 MEN--09--- 7
+MSC--09--- 0
+MAE--09--- 3
 -------------------------
 1349
 
-MSS--09C-- 4
-XBA--09G-- 0
-MMA--09C-- 7
-MSP--09--- 1
 MPHE-09--- 2
+MADEM10--- 3
+MMA--09C-- 7
+XBA--09G-- 0
+MSS--09C-- 4
+MSP--09--- 1
 -------------------------
 1350
 
-MFMP-10--- 3
-MVAPH10--- 2
 MPHED10B-- 4
-MFOOD10--- 0
-MEFWR10--- 5
+MVAPH10--- 2
+MFMP-10--- 3
 MFR--12--- 6
+MEFWR10--- 5
 MSC--10--- 7
+MFOOD10--- 0
 -------------------------
 1351
 
-MFMP-10--- 7
-MSS--10--- 5
-MEFWR10--- 4
 MMEDD10--- 6
 MSC--10--- 2
-MIMG-12--- 3
-MCH--11--- 0
+MEFWR10--- 4
 MPHED10G-- 1
+MSS--10--- 5
+MIMG-12--- 3
+MFMP-10--- 7
+MCH--11--- 0
 -------------------------
 1352
 
-MENST12--- 4
-MINST12--- 5
-MPH--11--- 2
+YLAW-2CX-- 0
 MEVSC12C-- 1
+MINST12--- 5
 MACC-12--- 7
+MPH--11--- 2
 MATPH12--- 3
+MENST12--- 4
 -------------------------
 1353
 
-XBA--09G-- 0
-MENST12--- 5
-MGMT-12L-- 1
 MPH--12--- 3
+MTAUT12--- 6
 MCH--12--- 2
 ACAL-12--- 7
-YED--2FX-L 0
-MTAUT12--- 6
-YED--2FX-L 4
+MGMT-12L-- 1
+MENST12--- 5
+MLFSC11--- 4
+XBA--09G-- 0
 -------------------------
 1354
 
+MTAUT12--- 6
+MPREC12H-- 7
 APHM-12--- 3
 MFOOD12--- 2
-MGRPR12--L 1
-MPREC12H-- 7
-MGRPR12--L 5
-YED--2FX-L 0
-MTAUT12--- 6
-YED--2FX-L 4
 -------------------------
 1355
 
 MSC--09--- 4
-MAE--09--- 3
-MPHE-09G-- 0
 MSS--09--- 7
-MFR--11--- 6
+MPHE-09G-- 0
 MEN--09--- 1
+MAE--09--- 3
+MFR--11--- 6
 MADIT09--- 2
 -------------------------
 1356
 
+YED--2CX-- 7
+MACLV12G-- 4
+MFOOD12--- 1
 MCLE-10--- 0
 MSJ--12--- 3
 MENFP12--- 6
 MEVSC11--- 5
-MFOOD12--- 1
-MACLV12G-- 4
-YED--2CX-- 7
 -------------------------
 1357
 
-MFR--09--- 3
-XLDCB09M-- 1
-MSC--09--- 0
-MEN--09--- 7
-XLEAD09--- 4
 MPHE-09--- 2
+XLDCB09M-- 1
+XLEAD09--- 4
+MFR--09--- 3
+MEN--09--- 7
+MSC--09--- 0
 MSS--09--- 6
 -------------------------
 1358
 
 MPREC12H-- 5
-MMUOR12S-L 2
-MIMJB12--L 0
-MIMCB12--L 3
-MIMCB12--L 7
-MIMJB12--L 4
-MMUOR12S-L 6
+MCMPR11W-- 4
+APHM-12--- 3
 -------------------------
 1359
 
-MMUOR10S-L 3
-MPHED10--- 0
-MMUOR10S-L 7
+MSP--10--- 7
 MFOOD10--- 2
-MCMPS10C-- 4
+MPHED10--- 0
+MCLE-10--- 5
 MSC--10C-- 1
+MCMPS10C-- 4
 -------------------------
 1360
 
-MMUCB10--L 4
-MMUOR10S-L 3
-MEFWR10--- 6
-MPHED10--L 5
-MMUCB10--L 0
-MMUOR10S-L 7
-MPHED10--L 1
 MSC--10--- 2
+MEFWR10--- 6
+MPHED10--L 1
+MPHED10--L 5
+MFMP-10--- 7
+MVAST10--- 0
 -------------------------
 1361
 
 MDNCM12--L 1
-MENFP12--Y 3
-YPSYC1AX-- 6
-MDNC-12--L 0
-MPH--12--- 7
-MDNCM12--L 5
-MDNC-12--L 4
 MTDRF12--- 2
+YPSYC1AX-- 6
+MENFP12--Y 3
+MSPLG11--- 5
+MPH--12--- 7
 -------------------------
 1362
 
+MVAST11--- 2
 MLFSC11--- 4
+MVAPH11--- 1
 YPSYC1AX-- 0
 MCMPS11--- 3
-MVAST11--- 2
 -------------------------
 1363
 
-MINST12--- 5
-MLST-12--- 1
-MODED12--- 4
 YLAW-2CX-- 0
 MTDRF12--- 2
+MINST12--- 5
+YPSYC1AX-- 6
+MLST-12--- 1
+MODED12--- 4
 -------------------------
 1364
 
+MADGE09D-- 7
+MEN--09E-- 2
 MSC--09--- 0
 XLDCE09NM- 1
-MEN--09E-- 2
 MSS--09--- 6
-MADGE09D-- 7
 -------------------------
 1365
 
-YLRA-1AX-L 6
-MLST-12--- 1
-MMACS11--- 4
-MWEX-2A--L 3
-MLFSC11--- 0
-MPREC11H-- 5
 MWEX-2A--L 7
-YLRA-1AX-L 2
+MLST-12--- 1
+MLFSC11--- 0
+MMACS11--- 4
+MPREC11H-- 5
+MFR--11--- 6
 -------------------------
 1366
 
-MFMP-10--- 3
-MTEAR10--- 1
-MPHED10B-- 4
-MSS--10--- 7
-MFOOD10--- 0
-MEFWR10--- 5
 MDRM-10--- 2
+MPHED10B-- 4
 MSC--10--- 6
+MFMP-10--- 3
+MSS--10--- 7
+MEFWR10--- 5
+MTEAR10--- 1
+MFOOD10--- 0
 -------------------------
 1367
 
-MFOOD12--- 2
 MPH--12--- 3
-MTAUT12--- 1
-MCH--12--- 7
+MCH--11--- 0
+MWWK-12--- 5
 MENFP12--- 4
 MLST-12--- 6
-MCH--11--- 0
+MCH--12--- 7
+MTAUT12--- 1
+MFOOD12--- 2
 -------------------------
 1368
 
-MIMCB11--L 2
-MPREC11--- 4
-MIMJB11--L 1
-MIMJB11--L 5
-MIMCB11--L 6
 MINST12C-- 0
-MPH--11--- 7
 MEPSS11--- 3
+MPREC11--- 4
+MCLE-10--L 6
+MPH--11--- 7
+MCLE-10--L 2
+MCH--11--- 5
 -------------------------
 1369
 
-MMAP-11--- 4
+MCH--11--- 3
 MMACS11--- 5
 YMIS-1DD-- 2
-MPH--11--- 7
-MPREC11--- 0
-MTROB11--- 1
-MCH--11--- 3
+MMAP-11--- 4
 MTDRF11--- 6
+MPREC11--- 0
+MPH--11--- 7
+MTROB11--- 1
 -------------------------
 1370
 
-YCPA-0AXE- 0
-MSS--10--- 5
-MEFWR10--- 4
 MMEDD10--- 6
+YCPA-0AXE- 0
 MSC--10--- 2
+MEFWR10--- 4
+MPHED10G-- 1
+MSS--10--- 5
 MDCF-10--- 3
 MFR--10--- 7
-MPHED10G-- 1
 -------------------------
 1371
 
 MMACS11--- 5
-YCPA-0AX-L 0
-YCPA-0AX-L 4
 MSS--10C-- 3
 MPHED10B-- 7
+MCMPR11W-- 4
 MSC--10C-- 1
 -------------------------
 1372
 
-MIT--12--- 6
-AELC-12--- 5
-YED--2FX-L 0
-YED--2FX-L 4
 MLTST12--- 3
+AELC-12--- 5
+MMAP-11--- 4
+MIT--12--- 6
 -------------------------
 1373
 
-XBA--09B-L 7
+MADGE09D-- 7
 MADER09--- 2
-MSC--09--- 0
-XBA--09B-L 3
 MEN--09--- 1
+MSC--09--- 0
+MAE--09--- 3
 MSS--09--- 6
 -------------------------
 1374
 
+MLTST12--- 3
 AELC-12--- 5
+ACAL-12--- 6
+MCMPR12W-- 4
 MPREC12H-- 7
 ASTA-12--- 1
-YED--2DX-L 2
-YED--2DX-L 6
-MLTST12--- 3
-MCMPR12W-- 4
 -------------------------
 1375
 
-MMUOR10S-L 3
-MMUJB10--L 0
-MPHED10--L 5
-MCLE-10--- 2
-MMUOR10S-L 7
+YCPA-0AXE- 0
 MPHED10--L 1
-MMUJB10--L 4
+MCLE-10--- 2
+MPHED10--L 5
 -------------------------
 1376
 
+MPH--11--- 6
 MLST-12--- 1
-MWH--12--- 5
 MCH--12--- 2
 MATPH12--- 3
 MENFP12--- 4
 MAC--11--- 0
+MWH--12--- 5
 -------------------------
 1377
 
-MTPOW10--- 1
-MSS--10--- 6
-MFMP-10--- 7
 MPHED10B-- 4
 MSC--10--- 2
 MEFWR10--- 5
-MWWK-10--- 3
+MSS--10--- 6
 MSP--10--- 0
+MFMP-10--- 7
+MTPOW10--- 1
+MWWK-10--- 3
 -------------------------
 1378
 
-MWBDV10IT- 2
+MPHED10B-- 4
+MSC--10--- 5
 MFMP-10--- 3
 MSS--10--- 6
-MPHED10B-- 4
 MVAST10--- 0
-MSC--10--- 5
+MWBDV10IT- 2
 -------------------------
 1379
 
-MGRPR12--L 1
-YLRA-2AX-L 7
-ACAL-12--- 6
-YLRA-2AX-L 3
-MGRPR12--L 5
 MTDRF12--- 2
-YED--2FX-L 0
-YED--2FX-L 4
+ACAL-12--- 6
+MATPH12--- 7
+MENFP12--- 5
 -------------------------
 1380
 
+MPHE-09--- 2
 MEN--09--- 4
 MSC--09--- 0
+MAE--09--- 3
 XLDCE09NM- 1
-MPHE-09--- 2
 MSS--09--- 6
 -------------------------
 1381
 
-MFOOD12--- 3
-MWWK-12--- 5
-MCMCL12--- 2
 MEVSC12C-- 1
-MENFP12--- 4
+MWWK-12--- 5
+MFOOD12--- 3
 MACLV12--- 6
+MENFP12--- 4
+MCMCL12--- 2
 -------------------------
 1382
 
-MEFWR10--- 6
-MFMP-10H-- 7
-MSS--10--- 3
-MCMPR11W-- 4
 MTEAR10--L 5
-MTEAR10--L 1
+MFMP-10H-- 7
 MSC--10--- 2
+MEFWR10--- 6
+MCMPR11W-- 4
+MSS--10--- 3
+MTEAR10--L 1
 MSP--10--- 0
 -------------------------
 1383
 
-MPHE-09Y-- 2
+MADGE09D-- 7
 MPHE-09B-- 4
 MADW-09--- 1
+MPHE-09Y-- 2
 MSC--09--- 0
 MSS--09--- 6
-MADGE09D-- 7
 -------------------------
 1384
 
+YLAW-2CX-- 0
 MDNCM12--L 1
-MDNC-12--L 0
-MDNCM12--L 5
-MIT--11--- 1
-MDNCN12--- 3
-MDNC-12--L 4
-MATPH12--- 7
 MTAUT12--- 6
+MATPH12--- 7
+MENFP12--- 5
+MDNCN12--- 3
 -------------------------
 1385
 
+MPHE-09--- 2
+MSS--09C-- 0
 MADEM10--- 1
 MFR--09--- 3
-MSS--09C-- 0
 MMA--09C-- 7
 MEN--09C-- 4
-MPHE-09--- 2
 -------------------------
 1386
 
-MMUOR11S-L 1
-MMUOR11S-L 5
 -------------------------
 1387
 
-MCMPS10--- 2
-MSS--10--- 6
+MSC--10--- 5
 MADEM10--- 1
 MPHED10B-- 7
+MCMPS10--- 2
+MSS--10--- 6
 MFOOD10--- 0
 MWWK-10--- 3
 MFMP-10--- 4
-MSC--10--- 5
 -------------------------
 1388
 
+MCMPS11--- 6
 MLST-12--- 1
 MLFSC11--- 4
-MGRPR11--L 3
-MGRPR11--L 7
 YPSYC1AX-- 0
 MPREC11H-- 5
-YED--1EX-L 2
-YED--1EX-L 6
+MPH--11--- 7
 -------------------------
 1389
 
+MMEDD10--- 6
 MFMP-10H-- 7
-YCPA-0AX-L 0
+MSC--10--- 5
 MVAPH10--- 2
 MFOOD10--- 3
-YCPA-0AX-L 4
-MMEDD10--- 6
-MSC--10--- 5
 MPHED10G-- 1
 -------------------------
 1390
 
 MFMP-10H-- 7
-MTDRF10--- 0
+MSC--10--- 5
 MCMPS10--- 2
+MTDRF10--- 0
 MMACS11--- 4
 MSS--10--- 6
+MTEAR10--- 1
 MWWK-10--- 3
-MSC--10--- 5
 -------------------------
 1391
 
-MENST12--- 5
-MGMT-12L-- 1
 MPH--12--- 3
+MTAUT12--- 6
 MCH--12--- 2
 ACAL-12--- 7
-YED--2FX-L 0
+MGMT-12L-- 1
+MENST12--- 5
+MLFSC11--- 4
 MATPH12D-- 0
-MTAUT12--- 6
-YED--2FX-L 4
 -------------------------
 1392
 
-MSS--10--- 3
 YCPA-0AXE- 0
-MEFWR10--- 4
 MFOOD10--- 2
-MFR--10--- 7
+MEFWR10--- 4
 MSC--10--- 5
 MPHED10G-- 1
+MSS--10--- 3
+MFR--10--- 7
 -------------------------
 1393
 
-MACLV11--- 2
 MPH--11--- 1
+MACLV11--- 2
 MCLE-10--- 7
-MCMPS11--- 3
 MCMCL12--- 4
-MPREC11--- 6
+MCMPS11--- 3
 MAC--11--- 0
+MPREC11--- 6
 MCH--11--- 5
 -------------------------
 1394
 
-MCLE-10--- 2
-MPREC11--- 4
 MODED11--- 5
 MPH--11--- 1
-MCH--11--- 6
 MLFSC11--- 0
+MCLE-10--- 2
+MPREC11--- 4
 MPGEO12--- 7
 MCMPS11--- 3
+MCH--11--- 6
 -------------------------
 1395
 
 MIDS-0C--- 0
-MCLE-10--- 2
 MMEDD10--- 6
-MCMPS10C-- 4
-MSC--10C-- 1
 MTDRF10--- 3
+MCLE-10--- 2
+MSC--10C-- 1
+MCMPS10C-- 4
 -------------------------
 1396
 
-MSS--10--- 3
-MSC--10--- 0
 MWPM-10--- 4
+MSC--10--- 0
+MSS--10--- 3
 -------------------------
 1397
 
-MTROB12--L 0
 MPREC12H-- 5
-MTROB12--L 4
-MMUOR12S-L 2
-YLRA-2AX-L 7
-YLRA-2AX-L 3
 MPH--12--- 1
-MMUOR12S-L 6
+MMEDD12--- 7
 -------------------------
 1398
 
-MDR--09--- 5
 MEN--09--- 4
 MMA--09--- 2
 MPHE-09G-- 0
-MIMG-12--- 3
 MDNC-09H-- 1
+MIMG-12--- 3
 MSS--09--- 6
+MDR--09--- 5
 -------------------------
 1399
 
 XBA--09J-L 6
+MSS--09C-- 0
 MPHE-09--L 7
-XBA--09C-L 0
-XBA--09C-L 4
-XBA--09J-L 2
 MPHE-09--L 3
+MEN--09C-- 4
 -------------------------
 1400
 
-MSS--09C-- 0
-MAE--09--- 3
-MMA--09C-- 7
-MEN--09C-- 4
 MSC--09C-- 2
+MSS--09C-- 0
+MMA--09C-- 7
+MAE--09--- 3
+MEN--09C-- 4
 MFR--11--- 6
 -------------------------
 1401
 
-XLDCB09S-L 5
-MSS--09C-- 4
-XLDCB09S-L 1
-MMA--09C-- 7
-MADD-09--- 0
 MADER09--- 2
 MPHE-09B-- 6
+MMA--09C-- 7
+MADD-09--- 0
+MSS--09C-- 4
 -------------------------
 1402
 
 MADEM10--- 2
-MMUCB10--L 4
-MPHED10--L 5
-MMUCB10--L 0
-YCPA-0AXE- 0
+MIDS-0C--- 0
+MSP--10--- 7
 MSS--10C-- 3
 MPHED10--L 1
-MSP--10--- 7
+MPHED10--L 5
 -------------------------
 1403
 
-MCLE-10--- 5
-MPH--11--- 2
 MEFWR10--- 4
 MEPSS11--- 0
+MCLE-10--- 5
+MPH--11--- 2
 MCMPS11--- 3
-MTROB11--- 1
 MPREC11--- 6
+MTROB11--- 1
 -------------------------
 1404
 
-MPH--11--- 6
-MLFSC11--- 4
-MLST-12--- 3
-MLTST11C-- 2
-MPREC11H-- 5
 MINST12C-- 0
+MPH--11--- 6
+MLTST11C-- 2
 MAC--11--- 1
+MLST-12--- 3
+MLFSC11--- 4
+MPREC11H-- 5
 -------------------------
 1405
 
-MGRPR12--L 1
-MCH--12--- 2
-YLRA-2AX-L 7
-YLRA-2AX-L 3
-MGRPR12--L 5
-YED--2FX-L 0
-MATPH12D-- 0
-YED--2FX-L 4
 MLFSC11--- 6
+MCH--12--- 2
+MENST12--- 5
+MCALC12--- 7
+MATPH12D-- 0
 -------------------------
 1406
 
-MFOOD12--- 2
-MLST-12--- 3
-MENST12--- 5
 MEVSC12C-- 1
-MWPM-11--- 4
 MACC-12--- 7
+MLST-12--- 3
+MWPM-11--- 4
+MENST12--- 5
 MAC--11--- 0
+MFOOD12--- 2
 -------------------------
 1407
 
-MENST12--- 4
+MCH--12--- 2
 MINST12--- 5
 ACAL-12--- 6
 MPH--12--- 1
 MATPH12--- 3
-MCH--12--- 2
+MENST12--- 4
 -------------------------
 1408
 
+MINST12--- 6
 MLST-12--- 1
-MCLE-10--- 2
-MEVSC11--- 7
-MSPLG11--- 5
 MEPSS11--- 0
+MCLE-10--- 2
+MSPLG11--- 5
+MEVSC11--- 7
 MIMG-12--- 3
 -------------------------
 1409
 
 MSPLG10--L 2
-MSPLG10--L 6
-MSS--10--- 7
-MDCF-10--- 3
-MVAST10--- 0
-MFMP-10--- 4
 MSC--10--- 5
+MSS--10--- 7
 MPHED10G-- 1
+MVAST10--- 0
+MSPLG10--L 6
+MDCF-10--- 3
+MFMP-10--- 4
 -------------------------
 1410
 
-MENFP12--Y 3
+MCH--11--- 0
 MLST-12--- 2
 MCALC12--- 7
+MENFP12--Y 3
 MSPLG11--- 5
 ASTA-12--- 1
-MCH--11--- 0
 -------------------------
 1411
 
-MPHED10--- 0
-MTEAR10--- 1
 MSPLG10--L 2
-MSPLG10--L 6
-MSS--10--- 7
-MWWK-10--- 3
-MSC--10--- 5
 MWPM-10--- 4
+MSC--10--- 5
+MPHED10--- 0
+MSS--10--- 7
+MTEAR10--- 1
+MSPLG10--L 6
+MWWK-10--- 3
 -------------------------
 1412
 
-MFOOD12--- 2
-MWWK-12--- 5
-MTAUT12--- 1
-MENFP12--- 4
-MACLV12--- 6
 YED--2CX-- 7
+MWWK-12--- 5
+MACLV12--- 6
+MENFP12--- 4
+MTAUT12--- 1
+MFOOD12--- 2
 -------------------------
 1413
 
-MFR--09--- 3
-MPHE-09--L 7
-MMA--09--- 2
-XBA--09C-L 0
-XBA--09C-L 4
 MSC--09--- 5
+MMA--09--- 2
+MPHE-09--L 7
+MADIT09--- 0
 MEN--09--- 1
+MFR--09--- 3
 MPHE-09--L 3
 MSS--09--- 6
 -------------------------
 1414
 
-MFR--09--- 3
-MPHE-09--L 7
-MMA--09--- 2
-XBA--09C-L 0
-XBA--09C-L 4
 MSC--09--- 5
+MMA--09--- 2
+MPHE-09--L 7
+MADIT09--- 0
 MEN--09--- 1
+MFR--09--- 3
 MPHE-09--L 3
 MSS--09--- 6
 -------------------------
 1415
 
-MENFP12--Y 3
-MGMT-12L-- 1
-MSPLG11--- 5
-ACAL-12--- 6
-MPGEO12--- 7
 MCH--12--- 2
+ACAL-12--- 6
+MGMT-12L-- 1
+MENFP12--Y 3
+MPGEO12--- 7
+MSPLG11--- 5
 -------------------------
 1416
 
-MSS--10--- 3
-MCMCL12--- 2
 MEVSC12C-- 1
 MDMD-12D-- 6
 MENFP12--- 4
 MVAPH12--- 7
+MCMCL12--- 2
 MVAST12--- 5
 -------------------------
 1417
 
+MLTST12--- 3
+AELC-12--- 5
 MLST-12--- 2
 MCALC12--- 7
-YCPA-2AX-L 5
-YCPA-2AX-L 1
-YED--2FX-L 0
 MATPH12D-- 0
-MLTST12--- 3
-YED--2FX-L 4
 -------------------------
 1418
 
-MFMP-10--- 3
-MTEAR10--- 1
 MSPLG10--L 2
-MSS--10--- 5
-MPHED10B-- 7
 MSC--10--- 4
-MSPLG10--L 6
+MFMP-10--- 3
+MPHED10B-- 7
+MSS--10--- 5
+MTEAR10--- 1
 MVAST10--- 0
+MSPLG10--L 6
 -------------------------
 1419
 
+MPH--12--- 1
 MENST12--- 4
 YPSYC1AX-- 0
-MPH--12--- 1
 -------------------------
 1420
 
-MINST12--- 5
-MCLE-10--- 2
-MEVSC11--- 7
+MMEDD11--- 4
 YLAW-2CX-- 0
 MCTWR11--- 3
+MINST12--- 5
+YPSYC1AX-- 6
+MCLE-10--- 2
+MEVSC11--- 7
 MDRM-11--- 1
-MMEDD11--- 4
 -------------------------
 1421
 
-XBA--09J-L 6
-MPHE-09--L 7
-XLDCB09M-- 1
-XBA--09C-L 0
-XBA--09C-L 4
-XBA--09J-L 2
 MSC--09--- 5
+XBA--09J-L 6
+XLDCB09M-- 1
+MPHE-09--L 7
 MPHE-09--L 3
+MSS--09--- 0
+MEN--09--- 2
 -------------------------
 1422
 
+MSC--10--- 6
 MFMP-10H-- 7
-MMUJB10--L 0
-MPHED10--L 5
-MCMPS10--- 2
 MFOOD10--- 3
 MPHED10--L 1
-MMUJB10--L 4
-MSC--10--- 6
+MCMPS10--- 2
+MPHED10--L 5
+MVAST10--- 0
 -------------------------
 1423
 
-YCPA-0AX-L 0
 MSPLG10--L 2
-MFMP-10--- 7
-YCPA-0AX-L 4
-MSPLG10--L 6
 MSC--10--- 5
-MPHED10G-- 1
 MTDRF10--- 3
+MPHED10G-- 1
+MSPLG10--L 6
+MFMP-10--- 7
 -------------------------
 1424
 
-MPH--11--- 1
-MMACS12--- 5
-MEPSS11--- 0
-YED--1EX-L 2
-MCTWR11--- 3
-MPREC11H-- 7
-YED--1EX-L 6
 MMEDD11--- 4
+MCTWR11--- 3
+MPH--11--- 1
+MEPSS11--- 0
+MPREC11H-- 7
+MMACS12--- 5
 -------------------------
 1425
 
-AELC-12--- 5
-MCMCC12--L 0
-ACAL-12--- 7
-ASTA-12--- 1
-YED--2DX-L 2
-MCMCC12--L 4
-YED--2DX-L 6
 MLTST12--- 3
+AELC-12--- 5
+ACAL-12--- 7
+MATPH12D-- 0
+ASTA-12--- 1
+MMACS12--- 6
 -------------------------
 1426
 
-XBA--09G-- 0
-MCH--11--- 1
-YCPA-1AX-L 7
-MCMCC11--L 2
-YCPA-1AX-L 3
 MFOOD11--- 5
 MCMCC11--L 6
 MCMCL12--- 4
+XBA--09G-- 0
+MCH--11--- 1
 -------------------------
 1427
 
 MFMP-10H-- 7
+MSC--10--- 4
 MVAPH10--- 2
 MADEM10--- 1
-MSS--10--- 3
-MSC--10--- 4
 MFOOD10--- 0
 -------------------------
 1428
 
-MWH--12--- 5
-MCH--11--- 1
-MPREC11--- 4
-MLFSC11--- 0
+MACLV11--- 2
 MSS--10--- 7
-YED--1EX-L 2
+MLFSC11--- 0
+MPREC11--- 4
+MCH--11--- 1
 MCMPS11--- 3
-YED--1EX-L 6
+MWH--12--- 5
 -------------------------
 1429
 
-MCMCC11--L 2
-MCMCC11--L 6
-MCTWR11--- 3
-MPREC11--- 0
-MCH--11--- 5
-MVAPH11--- 1
 MMEDD11--- 4
+MCTWR11--- 3
+MCMCC11--L 6
+MCLE-10--L 6
+MVAPH11--- 1
+MPREC11--- 0
+MCLE-10--L 2
+MCH--11--- 5
 -------------------------
 1430
 
-MIMCB11--L 2
-MPREC11--- 4
-MIMJB11--L 1
-MIMJB11--L 5
 MEPSS11--- 0
-MIMCB11--L 6
+MPREC11--- 4
+MCLE-10--L 6
 MCMPS11--- 3
+MSP--11--- 5
+MPH--11--- 7
+MCLE-10--L 2
 -------------------------
 1431
 
+MDMD-12D-- 6
 MENFP12--Y 3
-MGRPR12--L 1
+MSPLG11--- 5
 MEVSC11--- 7
 MCMCL12--- 2
-MDMD-12D-- 6
-MGRPR12--L 5
 -------------------------
 1432
 
-MENST12--- 4
-MCALC12--- 5
-ACSC-2A--- 6
-MPREC12H-- 7
-MPH--12--- 1
 MCH--12--- 2
+ACSC-2A--- 6
+MPH--12--- 1
+MCALC12--- 5
+MENST12--- 4
+MPREC12H-- 7
 -------------------------
 1433
 
-YCPA-1AX-L 7
-MPREC11--- 4
-YCPA-1AX-L 3
-MFOOD11--- 5
-MLFSC11--- 0
 MCMPS11--- 6
+MFOOD11--- 5
 MVAST11--- 2
+MLFSC11--- 0
+MPREC11--- 4
 MVAPH11--- 1
+MEVSC11--- 7
 -------------------------
 1434
 
 MDNCM12--L 1
-MCALC12--- 7
-MDNC-12--L 0
-MDNCM12--L 5
-MDNCN12--- 3
-MDNC-12--L 4
-MATPH12--- 6
 MCH--12--- 2
+MCH--11--- 0
+MENFP12--- 5
+MCALC12--- 7
+MDNCN12--- 3
+MATPH12--- 6
 -------------------------
 1435
 
-APHM-12--- 3
 MPREC12H-- 5
-MMEDD12--- 7
-ASTA-12--- 1
+MCH--12--- 2
 ACAL-12--- 6
 MENFP12--- 4
+MMEDD12--- 7
 MATPH12D-- 0
-MCH--12--- 2
+APHM-12--- 3
+ASTA-12--- 1
 -------------------------
 1436
 
-MDNTP10--- 5
-YCPA-0AX-L 0
-MCMPS10--- 2
-MSS--10--- 3
-YCPA-0AX-L 4
-MFR--10--- 7
-MAC--11--- 1
 MSC--10--- 6
+MAC--11--- 1
+MCMPS10--- 2
+MTDRF10--- 3
+MDNTP10--- 5
+MFR--10--- 7
 -------------------------
 1437
 
+MCTWR11--- 3
 MLST-12--- 1
 MCLE-10--- 7
-YED--1DX-- 0
 MWPM-11--- 4
-MCTWR11--- 3
+YED--1DX-- 0
 MFOOD11--- 2
 MCH--11--- 5
 -------------------------
 1438
 
+MCMPS11--- 6
+MEVSC12C-- 1
+MCTWR11--- 3
 MINST12--- 5
 MLST-12--- 2
 MCLE-10--- 7
-YPSYC1AX-- 0
-MEVSC12C-- 1
 MFOM-11--- 4
-MCMPS11--- 6
-MCTWR11--- 3
+YPSYC1AX-- 0
 -------------------------
 1439
 
-MCALC12--- 5
-MENFP12--- 6
-YLRA-2AX-L 7
-YLRA-2AX-L 3
-MPH--12--- 1
-YED--2FX-L 0
+YLAW-2CX-- 0
 MCH--12--- 2
-YED--2FX-L 4
+MPH--12--- 1
+MCALC12--- 5
+MPGEO12--- 7
+MENFP12--- 6
 -------------------------
 1440
 
+MADGE09D-- 7
+MSC--09C-- 2
 MPHE-09B-- 4
 XLDCB09M-- 1
 MSS--09--- 0
 MMA--09H-- 3
-MSC--09C-- 2
-MADGE09D-- 7
 -------------------------
 1441
 
 MADEM10--- 2
-MSP--09--- 3
 MPHE-09B-- 4
 MADW-09--- 1
-MSC--09--- 0
+MSP--09--- 3
 MEN--09--- 7
+MSC--09--- 0
 MSS--09--- 6
 -------------------------
 1442
 
-MPH--11--- 1
-MMACS11--- 4
-MSP--11--- 5
 YLAW-2CX-- 0
 MCTWR11--- 3
 MINST12--- 6
+MPH--11--- 1
+MMACS11--- 4
+MSP--11--- 5
 -------------------------
 1443
 
-MTPOW10--- 1
+MDRM-10--- 2
+MEFWR10--- 4
+MSC--10--- 5
 MFOOD10--- 3
 MPHED10--- 0
 MSS--10--- 6
 MFMP-10--- 7
-MEFWR10--- 4
-MDRM-10--- 2
-MSC--10--- 5
+MTPOW10--- 1
 -------------------------
 1444
 
-MPH--11--- 6
-MPREC11--- 4
-MLTST11C-- 2
-YLAW-2CX-- 5
-MCLE-10--- 7
-MINST12C-- 0
-YPA--1CX-- 1
 MCH--11--- 3
+MINST12C-- 0
+YLAW-2CX-- 5
+MPH--11--- 6
+YPA--1CX-- 1
+MLTST11C-- 2
+MCLE-10--- 7
+MPREC11--- 4
 -------------------------
 1445
 
 MSC--09--- 4
-MAE--09--- 3
-MPHE-09G-- 0
 MSS--09--- 7
-MFR--11--- 6
+MPHE-09G-- 0
 MEN--09--- 1
+MAE--09--- 3
+MFR--11--- 6
 MADIT09--- 2
 -------------------------
 1446
 
-MDNCM10--L 2
-MDNTP10--- 5
 MFMP-10H-- 7
 MFOOD10--- 3
-MDNC-10--L 0
-MDNC-10--L 4
-MDNCM10--L 6
 MPHED10G-- 1
+MDNTP10--- 5
 -------------------------
 1447
 
+MSC--10--- 4
 MFMP-10--- 3
 MCMPS10--- 2
 MSS--10--- 5
-MSC--10--- 4
-MFOOD10--- 0
 YPA--0CX-- 1
+MFOOD10--- 0
 MFR--10--- 7
 -------------------------
 1448
 
-XLDCB09S-L 5
-XLDCB09S-L 1
-MPHE-09--L 7
-XBA--09C-L 0
-XBA--09C-L 4
 MSC--09C-- 2
+MSS--09C-- 0
+MPHE-09--L 7
 MPHE-09--L 3
+MEN--09C-- 4
 -------------------------
 1449
 
-MCMPS10--- 2
-MSS--10--- 7
-MDCF-10--- 3
-MVAST10--- 0
-MFMP-10--- 4
 MSC--10--- 5
+MSS--10--- 7
+MCMPS10--- 2
 MPHED10G-- 1
 MFOOD10--- 6
+MVAST10--- 0
+MDCF-10--- 3
+MFMP-10--- 4
 -------------------------
 1450
 
-MPHE-09Y-- 2
-MAE--09--- 3
-MPHE-09G-- 0
-MEN--09--- 7
-XLEAD09--- 4
 MSC--09--- 5
+XLEAD09--- 4
+MPHE-09G-- 0
+MPHE-09Y-- 2
+MEN--09--- 7
+MAE--09--- 3
 XLDCE09NM- 1
 -------------------------
 1451
 
 MADEM10--- 2
-MAE--09--- 3
-MEN--09--- 4
-MPHE-09G-- 0
-MSS--09--- 7
-MDNC-09H-- 1
 MSC--09--- 5
+MEN--09--- 4
+MSS--09--- 7
+MPHE-09G-- 0
+MDNC-09H-- 1
+MAE--09--- 3
 -------------------------
 1452
 
-AELC-12--- 5
-MIMJB12--L 0
-MIMCB12--L 3
-ACAL-12--- 6
-MIMCB12--L 7
-MIMJB12--L 4
-MCH--12--- 2
 MLTST12--- 3
+AELC-12--- 5
+MCH--12--- 2
+ACAL-12--- 6
 -------------------------
 1453
 
-MENST12--- 4
-MPH--12--- 1
-MDCF-12--- 5
-MATPH12--- 3
 MCH--12--- 2
+MDCF-12--- 5
+MPH--12--- 1
+MATPH12--- 3
+MENST12--- 4
 -------------------------
 1454
 
 MSC--09--- 4
-MAE--09--- 3
-MPHE-09G-- 0
 MSS--09--- 7
-MDNC-09H-- 1
+MPHE-09G-- 0
 MEN--09E-- 2
+MDNC-09H-- 1
+MAE--09--- 3
 -------------------------
 1455
 
-MTPOW10--- 1
-MVAPH10--- 2
-MSS--10--- 6
-MPHED10B-- 7
 MEFWR10--- 4
+MVAPH10--- 2
 MSC--10--- 0
-MFMP-10--- 3
+MPHED10B-- 7
 MBIT-11 5
+MFMP-10--- 3
+MSS--10--- 6
+MTPOW10--- 1
 -------------------------
 1456
 
-MENST12--- 4
 MINST12--- 5
+MFOOD12--- 1
+MENST12--- 4
 MMEDD12--- 7
 MCMCL12--- 2
-MFOOD12--- 1
 -------------------------
 1457
 
-MDNCM11--L 0
-MINST12--- 5
-YCPA-1AXE- 1
-MDNC-11--L 6
-MFMP-10--- 7
-MDNCM11--L 4
-MDNC-11--L 2
 MCTWR11--- 3
+MINST12--- 5
+MDNCM11--L 4
+YPSYC1AX-- 6
+MDNCM11--L 0
+YCPA-1AXE- 1
+MFMP-10--- 7
 -------------------------
 1458
 
-MCMPS10--- 2
-MADEM10--- 1
-MSS--10--- 5
 MSC--10--- 4
-MFOOD10--- 0
+MADEM10--- 1
+MCMPS10--- 2
 MFMP-10--- 3
+MSS--10--- 5
+MFOOD10--- 0
 MFR--10--- 7
 -------------------------
 1459
 
-MPH--11--- 6
-MLFSC11--- 4
-MLTST11C-- 2
-MMACS12--- 5
-MINST12C-- 0
-MIT--11--- 1
-MPREC11H-- 7
 MCH--11--- 3
+MINST12C-- 0
+MPH--11--- 6
+MLTST11C-- 2
+MPREC11H-- 7
+MLFSC11--- 4
+MIT--11--- 1
+MMACS12--- 5
 -------------------------
 1460
 
-MPHED10--L 5
-YED--0AX-L 3
-MSS--10--- 6
-YED--0AX-L 7
-MPHED10--L 1
-MEFWR10--- 4
 MSC--10--- 2
+MEFWR10--- 4
+MADEM10--- 3
+MPHED10--L 1
+MPHED10--L 5
+MSS--10--- 6
+MFMP-10--- 7
 MFOOD10--- 0
 -------------------------
 1461
 
 MODED11--- 5
-MEVSC11--- 7
+MCTWR11--- 3
 MEPSS11--- 0
 MWPM-11--- 4
-MCTWR11--- 3
 MFOOD11--- 2
+MEVSC11--- 7
 -------------------------
 1462
 
-YPSYC1AX-- 0
-MDCF-11--- 3
+MFOOD11--- 5
 MVAST11--- 2
 MVAPH11--- 1
+YPSYC1AX-- 0
+MDCF-11--- 3
 -------------------------
 1463
 
-MWH--12--- 5
-MFOOD12--- 2
-MLST-12--- 3
-MTAUT12--- 1
-MPGEO12--- 7
 YLAW-2CX-- 0
+MLST-12--- 3
 MACLV12--- 6
+MPGEO12--- 7
+MWH--12--- 5
+MTAUT12--- 1
+MFOOD12--- 2
 -------------------------
 1464
 
-MTAUT11--- 3
 MCMPS11--- 6
-MFOOD11--- 2
-YED--0AX-- 0
-MCMPS10--- 7
-MSC--10--- 5
 MMEDD11--- 4
+MTAUT11--- 3
+MSC--10--- 5
+MCMPS10--- 7
+YED--0AX-- 0
+MFOOD11--- 2
 -------------------------
 1465
 
-MEFWR10--- 6
-MMUJB10--L 0
-MPHED10--L 5
-MPHED10--L 1
-MMUJB10--L 4
-MFMP-10--- 3
 MFOOD10--- 2
+MEFWR10--- 6
+MPHED10--L 1
+MFMP-10--- 3
 MSC--10--- 7
+MPHED10--L 5
+MVAST10--- 0
 -------------------------
 1466
 
-YED--2CX-L 6
 MEPSS11--- 0
 MENT-12--- 4
-YED--2CX-L 2
+MCLE-10--L 6
 MCMPS11--- 3
 MEVSC11--- 5
+MCLE-10--L 2
 -------------------------
 1467
 
-MWBDV10IT- 2
-MADEM10--- 1
-MSS--10--- 5
-MPHED10B-- 7
-MEFWR10--- 4
 MMEDD10--- 6
+MEFWR10--- 4
 MSC--10--- 0
+MADEM10--- 1
+MPHED10B-- 7
 MFMP-10--- 3
+MSS--10--- 5
+MWBDV10IT- 2
 -------------------------
 1468
 
-MDNC-09M-L 5
-MDNC-09M-L 1
-MPHE-09Y-- 2
 MEN--09--- 4
-MPHE-09G-- 0
 MSS--09--- 7
+MPHE-09G-- 0
+MPHE-09Y-- 2
 MDNC-09PT- 3
+XLDCE09NM- 1
 -------------------------
 1469
 
-MDNCM10--L 2
-MDNTP10--- 5
-MDNC-10--L 0
-MDNC-10--L 4
-MFMP-10--- 3
 MSP--10--- 7
-MDNCM10--L 6
 MPHED10G-- 1
+MFMP-10--- 3
+MCMPS10--- 2
+MDNTP10--- 5
 -------------------------
 1470
 
 MDNCM12--L 1
 MLST-12--- 2
-MDNC-12--L 0
-MDNCM12--L 5
 MDNCN12--- 3
-MDNC-12--L 4
 -------------------------
 1471
 
 MPH--11--- 6
 MLST-12--- 1
 MACLV11--- 2
-MPREC11--- 4
-MSP--11--- 5
 MCMPS11--- 0
+MPREC11--- 4
 MCLE-10--- 3
+MSP--11--- 5
 -------------------------
 1472
 
-MFMP-10H-- 7
 MSPLG10--L 2
-MSS--10--- 3
-YPR--0BX-- 5
+MFMP-10H-- 7
 MSC--10--- 4
 MSPLG10--L 6
+YPR--0BX-- 5
 MFOOD10--- 0
 -------------------------
 1473
 
-MVAPH10--- 2
-MSS--10--- 5
-MPHED10B-- 7
 MSC--10--- 4
-MFOOD10--- 0
+MVAPH10--- 2
+MPHED10B-- 7
 MFMP-10--- 3
+MSS--10--- 5
+MFOOD10--- 0
 -------------------------
 1474
 
-MDNC-09M-L 5
 MADEM10--- 2
-MDNC-09M-L 1
-MDNC-09C-L 0
+MSC--09--- 4
 MEN--09--- 7
-MDNC-09C-L 4
 MDNC-09PT- 3
 -------------------------
 1475
 
-MMUOR10S-L 3
-YCPA-0AX-L 0
-MPHED10--L 5
-MMUOR10S-L 7
-YCPA-0AX-L 4
-MPHED10--L 1
 MSC--10--- 2
+MPHED10--L 1
 MFR--12--- 6
+MFMP-10H-- 7
+MPHED10--L 5
 -------------------------
 1476
 
 MENFP12--- 5
 MFOOD12--- 3
-MTAUT12--- 1
-MENT-12--- 4
-MTROB12--- 2
-MPREC11--- 0
 MACLV12--- 6
+MENT-12--- 4
+MPREC11--- 0
+MTAUT12--- 1
+MTROB12--- 2
 -------------------------
 1477
 
-MMUJB10--L 0
-MPHED10--L 5
-MPHED10--L 1
 MMEDD10--- 6
 MSC--10--- 2
-MMUJB10--L 4
-YLRA-0AX-L 3
-YLRA-0AX-L 7
+MPHED10--L 1
+MEFWR10--- 7
+MPHED10--L 5
+MVAST10--- 0
 -------------------------
 1478
 
+MLTST12--- 3
+MCH--12--- 2
 MPH--11--- 1
 MCALC12--- 7
-MSP--12--- 5
-YED--2FX-L 0
 MATPH12D-- 0
-MCH--12--- 2
-MLTST12--- 3
-YED--2FX-L 4
+MSP--12--- 5
 -------------------------
 1479
 
-MENST12--- 4
-MFOOD12--- 2
 YPA--2CX-- 1
+MENST12--- 4
+MPGEO12--- 7
 MVAST12--- 5
+MFOOD12--- 2
 -------------------------
 1480
 
-MLST-12--- 1
-MPH--11--- 5
 YLAW-2CX-- 0
-MCMPS11--- 3
-MFOOD11--- 2
+MPH--11--- 5
+MLST-12--- 1
 MTDRF11--- 6
+MLFSC11--- 4
+MCMPS11--- 3
 -------------------------
 1481
 
-MAE--09--- 3
-MEN--09--- 4
-MPHE-09G-- 0
-MSS--09--- 7
-MSP--09--- 1
 MSC--09--- 5
+MEN--09--- 4
+MSS--09--- 7
+MPHE-09G-- 0
+MAE--09--- 3
 MADIT09--- 2
+MSP--09--- 1
 -------------------------
 1482
 
-MWH--12--- 5
+MCTWR11--- 3
+MLFSC11--- 0
 MCLE-10--- 2
 MPREC11--- 4
-MCH--11--- 6
-MLFSC11--- 0
-MCTWR11--- 3
+MWH--12--- 5
 MDRM-11--- 1
+MCH--11--- 6
 -------------------------
 1483
 
 MVAPH10--- 2
-MSS--10--- 5
 MSC--10--- 0
-MDCF-10--- 3
 MCMPS10--- 7
+MSS--10--- 5
+MDCF-10--- 3
 MFMP-10--- 4
 -------------------------
 1484
 
-MCH--11--- 1
-MCLE-10--- 7
 MFOOD11--- 5
-MCMCL12--- 2
+MCLE-10--- 7
 MCMPS11--- 0
+MCH--11--- 1
+MCMCL12--- 2
 MPREC11--- 6
 MWWK-11--- 3
 MFMP-10--- 4
 -------------------------
 1485
 
-MDR--09--- 5
-MAE--09--- 3
-MSS--09--- 7
-MSC--09--- 0
-MEN--09--- 1
 MPHE-09--- 2
+MSS--09--- 7
+MEN--09--- 1
+MSC--09--- 0
+MAE--09--- 3
+MDR--09--- 5
 -------------------------
 1486
 
-MCTWR11--- 6
+MEPSS11--- 3
 MLFSC11--- 0
 MFOM-11--- 4
 MPGEO12--- 7
+MCTWR11--- 6
 -------------------------
 1487
 
-MCLE-10--- 2
-YCPA-1AX-L 7
-YCPA-1AX-L 3
-YPSYC1AX-- 0
 MCMPS11--- 6
-MEVSC11--- 5
 YPA--1CX-- 1
 MDNCN11--- 4
+MCLE-10--- 2
+MSJ--12--- 3
+YPSYC1AX-- 0
+MEVSC11--- 5
 -------------------------
 1488
 
-MPH--11--- 1
+MINST12C-- 0
+MTAUT11--- 3
 MLTST11C-- 2
 MCLE-10--- 7
-MTAUT11--- 3
-MINST12C-- 0
 MCH--12--- 4
+MPH--11--- 1
 MPREC11--- 6
 MCH--11--- 5
 -------------------------
 1489
 
-MEFWR10--- 6
-YCPA-0AX-L 0
-MPHED10--L 5
-YCPA-0AX-L 4
-MPHED10--L 1
 MSC--10--- 2
+MEFWR10--- 6
+MPHED10--L 1
 MSS--10--- 7
 MFMP-10--- 3
+MPHED10--L 5
 -------------------------
 1490
 
-MSS--10--- 6
+MFOOD10--- 2
+MEFWR10--- 4
+MSC--10--- 5
 MADEM10--- 1
 MPHED10B-- 7
-MEFWR10--- 4
 MFMP-10--- 3
-MFOOD10--- 2
+MSS--10--- 6
 MSP--10--- 0
-MSC--10--- 5
 -------------------------
 1491
 
-MWH--12--- 5
-MCALC12--- 7
-ASTA-12--- 1
-MATPH12--- 6
-MENST12C-- 3
 MCH--12--- 2
+MENST12C-- 3
+MCALC12--- 7
+MWH--12--- 5
+MATPH12--- 6
+ASTA-12--- 1
 -------------------------
 1492
 
-MMUOR10S-L 3
 MTEAR10--L 5
-MMUOR10S-L 7
-MSC--10C-- 0
-MTEAR10--L 1
 MDMD-12D-- 6
+MSC--10C-- 0
+MPHED10B-- 7
+MTEAR10--L 1
 MCMPS10C-- 4
 -------------------------
 1493
 
-MADEM10--- 1
+MSC--09C-- 2
 MSS--09C-- 0
+MADEM10--- 1
+MFR--12--- 6
 MMA--09C-- 7
 MEN--09C-- 4
-MSC--09C-- 2
-MFR--12--- 6
 -------------------------
 1494
 
-MCALC12--- 5
-YLRA-2AX-L 7
-MENT-12--- 4
-YLRA-2AX-L 3
-MATPH12--- 6
-MAC--11--- 0
 MCH--12--- 2
+MCALC12--- 5
+MENT-12--- 4
+MAC--11--- 0
+MATPH12--- 6
+ASTA-12--- 1
 -------------------------
 1495
 
-MWH--12--- 5
-MPREC11--- 4
 MLFSC11--- 0
+MPREC11--- 4
 MCMPS11--- 3
 -------------------------
 1496
 
+MFOOD12--- 1
 MDNTP12--- 5
 MENT-12--- 4
-MWEX-2B--L 6
 MDNCN12--- 3
-MFOOD12--- 1
 MAC--11--- 0
-MWEX-2B--L 2
 -------------------------
 1497
 
-MMUCB10--L 4
+MSP--10--- 7
+MFOOD10--- 2
 MEFWR10--- 6
-MPHED10--L 5
-MMUCB10--L 0
 MPHED10--L 1
 MFMP-10--- 3
-MFOOD10--- 2
-MSP--10--- 7
+MPHED10--L 5
 -------------------------
 1498
 
-MCMPS10--- 2
-MMAP-11--- 4
 MMACS11--- 5
-MPHED10B-- 7
-MFOOD10--- 0
-MFMP-10--- 3
 MSC--10--- 6
+MMAP-11--- 4
+MPHED10B-- 7
+MFMP-10--- 3
+MCMPS10--- 2
+MFOOD10--- 0
 -------------------------
 1499
 
 MSC--09--- 4
-MADD-09--- 0
 MMA--09--- 2
 MSS--09--- 7
 MEN--09--- 1
+MADD-09--- 0
 MDNC-09PT- 3
 -------------------------
 1500
 
+MDNTP11--- 3
+MDNCM11--L 4
+YPSYC1AX-- 6
 MDNCM11--L 0
 MLST-12--- 1
-MDNC-11--L 6
-MDNCM11--L 4
-MDNTP11--- 3
-MDNC-11--L 2
 MBIT-11 5
 -------------------------
 1501
 
+MINST12C-- 0
+MLTST11C-- 2
 MPH--11--- 1
 MMACS11--- 4
-MLTST11C-- 2
-MGRPR11--L 3
-MGRPR11--L 7
-MINST12C-- 0
+MCLE-10--- 3
 MATPH12--- 6
 MCH--11--- 5
 -------------------------
 1502
 
-MTDRF10--- 0
+MSC--10--- 6
+MFOOD10--- 2
+MEFWR10--- 4
 MCLE-10--- 5
 MPHED10B-- 7
-MEFWR10--- 4
+MTDRF10--- 0
 MFMP-10--- 3
-MFOOD10--- 2
-MSC--10--- 6
 -------------------------
 1503
 
-MINST12--- 5
-MCTWR11--- 6
-ASTA-12--- 1
 YLAW-2CX-- 0
-MFOOD11--- 2
-MCLE-10--- 3
+MINST12--- 5
 MPREC11H-- 7
+MCLE-10--- 3
+ASTA-12--- 1
+MCTWR11--- 6
 -------------------------
 1504
 
-MMUCB10--L 4
-MWBDV10IT- 2
+MMACS11--- 5
 MEFWR10--- 6
-MMUCB10--L 0
-MSS--10--- 3
-YED--0BX-L 1
+MTDRF10--- 3
 MSC--10--- 7
-YED--0BX-L 5
+MPREC11--- 0
+MWBDV10IT- 2
 -------------------------
 1505
 
-MMACS11--- 4
-MLTST11C-- 2
-MEVSC12C-- 1
-MSP--11--- 5
 MINST12C-- 0
-MPH--11--- 7
+MEVSC12C-- 1
+MLTST11C-- 2
 MTDRF11--- 6
+MSJ--12--- 3
+MMACS11--- 4
+MSP--11--- 5
+MPH--11--- 7
 -------------------------
 1506
 
-MCMPS11--- 0
-MFOOD11--- 2
-MVAPH11--- 1
 MMEDD11--- 4
+MFOOD11--- 5
+MCMPS11--- 0
+MVAPH11--- 1
 -------------------------
 1507
 
-AELC-12--- 5
-MPGEO12--- 7
-MATPH12D-- 0
-MCH--12--- 2
 MLTST12--- 3
+AELC-12--- 5
+MCH--12--- 2
+YPSYC1AX-- 6
+MCMCL12--- 4
+MATPH12D-- 0
+MPGEO12--- 7
 -------------------------
 1508
 
-MCMPS10--- 2
-MTDRF10--- 0
-MSS--10--- 6
 MTEAR10--L 5
-MPHED10B-- 7
 MSC--10--- 4
-MTEAR10--L 1
+MPHED10B-- 7
+MTDRF10--- 0
 MFMP-10--- 3
+MTEAR10--L 1
+MSS--10--- 6
+MCMPS10--- 2
 -------------------------
 1509
 
-MPREC12H-- 7
-ACAL-12--- 6
-YCPA-2AX-L 5
-YCPA-2AX-L 1
-YED--2FX-L 0
-MATPH12D-- 0
-MCH--12--- 2
 MLTST12--- 3
-YED--2FX-L 4
+AELC-12--- 5
+MCH--12--- 2
+ACAL-12--- 6
+MATPH12D-- 0
+MPREC12H-- 7
 -------------------------
 1510
 
+MSC--09C-- 2
 MADEM10--- 3
 MSS--09C-- 0
-MMA--09C-- 7
 MPHE-09B-- 6
+MMA--09C-- 7
 MEN--09C-- 4
 MSP--09--- 1
-MSC--09C-- 2
 -------------------------
 1511
 
-MENST12--- 4
-MCALC12--- 5
-MPH--11--- 7
-MFOOD12--- 1
-MATPH12D-- 0
-MCH--12--- 2
 MLFSC11--- 6
+MCH--12--- 2
+MFOOD12--- 1
+MCALC12--- 5
+MENST12--- 4
+MATPH12D-- 0
+MPH--11--- 7
 -------------------------
 1512
 
-MMAP-11--- 4
-MCLE-10--- 5
-MPH--11--- 1
 MSPLG10--L 2
-MSPLG10--L 6
 MEPSS11--- 3
+MCLE-10--- 5
+MMAP-11--- 4
+MPH--11--- 1
 MAC--11--- 0
+MSPLG10--L 6
 -------------------------
 1513
 
-MENST12--- 4
+YLAW-2CX-- 0
+MCH--12--- 2
 MINST12--- 5
 ACSC-2A--- 6
-YLRA-2AX-L 7
-YLAW-2CX-- 0
-YLRA-2AX-L 3
-MCH--12--- 2
+MENST12--- 4
+MCALC12--- 7
 -------------------------
 1514
 
-MENFP12--Y 3
-MTROB12--L 0
-MCLE-10--- 2
-MTROB12--L 4
-MSPLG11--- 5
 YPA--2CX-- 1
+MCLE-10--- 2
+MENFP12--Y 3
+MSPLG11--- 5
 MPREC11--- 6
 -------------------------
 1515
 
 MINST12--- 5
-MEVSC11--- 7
-YPSYC1AX-- 0
-MENT-12--- 4
-MCMPS11--- 3
-MPREC11--- 6
 MAC--11--- 1
+MENT-12--- 4
+YPSYC1AX-- 0
+MCMPS11--- 3
+MEVSC11--- 7
+MPREC11--- 6
 -------------------------
 1516
 
-MPH--11--- 1
-MPREC11--- 4
+MINST12C-- 0
 MLTST11C-- 2
 MCLE-10--- 7
-MCH--11--- 6
-MSP--11--- 5
-MINST12C-- 0
+MPH--11--- 1
 MATPH12--- 3
+MPREC11--- 4
+MSP--11--- 5
+MCH--11--- 6
 -------------------------
 1517
 
-MCTWR11--- 7
+MLFSC11--- 6
+MFOOD11--- 5
 MLST-12--- 1
 MACLV11--- 2
-MFOOD11--- 5
-YED--1DX-- 0
 MWPM-11--- 4
+YED--1DX-- 0
 MCLE-10--- 3
-MLFSC11--- 6
+MCTWR11--- 7
 -------------------------
 1518
 
+MADGE09D-- 7
+MPHE-09--- 2
+MSC--09--- 5
 MADEM10--- 3
 MEN--09--- 4
 MADW-09--- 1
 MSS--09--- 0
-MSC--09--- 5
-MPHE-09--- 2
-MADGE09D-- 7
 -------------------------
 1519
 
-MAE--09--- 3
-MPHE-09--L 7
-XBA--09C-L 0
-XBA--09C-L 4
 MSC--09--- 5
+MPHE-09--L 7
 MEN--09--- 1
 MPHE-09--L 3
+MSS--09--- 0
+MAE--09--- 3
 MADIT09--- 2
 -------------------------
 1520
 
-MWH--12--- 5
-MPH--11--- 1
-MCLE-10--- 2
-YCPA-1AX-L 7
-MPREC11--- 4
-YCPA-1AX-L 3
+MFOOD11--- 5
 MCMPS11--- 0
+MPH--11--- 1
 MTDRF11--- 6
+MCLE-10--- 2
+MPREC11--- 4
 -------------------------
 1521
 
-MENST12--- 5
-MIMCB12--L 3
-ACAL-12--- 6
-YED--2FX-L 0
-MIMCB12--L 7
+MPH--12--- 3
 MCH--12--- 2
-YED--2FX-L 4
+ACAL-12--- 6
+MENST12--- 5
+XBA--09G-- 0
 -------------------------
 1522
 
-MCMPS10--- 2
+MSC--10--- 5
 MPHED10--- 0
-MTEXP10D-- 6
 MSS--10--- 7
+MTDRF10--- 3
+MTEXP10D-- 6
+MCMPS10--- 2
 MSP--09--- 1
 MFMP-10--- 4
-MSC--10--- 5
-MTDRF10--- 3
 -------------------------
 1523
 
-MMUCB10--L 4
 MIDS-0C--- 0
-MPHED10--L 5
-MMUCB10--L 0
+MDRM-10--- 2
 MSS--10C-- 3
 MPHED10--L 1
-MDRM-10--- 2
+MPHED10--L 5
 -------------------------
 1524
 
-MIMCB11--L 2
-MIMJB11--L 1
-MIMJB11--L 5
-MIMCB11--L 6
-MINST12C-- 0
-MPH--11--- 7
-MPREC11--- 4
 MCH--11--- 3
+MINST12C-- 0
+MCLE-10--L 6
+MPREC11--- 4
+MPH--11--- 7
+MCLE-10--L 2
 -------------------------
 1525
 
-MCMCC11--L 2
-MCLE-10--- 7
 MEPSS11--- 0
 MCMCC11--L 6
+MCLE-10--- 7
+MVAST11--- 2
 MCMPS11--- 3
-MEVSC11--- 5
 MPREC11--- 4
+MEVSC11--- 5
 -------------------------
 1526
 
-MENST12--- 4
-MINST12--- 5
-YCPA-2AXE- 7
-MMUOR12S-L 2
 MPH--12--- 3
+MINST12--- 5
+MTDRF12--- 2
+YCPA-2AXE- 7
+MENST12--- 4
 MATPH12D-- 0
-MMUOR12S-L 6
 -------------------------
 1527
 
-MGRPR12--L 1
-MMUOR12S-L 2
-MPREC12H-- 7
 MPH--12--- 3
-MGRPR12--L 5
+MCALC12--- 5
 MCMCL12--- 4
-MMUOR12S-L 6
+MPREC12H-- 7
+ASTA-12--- 1
 -------------------------
 1528
 
-MCMPS10--- 2
 MFMP-10H-- 7
-MMACS11--- 4
-MADEM10--- 1
-MSS--10--- 3
-MSP--10--- 0
 MSC--10--- 5
+MADEM10--- 1
+MMACS11--- 4
+MSP--10--- 0
+MCMPS10--- 2
 -------------------------
 1529
 
-MENST12--- 4
-YLRA-2AX-L 7
-MSP--12--- 5
-ACAL-12--- 6
-YLRA-2AX-L 3
-MATPH12D-- 0
 MCH--12--- 2
+ACAL-12--- 6
+MENST12--- 4
+MATPH12D-- 0
+MSP--12--- 5
 -------------------------
 1530
 
 MACLV11--- 2
 MCLE-10--- 5
+MCMCL12--- 4
 MCH--11--- 1
 MCMPS11--- 3
-MCMCL12--- 4
-MPREC11--- 6
 MAC--11--- 0
+MPH--11--- 7
+MPREC11--- 6
 -------------------------
 1531
 
-MCTWR11--- 7
-MLST-12--- 2
 YLAW-2CX-- 5
+MLST-12--- 2
+MTDRF11--- 6
 YPSYC1AX-- 0
 MPREC11--- 4
+MCTWR11--- 7
 MDRM-11--- 1
-MTDRF11--- 6
 -------------------------
 1532
 
-MWBDV10IT- 2
-MPH--11--- 1
-MSS--10--- 6
 MCLE-10--- 7
 MCMPS11--- 0
+MPH--11--- 1
 MPREC11--- 4
+MSS--10--- 6
+MWBDV10IT- 2
 MWWK-11--- 3
 MCH--11--- 5
 -------------------------
 1533
 
-MPH--11--- 1
-MCLC-12--- 4
-MATPH12--- 3
 MCH--12--- 2
+MCLC-12--- 4
+MPH--11--- 1
+MATPH12--- 3
 -------------------------
 1534
 
-YPSYC1AX-- 0
-MSP--12--- 5
+MACLV12G-- 4
 MFOOD12--- 1
 MATPH12--- 3
-MACLV12G-- 4
+YPSYC1AX-- 0
+MSP--12--- 5
 -------------------------
 1535
 
-MCH--11--- 1
-MCLE-10--- 2
-MMACS11--- 4
-MDCOM11C-- 7
-MEPSS11--- 0
-MPREC11H-- 5
 ACAL-12--- 6
+MEPSS11--- 0
+MCLE-10--- 2
+MDCOM11C-- 7
+MCH--11--- 1
 MCMPS11--- 3
+MMACS11--- 4
+MPREC11H-- 5
 -------------------------
 1536
 
-MPHE-09B-- 4
-MADD-09--- 0
-MEN--09--- 1
-MADIT09--- 2
-MSC--09--- 3
 MADGE09D-- 7
+MSC--09--- 3
+MPHE-09B-- 4
+MEN--09--- 1
+MADD-09--- 0
+MADIT09--- 2
 -------------------------
 1537
 
-MTROB11--L 5
-MLTST11C-- 2
-ACSC-2A--- 6
+MCH--11--- 3
 MINST12C-- 0
+ACSC-2A--- 6
+MLTST11C-- 2
 MCLE-10--- 4
 MPREC11H-- 7
-MTROB11--L 1
-MCH--11--- 3
+MGMT-12L-- 1
 -------------------------
 1538
 
+MSC--09C-- 2
+XLDCB09M-- 1
 MFR--09--- 3
 MMA--09C-- 7
 MADD-09--- 0
-XBA--09C-L 0
-XBA--09C-L 4
-MSC--09C-- 2
+MEN--09C-- 4
 -------------------------
 1539
 
+MINST12C-- 2
+MTAUT11--- 3
+MLTST11C-- 0
 MMAP-11--- 4
 MPH--11--- 1
-MTAUT11--- 3
 MPREC11H-- 5
-MLTST11C-- 0
 MFR--10--- 7
-MINST12C-- 2
 -------------------------
 1540
 
-MTDRF10--- 0
-MSS--10--- 6
-MMACS11--- 4
-MPHED10B-- 7
-MFMP-10--- 3
 MDRM-10--- 2
 MSC--10--- 5
+MPHED10B-- 7
+MTDRF10--- 0
+MFMP-10--- 3
+MMACS11--- 4
+MSS--10--- 6
+MTEAR10--- 1
 -------------------------
 1541
 
-MPHE-09--L 7
-XBA--09C-L 0
-MIMG-12--- 3
-XBA--09C-L 4
 MSC--09--- 5
+MPHE-09--L 7
 MEN--09--- 1
 MPHE-09--L 3
+MSS--09--- 0
 MADIT09--- 2
 -------------------------
 1542
 
-MTDRF10--- 0
-MSS--10--- 5
-MEFWR10--- 4
 MSC--10--- 2
-MFMP-10--- 3
+MEFWR10--- 4
 MDMD-12D-- 6
 MPHED10G-- 1
+MTDRF10--- 0
+MFMP-10--- 3
+MSS--10--- 5
 -------------------------
 1543
 
 MSPLG10--L 2
-MSS--10--- 5
 MSC--10--- 4
+MFMP-10--- 3
+MSS--10--- 5
+YPA--0CX-- 1
 MSPLG10--L 6
 MFOOD10--- 0
-MFMP-10--- 3
-YPA--0CX-- 1
 -------------------------
 1544
 
-YCPA-2AXE- 7
-MTROB12--L 0
-ACSC-2A--- 6
-MGRPR12--L 1
-MTROB12--L 4
-MGRPR12--L 5
-MATPH12--- 3
 MCH--12--- 2
+ACSC-2A--- 6
+YCPA-2AXE- 7
+MATPH12--- 3
+MVAST12--- 5
 -------------------------
 1545
 
-MTROB12--L 0
-MCALC12--- 5
-ACSC-2A--- 6
-MTROB12--L 4
 MEVSC12C-- 1
-MACC-12--- 7
-MENST12C-- 3
 MCH--12--- 2
+ACSC-2A--- 6
+MACC-12--- 7
+MCALC12--- 5
+MENST12C-- 3
 -------------------------
 1546
 
-MPH--11--- 1
-MCALC12--- 5
-YED--2CX-L 6
 MPH--12--- 3
-YED--2CX-L 2
+MCALC12--- 5
 MCH--12--- 4
+MPH--11--- 1
 -------------------------
 1547
 
-MSS--10--- 5
-MACLV11G-- 1
-MSC--10--- 0
-MDCF-10--- 3
 MDRM-10--- 2
+MSC--10--- 0
 MCMPS10--- 7
+MACLV11G-- 1
+MSS--10--- 5
+MDCF-10--- 3
 -------------------------
 1548
 
-MIMCB11--L 2
-YED--1DX-L 3
-MIMJB11--L 1
-MIMJB11--L 5
-YED--1DX-L 7
+MPH--11--- 5
+MACLV11--- 2
 MEPSS11--- 0
-MIMCB11--L 6
 MPREC11--- 4
+MCLE-10--- 3
 -------------------------
 1549
 
-MCTWR11--- 7
-MCLE-10--- 2
-MEPSS11--- 0
-MDMD-12D-- 6
-MDRM-11--- 1
 MCH--11--- 3
 MMEDD11--- 4
+MDMD-12D-- 6
+MEPSS11--- 0
+MCLE-10--- 2
+MCTWR11--- 7
+MDRM-11--- 1
 -------------------------
 1550
 
-MMUCB10--L 4
-MCMPS10--- 2
-MPHED10--L 5
-MMUCB10--L 0
+MSC--10--- 6
 MPHED10--L 1
 MSS--10--- 7
 MFMP-10--- 3
-MSC--10--- 6
+MTDRF10--- 0
+MPHED10--L 5
+MCMPS10--- 2
 -------------------------
 1551
 
-MFOOD10--- 3
-MSS--10--- 6
-YPSYC1AX-- 0
 MDRM-10--- 2
-MCMPS10--- 7
-MFMP-10--- 4
 MSC--10--- 5
+MFOOD10--- 3
+MCMPS10--- 7
 MPHED10G-- 1
+YPSYC1AX-- 0
+MFMP-10--- 4
 -------------------------
 1552
 
-MENST12--- 4
-YCPA-2AXE- 7
-MPREC12H-- 5
-MMUOR12S-L 2
 MPH--12--- 3
+MPREC12H-- 5
+YCPA-2AXE- 7
+MENST12--- 4
 ASTA-12--- 1
-MMUOR12S-L 6
 -------------------------
 1553
 
 MADEM10--- 1
-MPHE-09G-- 0
 MSS--09--- 7
-MMA--09H-- 3
 XLEAD09--- 4
+MPHE-09G-- 0
 MEN--09--- 2
+MMA--09H-- 3
 -------------------------
 1554
 
-MWH--12--- 5
+MCH--11--- 3
+MCMPS11--- 0
 MPH--11--- 1
+MTDRF11--- 6
 MCLE-10--- 2
 MMACS11--- 4
-MCMPS11--- 0
+MPREC11H-- 5
 MFR--10--- 7
-MCH--11--- 3
 -------------------------
 1555
 
-MDNCM10--L 2
 MFMP-10H-- 7
-MDNC-10--L 0
-MMUCC10--L 5
-MDNC-10--L 4
+YPA--0CX-- 1
 MDCF-10--- 3
-MMUCC10--L 1
-MDNCM10--L 6
 -------------------------
 1556
 
-MMAP-11--- 4
+MTAUT11--- 3
 MLST-12--- 1
 MCLE-10--- 7
-MTAUT11--- 3
 MCMPS11--- 0
+MMAP-11--- 4
+MVAST11--- 2
 MEVSC11--- 5
-MFOOD11--- 2
 -------------------------
 1557
 
+MWPM-10--- 4
 MPHED10B-- 7
 MEFWR10--- 5
+MFOOD10--- 6
 MVAST10--- 0
 MWWK-10--- 3
-MWPM-10--- 4
-MFOOD10--- 6
 -------------------------
 1558
 
-MSC--09--- 4
-XBA--09G-- 0
-MADEM10--- 1
-MMA--09H-- 3
-MEN--09E-- 2
 MADGE09D-- 7
+MSC--09--- 4
+MADEM10--- 1
+XBA--09G-- 0
+MEN--09E-- 2
+MMA--09H-- 3
 -------------------------
 1559
 
-MWH--12--- 5
-MPH--11--- 1
+MCH--11--- 3
 MCMPS11--- 0
+MPH--11--- 1
 MPGEO12--- 7
 MPREC11--- 4
 MFR--11--- 6
-MCH--11--- 3
 -------------------------
 1560
 
-MCTWR11--- 6
-MLST-12--- 2
 YLAW-2CX-- 5
+MLST-12--- 2
 YPSYC1AX-- 0
-MDCF-11--- 3
 MPREC11--- 4
 MDRM-11--- 1
+MCTWR11--- 6
+MDCF-11--- 3
 -------------------------
 1561
 
-YPSYC1AX-- 6
-MPH--11--- 1
-YCPA-1AX-L 7
-MMACS11--- 4
-YCPA-1AX-L 3
-MPREC11H-- 5
-MLTST11C-- 0
 MINST12C-- 2
+YPSYC1AX-- 6
+MATPH12--- 7
+MLTST11C-- 0
+MLST-12--- 3
+MPH--11--- 1
+MMACS11--- 4
+MPREC11H-- 5
 -------------------------
 1562
 
-MENFP12--Y 3
-MSPLG11--- 5
 YLAW-2CX-- 0
 MFOOD12--- 1
 MACLV12--- 6
+MENFP12--Y 3
+MSPLG11--- 5
 -------------------------
 1563
 
-MSJ--12--- 3
-MENST12--- 4
-MWH--12--- 5
-MLST-12--- 2
-MTAUT12--- 1
-MPGEO12--- 7
 YLAW-2CX-- 0
+MLST-12--- 2
+MWWK-12--- 5
+MENST12--- 4
+MSJ--12--- 3
+MPGEO12--- 7
+MTAUT12--- 1
 MPREC11--- 6
 -------------------------
 1564
 
-MPHED10B-- 7
-YED--0AX-- 0
-MSC--10--- 5
-MTDRF10--- 3
+MDRM-10--- 2
 MWPM-10--- 4
+MSC--10--- 5
+MPHED10B-- 7
+MTDRF10--- 3
+YED--0AX-- 0
 MFOOD10--- 6
 -------------------------
 1565
 
-MDNCM11--L 0
-MWH--12--- 5
-MPH--11--- 1
-MDNC-11--L 6
 MDNCM11--L 4
-MDNC-11--L 2
-MCMPS11--- 3
+YPSYC1AX-- 6
+MDNCM11--L 0
 MPREC11H-- 7
+MPH--11--- 1
+MCMPS11--- 3
+MCH--11--- 5
 -------------------------
 1566
 
-MPH--11--- 1
-MMACS12--- 5
-MCLE-10--- 7
 MCMPS11--- 6
-MPREC11--- 4
 MEPSS11--- 3
+MCLE-10--- 7
+MPH--11--- 1
+MPREC11--- 4
 MAC--11--- 0
+MMACS12--- 5
 -------------------------
 1567
 
-MPH--11--- 1
-MMACS12--- 5
+MINST12C-- 2
 MLTST11C-- 0
 MPREC11H-- 7
-MINST12C-- 2
+MPH--11--- 1
 MTDRF11--- 6
+MMACS12--- 5
 -------------------------
 1568
 
-MMAP-11--- 4
 MACLV11--- 2
-MFR--11--- 6
+MMAP-11--- 4
 MVAPH11--- 1
+MFR--11--- 6
+MEVSC11--- 7
 -------------------------
 1569
 
-MEFWR10--- 6
-MTEAR10--- 1
-MMACS11--- 4
-MSS--10--- 5
-MPHED10B-- 7
-MSC--10--- 0
-MFMP-10--- 3
 MDRM-10--- 2
+MEFWR10--- 6
+MSC--10--- 0
+MPHED10B-- 7
+MFMP-10--- 3
+MSS--10--- 5
+MMACS11--- 4
+MTEAR10--- 1
 -------------------------
 1570
 
 MEN--09--- 4
-MADD-09--- 0
 MSS--09--- 7
-MSP--09--- 1
-MPHE-09G-- 3
+MADD-09--- 0
 MADIT09--- 2
+MPHE-09G-- 3
+MSP--09--- 1
 -------------------------
 1571
 
 MADEM10--- 2
+MSC--10--- 5
 MEFWR10--- 6
-MTDRF10--- 0
 MSS--10--- 7
+MPHED10G-- 1
+MTDRF10--- 0
 MWWK-10--- 3
 MFMP-10--- 4
-MSC--10--- 5
-MPHED10G-- 1
 -------------------------
 1572
 
-MENST12--- 4
-MPREC12H-- 5
 MPH--12--- 3
-ACAL-12--- 7
-MFOOD12--- 1
+MPREC12H-- 5
 MCH--12--- 2
+MFOOD12--- 1
+ACAL-12--- 7
+MENST12--- 4
 MFR--12--- 6
 -------------------------
 1573
 
-MCTWR11--- 6
-YPSYC1AX-- 0
 MTAUT11--- 3
 MFOM-11--- 4
 MPGEO12--- 7
+YPSYC1AX-- 0
 MEVSC11--- 5
-MFOOD11--- 2
+MCTWR11--- 6
 -------------------------
 1574
 
-MTROB11--L 5
+MCMPS11--- 0
+MPREC11H-- 7
+MCLE-10--- 3
 MCMCL12--- 2
 MMACS12--- 6
-MCMPS11--- 0
-MCLE-10--- 3
-MPREC11H-- 7
-MTROB11--L 1
 -------------------------
 1575
 
-MPHE-09B-- 4
-MADD-09--- 0
-XLDCB09M-- 1
-MMA--09--- 2
-MEN--09--- 7
 MSC--09--- 3
+MPHE-09B-- 4
+MMA--09--- 2
+XLDCB09M-- 1
+MEN--09--- 7
+MADD-09--- 0
 -------------------------
 1576
 
-YLRA-1AX-L 6
-YCPA-1AXE- 1
-YCPA-1AX-L 7
-YCPA-1AX-L 3
-MPREC11H-- 5
 MCMPS11--- 0
 MCLE-10--- 4
-YLRA-1AX-L 2
+MTDRF11--- 6
+MPGEO12--- 7
+YCPA-1AXE- 1
+MPREC11H-- 5
 -------------------------
 1577
 
-MCMCC11--L 2
 MFOOD11--- 5
 MEPSS11--- 0
 MCMCC11--L 6
 MDNCN11--- 4
+MVAST11--- 2
 MWWK-11--- 3
 -------------------------
 1578
 
+YLAW-2CX-- 0
 MLST-12--- 1
 MDRM-12--- 3
-MPH--12--- 7
-YLAW-2CX-- 0
 MACLV12--- 6
+MPH--12--- 7
 -------------------------
 1579
 
-MSS--09C-- 4
+MSC--09C-- 2
 MADEM10--- 3
+XLDCB09M-- 1
 MMA--09C-- 7
 MADD-09--- 0
-MSC--09C-- 2
+MSS--09C-- 4
 MFR--11--- 6
 -------------------------
 1580
 
 MADEM10--- 2
+MSC--09--- 3
 MPHE-09B-- 4
 XLDCB09M-- 1
-MEN--09--- 7
 MADIT09--- 0
-MSC--09--- 3
+MEN--09--- 7
 -------------------------
 1581
 
-YCPA-2AXE- 7
-AELC-12--- 5
-MIMJB12--L 0
-ASTA-12--- 1
-MTDRF12--- 2
-MIMJB12--L 4
-MLST-12--- 6
 MLTST12--- 3
+AELC-12--- 5
+MTDRF12--- 2
+YCPA-2AXE- 7
+MLST-12--- 6
+ASTA-12--- 1
 -------------------------
 1582
 
-MWBDV10IT- 2
-MEFWR10--- 7
 MPHED10G-- 1
-MSS--10--- 5
 MSC--10--- 4
-MFOOD10--- 0
-MFMP-10--- 3
 MFR--12--- 6
+MFMP-10--- 3
+MSS--10--- 5
+MEFWR10--- 7
+MFOOD10--- 0
+MWBDV10IT- 2
 -------------------------
 1583
 
-MEFWR10--- 6
-MTPOW10--- 1
-MPHED10B-- 7
-MWWK-10--- 3
-MSP--10--- 0
-MFMP-10--- 4
 MSC--10--- 5
+MEFWR10--- 6
+MPHED10B-- 7
+MSP--10--- 0
+MTPOW10--- 1
+MWWK-10--- 3
+MFMP-10--- 4
 -------------------------
 1584
 
+MINST12C-- 2
+MATPH12--- 7
+MLTST11C-- 0
 MPH--11--- 1
 MMACS11--- 4
-MPREC11H-- 5
-MLTST11C-- 0
 MCLE-10--- 3
+MPREC11H-- 5
 MFR--11--- 6
-MINST12C-- 2
 -------------------------
 1585
 
-XLDCB09S-L 5
 XBA--09J-L 6
-XLDCB09S-L 1
 MPHE-09--L 7
-XC---09--L 4
-XBA--09J-L 2
-XC---09--L 0
 MPHE-09--L 3
+MSS--09--- 0
+MEN--09--- 2
 -------------------------
 1586
 
-MEFWR10--- 6
-MFOOD10--- 3
-MSS--10--- 7
-YPA--0CX-- 1
-YED--0AX-- 0
-MFMP-10--- 4
 MSC--10--- 5
+MFOOD10--- 3
+MVAPH10--- 2
+MEFWR10--- 6
+MSS--10--- 7
+YED--0AX-- 0
+YPA--0CX-- 1
+MFMP-10--- 4
 -------------------------
 1587
 
-MMUOR10S-L 3
+MLFSC11--- 6
 MVAPH10--- 2
-MMUOR10S-L 7
-YPR--0BX-- 5
 MFOM-11--- 4
 MVAST10--- 0
-MLFSC11--- 6
+YPR--0BX-- 5
+MFR--10--- 7
 -------------------------
 1588
 
+MCMPS11--- 6
+MTAUT11--- 3
 MLST-12--- 1
 MPH--11--- 2
-MTAUT11--- 3
-MSP--11--- 5
-MCMPS11--- 6
 MPREC11--- 4
 MAC--11--- 0
+MSP--11--- 5
 -------------------------
 1589
 
-MWBDV10IT- 2
-MTPOW10--- 1
-MSS--10--- 5
 MSC--10--- 4
-MFMP-10--- 3
 MCMPS10--- 7
+MFMP-10--- 3
+MSS--10--- 5
 MSP--10--- 0
+MTPOW10--- 1
+MWBDV10IT- 2
 -------------------------
 1590
 
-MSJ--12--- 3
-MENFP12--- 5
-MCMCL12--- 2
 MEVSC12C-- 1
+MENFP12--- 5
+MACLV12--- 6
+MSJ--12--- 3
 MFOM-11--- 4
 MAC--11--- 0
-MACLV12--- 6
+MCMCL12--- 2
 -------------------------
 1591
 
+MVAST11--- 2
+MVAPH11--- 1
 YPSYC1AX-- 0
-MSP--11--- 5
 MCMPS11--- 3
 MPREC11--- 4
+MSP--11--- 5
 -------------------------
 1592
 
-MIT--11--- 1
 MTDRF12--- 2
 YMIS-2DD-- 3
+MIT--11--- 1
 MVAST12--- 5
 -------------------------
 1593
 
+MSPLG10--L 2
+MWPM-10--- 4
 MFOOD10--- 3
 MPHED10--- 0
-MSPLG10--L 2
-MSPLG10--L 6
 MBIT-11 5
 MSC--10--- 7
-MWPM-10--- 4
+MSPLG10--L 6
 -------------------------
 1594
 
+MFOOD12--- 1
 MMAP-11--- 4
+MPGEO12--- 7
 MENFP12--- 6
 MSP--12--- 5
-MPGEO12--- 7
-MFOOD12--- 1
 -------------------------
 1595
 
-YCPA-0AX-L 0
-MEFWR10--- 7
-MPHED10G-- 1
-YCPA-0AX-L 4
 MDRM-10--- 2
+MWPM-10--- 4
+MPHED10G-- 1
 MSC--10--- 5
 MTDRF10--- 3
+MEFWR10--- 7
 MFOOD10--- 6
 -------------------------
 1596
 
 MADEM10--- 2
 MEN--09--- 4
-MADD-09--- 0
 MSS--09--- 7
-MSP--09--- 1
+MADD-09--- 0
 MPHE-09G-- 3
+MSP--09--- 1
 -------------------------
 1597
 
-MCTWR11--- 6
-MLST-12--- 3
-MACLV11G-- 1
-MFOOD11--- 2
 MCLE-10--- 4
-MPREC11--- 0
+MLST-12--- 3
 MBIT-11 5
+MACLV11G-- 1
+MPREC11--- 0
+MCTWR11--- 6
 -------------------------
 1598
 
-MDNC-09M-L 5
-MDNC-09M-L 1
-MDNC-09C-L 0
-MEN--09--- 7
-MDNC-09C-L 4
 MPHE-09--- 2
 MSC--09--- 3
+XLEAD09--- 4
+MEN--09--- 7
+XLDCE09NM- 1
 -------------------------
 1599
 
-YED--1DX-L 3
-MCLE-10--L 2
-MCLE-10--L 6
 MFOOD11--- 5
-MACLV11G-- 1
-YED--1DX-L 7
 MWPM-11--- 4
+MCLE-10--L 6
+MACLV11G-- 1
+MCLE-10--L 2
+MDCF-11--- 3
 -------------------------
 1600
 
-MENST12--- 4
+MCH--12--- 2
 MPH--11--- 5
+MENST12--- 4
+MPREC11--- 0
 MTAUT12--- 1
 MATPH12--- 6
-MPREC11--- 0
-MCH--12--- 2
 -------------------------
 1601
 
-MDNCM10--L 2
-MDNTP10--- 5
-MDNC-10--L 0
-MEFWR10--- 7
+MDRM-10--- 2
 MPHED10G-- 1
-MDNC-10--L 4
+MEFWR10--- 7
+MDNTP10--- 5
 MDCF-10--- 3
-MDNCM10--L 6
 -------------------------
 1602
 
 MPHE-09--L 7
-XBA--09C-L 0
-XBA--09C-L 4
-MMA--09H-- 3
-MSP--09--- 1
 MPHE-09--L 3
+MSS--09--- 0
 MADIT09--- 2
+MSP--09--- 1
+MMA--09H-- 3
 -------------------------
 1603
 
-MFOOD11--- 2
+MVAST11--- 2
 MPREC11--- 0
 MDRM-11--- 1
 -------------------------
 1604
 
 MFOOD10--- 3
-MEFWR10--- 7
-MSS--10--- 5
 MSC--10--- 0
-YPA--0CX-- 1
-MFMP-10--- 4
 MFR--12--- 6
+MSS--10--- 5
+YPA--0CX-- 1
+MEFWR10--- 7
+MFMP-10--- 4
 -------------------------
 1605
 
-MENT-12--- 4
-MATPH12--- 6
 MCH--12--- 2
 YED--2CX-- 7
+MENT-12--- 4
+MATPH12--- 6
 -------------------------
 1606
 
 MLST-12--- 3
-YPSYC1AX-- 0
 MENT-12--- 4
-YED--2DX-L 2
-YCPA-2AX-L 5
-YCPA-2AX-L 1
-YED--2DX-L 6
+YPSYC1AX-- 0
+MENFP12--- 6
+MSP--12--- 5
 -------------------------
 1607
 
 MADEM10--- 3
-MPHE-09Y-- 2
-MPHE-09G-- 0
 MSS--09--- 7
 XLEAD09--- 4
+MPHE-09G-- 0
+MPHE-09Y-- 2
 MEN--09--- 1
 -------------------------
 1608
 
 MSPLG10--L 2
 MADEM10--- 3
-MPHED10B-- 7
-MSPLG10--L 6
-MVAST10--- 0
 MSC--10--- 5
+MPHED10B-- 7
+MVAST10--- 0
+MSPLG10--L 6
 MFMP-10--- 4
 -------------------------
 1609
 
 MINST12--- 5
-MCTWR11--- 6
 MLST-12--- 2
 MACLV11G-- 1
 MAC--11--- 0
+MCTWR11--- 6
 -------------------------
 1610
 
 XBA--09J-L 6
 MPHE-09--L 7
-XBA--09C-L 0
-XBA--09C-L 4
-MDNC-09H-- 1
-XBA--09J-L 2
-MMA--09H-- 3
 MPHE-09--L 3
+MSS--09--- 0
+MDNC-09H-- 1
+MEN--09--- 2
+MMA--09H-- 3
 -------------------------
 1611
 
+MSPLG10--L 2
+MWPM-10--- 4
+MSP--10--- 7
 MFOOD10--- 3
 MPHED10--- 0
-MSPLG10--L 2
-MSPLG10--L 6
-MSP--10--- 7
 MSC--10--- 5
-MWPM-10--- 4
+MSPLG10--L 6
 -------------------------
 1612
 
 MPREC12H-- 5
-MLFSC11--- 0
-MIMCB12--L 3
-YED--2DX-L 2
-MIMCB12--L 7
+YCPA-2AXE- 7
+ACAL-12--- 6
 MCH--12--- 4
-YED--2DX-L 6
+MENST12C-- 3
+MLFSC11--- 0
+ASTA-12--- 1
 -------------------------
 1613
 
-MEFWR10--- 6
-YCPA-0AX-L 0
-MFOOD10--- 3
-MPHED10G-- 1
-YCPA-0AX-L 4
 MSP--10--- 7
+MPHED10G-- 1
+MFOOD10--- 3
 MSC--10--- 5
+MEFWR10--- 6
 -------------------------
 1614
 
-MDNCM10--L 2
-MDNTP10--- 5
 MFMP-10H-- 7
-MFOOD10--- 3
-MDNC-10--L 0
 MPHED10G-- 1
-MDNC-10--L 4
-MDNCM10--L 6
+MFOOD10--- 3
+MDNTP10--- 5
 -------------------------
 1615
 
-MDNCM11--L 0
-MPH--11--- 1
-MDNC-11--L 6
-MDNCM11--L 4
+MCMPS11--- 6
 MDNTP11--- 3
-MDNC-11--L 2
+MDNCM11--L 4
+MDNCM11--L 0
 MPREC11H-- 7
+MPH--11--- 1
 MBIT-11 5
 -------------------------
 1616
 
-MDNCM10--L 2
-MDNC-10--L 0
 MPHED10G-- 1
-MDNC-10--L 4
-MDCF-10--- 3
-YLRA-0AX-L 3
-MDNCM10--L 6
 MBIT-11 5
-YLRA-0AX-L 7
+MTEXP10D-- 6
+MEFWR10--- 7
+MDCF-10--- 3
 -------------------------
 1617
 
-MCTWR11--- 6
-YCPA-1AXE- 1
-MLST-12--- 2
 MODED11--- 5
-MEVSC11--- 7
-YPSYC1AX-- 0
+MLST-12--- 2
 MWPM-11--- 4
+YCPA-1AXE- 1
+YPSYC1AX-- 0
 MCLE-10--- 3
+MEVSC11--- 7
+MCTWR11--- 6
 -------------------------
 1618
 
 MADEM10--- 2
-MPHED10B-- 7
 MSC--10--- 0
-MFMP-10--- 3
+MPHED10B-- 7
 MBIT-11 5
+MFMP-10--- 3
 MFOOD10--- 6
 -------------------------
 1619
 
-MCMPS10--- 2
+MSP--10--- 7
 MPHED10G-- 1
 MSC--10--- 4
-MFMP-10--- 3
-MSP--10--- 7
 YED--0AX-- 0
+MFMP-10--- 3
 MFOOD10--- 6
+MCMPS10--- 2
 -------------------------
 1620
 
-MGMT-12L-- 1
-MMACS12--- 5
 MPH--12--- 3
-MLTST11C-- 0
-MCLE-10--- 4
-MFR--11--- 6
-MPREC11H-- 7
 MINST12C-- 2
+MCLE-10--- 4
+MLTST11C-- 0
+MPREC11H-- 7
+MGMT-12L-- 1
+MFR--11--- 6
+MMACS12--- 5
 -------------------------
 1621
 
+YMIS-1DD-- 2
+MDNCM11--L 4
 MDNCM11--L 0
 MCLE-10--- 5
-MCH--11--- 1
-YCPA-1AX-L 7
-MDNCM11--L 4
-YCPA-1AX-L 3
-YMIS-1DD-- 2
 MTDRF11--- 6
+MPGEO12--- 7
+MCH--11--- 1
 -------------------------
 1622
 
-MTROB11--L 5
-ACSC-2A--- 6
-MLTST11C-- 0
-MCLE-10--- 3
-MPREC11H-- 7
-MTROB11--L 1
 MINST12C-- 2
+ACSC-2A--- 6
 MCMPR12W-- 4
+MLTST11C-- 0
+MPREC11H-- 7
+MCLE-10--- 3
 -------------------------
 1623
 
-MMAP-11--- 4
 MSC--10--- 5
-MPREC11--- 6
+MMAP-11--- 4
 MAC--11--- 0
+MPREC11--- 6
 -------------------------
 1624
 
-MTPOW10--- 1
 MVAPH10--- 2
 MSC--10--- 0
-YLRA-0AX-L 3
+MPHED10B-- 7
 MFR--11--- 6
-YLRA-0AX-L 7
+MTPOW10--- 1
 MFMP-10--- 4
 -------------------------
 1625
 
-YCPA-0AX-L 0
-YCPA-0AX-L 4
-MFMP-10--- 3
 MDRM-10--- 2
-MPHED10B-- 7
 MSC--10--- 5
+MFMP-10--- 3
+MEFWR10--- 7
 MFOOD10--- 6
 -------------------------
 1626
 
-MFOOD12--- 2
-MCH--11--- 6
 MEVSC12C-- 1
-MIMG-12--- 3
 MPGEO12--- 7
 MPREC11--- 0
+MIMG-12--- 3
 MVAST12--- 5
+MCH--11--- 6
+MFOOD12--- 2
 -------------------------
 1627
 
-MDRM-12--- 3
-MLST-12--- 2
-MENST12--- 5
 MEVSC12C-- 1
+MLST-12--- 2
+MDRM-12--- 3
+MATPH12--- 7
 MCH--12--- 4
 MACLV12--- 6
+MENST12--- 5
 -------------------------
 1628
 
-MFOOD12--- 2
-MENFP12--- 5
-MTAUT12--- 1
 YLAW-2CX-- 0
-MVAPH12--- 7
+MENFP12--- 5
 MACLV12--- 6
+MVAPH12--- 7
+MTAUT12--- 1
+MFOOD12--- 2
 -------------------------
 1629
 
-MMUJB10--L 0
-MPHED10--L 5
-MEFWR10--- 7
+MVAPH10--- 2
 MPHED10--L 1
-MMUJB10--L 4
-MFR--12--- 6
 MTDRF10--- 3
+MFR--12--- 6
+MEFWR10--- 7
+MPHED10--L 5
 -------------------------
 1630
 
+MFOOD10--- 6
 MCMPS10--- 2
 YPR--0BX-- 5
-MSS--10--- 3
-MFOOD10--- 6
 -------------------------
 1631
 
 MMAP-11--- 4
-MCTWR11--- 6
-MFOOD11--- 2
 MPREC11--- 0
+MCTWR11--- 6
 -------------------------
 1632
 
-MFOOD12--- 2
-MENFP12--- 6
 YPA--2CX-- 1
 MATPH12D-- 0
+MENFP12--- 6
 MVAST12--- 5
+MFOOD12--- 2
 -------------------------
 1633
 
-MENFP12--- 5
-MCMCL12--- 2
-MIMG-12--- 3
 YPA--2CX-- 1
+MENFP12--- 5
+MIMG-12--- 3
+MCMCL12--- 2
 -------------------------
 1634
 
-MCTWR11--- 6
 MACLV11--- 2
-MCH--11--- 1
-MLST-12--- 3
-MSP--11--- 5
 MCLE-10--- 4
+MLST-12--- 3
 MPREC11--- 0
+MCH--11--- 1
+MSP--11--- 5
+MCTWR11--- 6
 -------------------------
 1635
 
-MGRPR12--L 1
+MLTST12--- 3
 ACAL-12--- 6
-MGRPR12--L 5
-YED--2FX-L 0
 MATPH12--- 7
 MATPH12D-- 0
-MLTST12--- 3
-YED--2FX-L 4
+MSP--12--- 5
+ASTA-12--- 1
 -------------------------
 1636
 
 XBA--09J-L 6
 MPHE-09--L 7
-XBA--09C-L 0
-XBA--09C-L 4
-XBA--09J-L 2
+MADIT09--- 0
 MPHE-09--L 3
+MEN--09--- 2
 -------------------------
 1637
 
 MSPLG10--L 2
 MPHED10G-- 1
-MSPLG10--L 6
-MSS--10--- 7
-MVAST10--- 0
 MSC--10--- 5
-MFMP-10--- 4
+MSS--10--- 7
 MTDRF10--- 3
+MVAST10--- 0
+MSPLG10--L 6
+MFMP-10--- 4
 -------------------------
 1638
 
-MCMPR11W-- 4
+MTEAR10--L 5
 MSC--10C-- 0
-YLRA-0AX-L 3
-YED--0BX-L 1
-YLRA-0AX-L 7
 MFR--12--- 6
-YED--0BX-L 5
+MCMPR11W-- 4
+MTEAR10--L 1
 -------------------------
 1639
 
-MCTWR11--- 7
 MODED11--- 5
+MTDRF11--- 6
 MLFSC11--- 0
 MFOM-11--- 4
 MCLE-10--- 3
-MTDRF11--- 6
+MCTWR11--- 7
 -------------------------
 1640
 
 MPHE-09--L 7
-XBA--09C-L 0
-XBA--09C-L 4
-MMA--09H-- 3
 MPHE-09--L 3
+MSS--09--- 0
 MADIT09--- 2
+MMA--09H-- 3
 -------------------------
 1641
 
-MCH--12--- 6
+MDCF-12--- 5
 MCALC12--- 7
 MIMG-12--- 3
-MDCF-12--- 5
-YED--2FX-L 0
-YED--2FX-L 4
+MCH--12--- 6
 -------------------------
 1642
 
+MCMPS11--- 6
+MDNCM11--L 4
 MDNCM11--L 0
 MPH--11--- 1
-MDNC-11--L 6
-YCPA-1AX-L 7
-MDNCM11--L 4
-YCPA-1AX-L 3
-MDNTP11--- 3
 MSP--11--- 5
-MDNC-11--L 2
 -------------------------
 1643
 
+MSC--09--- 3
 MPHE-09B-- 4
 XLDCB09M-- 1
 MADER09--- 2
-MEN--09--- 7
 MADIT09--- 0
-MSC--09--- 3
+MEN--09--- 7
 -------------------------
 1644
 
-MCTWR11--- 6
-MLFSC11--- 4
-MCLE-10--- 5
-YPSYC1AX-- 0
-MACLV11G-- 1
-MCH--12--- 7
 MEPSS11--- 3
+MCLE-10--- 5
+MVAST11--- 2
+MLFSC11--- 4
+MACLV11G-- 1
+YPSYC1AX-- 0
+MCH--12--- 7
+MCTWR11--- 6
 -------------------------
 1645
 
-MCH--11--- 1
-MCMCL12--- 2
-MSP--11--- 5
-MFOM-11--- 4
-MDMD-12D-- 6
 MCMPS11--- 0
+MDMD-12D-- 6
+MFOM-11--- 4
+MCH--11--- 1
 MCLE-10--- 3
+MSP--11--- 5
+MCMCL12--- 2
 -------------------------
 1646
 
 MPHE-09B-- 4
-MADW-09--- 1
 MADER09--- 2
+MADW-09--- 1
 MSS--09--- 0
-MMA--09H-- 3
 MEN--09--- 7
+MMA--09H-- 3
 -------------------------
 1647
 
-MEFWR10--- 6
 MPHED10G-- 1
-MSS--10--- 3
 MSC--10--- 4
-MFR--10--- 7
-MSP--10--- 0
+MVAPH10--- 2
+MEFWR10--- 6
 MBIT-11 5
+MSP--10--- 0
+MFR--10--- 7
 -------------------------
 1648
 
-MEN--09--- 4
-MADD-09--- 0
-MSS--09--- 7
-MMA--09H-- 3
-MFR--11--- 6
 MPHE-09--- 2
+MEN--09--- 4
+MSS--09--- 7
+MADD-09--- 0
+MFR--11--- 6
+MMA--09H-- 3
 -------------------------
 1649
 
-MENT-12--- 4
-YCPA-2AX-L 5
 MINST12--- 6
-YCPA-2AX-L 1
 MACC-12--- 7
+MENST12--- 5
+MENT-12--- 4
 MVAPH11--- 1
 -------------------------
 1650
@@ -6469,1352 +6095,1250 @@ MVAPH11--- 1
 MADEM10--- 2
 MMACS11--- 5
 MSC--10C-- 0
-MFMP-10C-- 1
-YLRA-0AX-L 3
 MCMPS10C-- 4
-YLRA-0AX-L 7
+MFMP-10C-- 1
 MFOOD10--- 6
 -------------------------
 1651
 
-MSS--09C-- 0
-MMA--09C-- 7
-XLDCB09M-- 1
-MEN--09C-- 4
 MPHE-09--- 2
+MSS--09C-- 0
+XLDCB09M-- 1
+MMA--09C-- 7
+MEN--09C-- 4
 -------------------------
 1652
 
-MMUOR10S-L 3
-YCPA-0AX-L 0
 MTEAR10--L 5
-MMUOR10S-L 7
-YCPA-0AX-L 4
 MTEAR10--L 1
+MCMPS10C-- 4
 MFOOD10--- 6
 -------------------------
 1653
 
 MIDS-0C--- 0
-YCPA-0AX-L 0
-MMUCC10--L 5
-YCPA-0AX-L 4
-MMUCC10--L 1
 MTDRF10--- 3
+MSC--10C-- 1
 -------------------------
 1654
 
 MPREC12H-- 5
-MMUOR12S-L 2
-MIMJB12--L 0
-MIMCB12--L 3
-MIMCB12--L 7
-MIMJB12--L 4
-MMUOR12S-L 6
+MTDRF12--- 2
+MENST12C-- 3
 -------------------------
 1655
 
-MDNCM10--L 2
-MDNC-10--L 0
-MEFWR10--- 7
-MDNC-10--L 4
-MWWK-10--- 3
+MDMD-12D-- 6
+MVAPH10--- 2
 MSC--10--- 5
-MDNCM10--L 6
+MEFWR10--- 7
+MWWK-10--- 3
 -------------------------
 1656
 
-MACLV11--- 2
-MCH--11--- 1
-MEVSC11--- 7
-MFOOD11--- 5
-MFOM-11--- 4
 MCMPS11--- 0
 MEPSS11--- 3
+MFOOD11--- 5
+MACLV11--- 2
+MFOM-11--- 4
+MCH--11--- 1
+MEVSC11--- 7
 -------------------------
 1657
 
 MPHED10--- 0
+MSC--10--- 5
+MTDRF10--- 3
 MTEXP10D-- 6
 MEFWR10--- 7
 MPREC11--- 4
-MSC--10--- 5
-MTDRF10--- 3
 -------------------------
 1658
 
-MSJ--12--- 3
-MLST-12--- 2
-MENFP12--- 6
-MEVSC11--- 7
-MENT-12--- 4
 YLAW-2CX-- 0
 MFOOD12--- 1
+MLST-12--- 2
+MSJ--12--- 3
+MENT-12--- 4
+MENFP12--- 6
+MEVSC11--- 7
 MVAST12--- 5
 -------------------------
 1659
 
-YCPA-2AXE- 7
-MLST-12--- 2
-MPREC12H-- 5
 MPH--12--- 3
-ASTA-12--- 1
+MPREC12H-- 5
+YCPA-2AXE- 7
 ACAL-12--- 6
+MLST-12--- 2
 MCH--12--- 4
+ASTA-12--- 1
 -------------------------
 1660
 
-MCMPS10--- 2
 MFMP-10H-- 7
-MTDRF10--- 0
-MTPOW10--- 1
-MSS--10--- 6
-MADEM10--- 3
 MSC--10--- 4
+MADEM10--- 3
+MTDRF10--- 0
+MCMPS10--- 2
+MTPOW10--- 1
 -------------------------
 1661
 
-MSP--11--- 5
 MCMPS11--- 0
 MPREC11--- 4
+MSP--11--- 5
 MFR--11--- 6
 -------------------------
 1662
 
-MCMPS10--- 2
-MSS--10--- 6
-MPHED10B-- 7
-MVAST10--- 0
 MSC--10--- 5
-MFMP-10--- 4
+MSS--10--- 7
 MTDRF10--- 3
+MVAST10--- 0
+MCMPS10--- 2
+MFMP-10--- 4
 -------------------------
 1663
 
-MLST-12--- 2
-YCPA-2AX-L 5
-YED--2FX-L 0
-YCPA-2AX-L 1
-MFR--12--- 6
-YED--2FX-L 4
 MLTST12--- 3
+YLAW-2CX-- 0
+AELC-12--- 5
+MLST-12--- 2
+MFR--12--- 6
+MCMCL12--- 4
 -------------------------
 1664
 
-XLDCB09S-L 5
-XBA--09G-- 0
-XLDCB09S-L 1
 MPHE-09B-- 4
 MSS--09--- 7
-MMA--09H-- 3
+XBA--09G-- 0
 MEN--09--- 2
+MMA--09H-- 3
 -------------------------
 1665
 
 MADEM10--- 2
-MMUJB10--L 0
-MPHED10--L 5
+YCPA-0AXE- 0
 MSS--10C-- 3
 MPHED10--L 1
-MMUJB10--L 4
+MPHED10--L 5
 -------------------------
 1666
 
-MDRM-12--- 3
-MENFP12--- 6
-MWWK-12--- 5
 YLAW-2CX-- 0
 MFOOD12--- 1
+MWWK-12--- 5
+MDRM-12--- 3
+MENFP12--- 6
 -------------------------
 1667
 
 MDNCM12--L 1
 YPSYC1AX-- 6
-MFOOD12--- 2
 MLST-12--- 3
-MDNC-12--L 0
-MDNCM12--L 5
-MDNC-12--L 4
+MENFP12--- 5
+XBA--09G-- 0
+MFOOD12--- 2
 -------------------------
 1668
 
-MINST12--- 5
-MFOOD12--- 2
 MEVSC12C-- 1
+MINST12--- 5
 MODED12--- 4
 MACLV12--- 6
+MFOOD12--- 2
 -------------------------
 1669
 
-YLRA-1AX-L 6
-MPH--11--- 1
-MLST-12--- 3
-MMACS11--- 4
+MINST12C-- 2
 MLTST11C-- 0
-YLRA-1AX-L 2
+MLST-12--- 3
+MPH--11--- 1
+MTDRF11--- 6
+MMACS11--- 4
 MCH--11--- 5
 -------------------------
 1670
 
-MWBDV10IT- 2
-MPHED10--- 0
-MSS--10--- 6
-MADEM10--- 3
 MSC--10--- 4
+MADEM10--- 3
+MPHED10--- 0
+MTEAR10--- 1
+MWBDV10IT- 2
 MFR--10--- 7
 -------------------------
 1671
 
-MCMPS10--- 2
-MPHED10G-- 1
-MSS--10--- 7
-MVAST10--- 0
-MSC--10--- 5
-MSC--09--- 3
 MWPM-10--- 4
+MPHED10G-- 1
+MSC--09--- 3
+MSC--10--- 5
+MSS--10--- 7
 MFOOD10--- 6
+MVAST10--- 0
+MCMPS10--- 2
 -------------------------
 1672
 
 MMACS11--- 5
-MEFWR10--- 6
 MFMP-10H-- 7
+MEFWR10--- 6
+MTDRF10--- 3
 MCMPR11W-- 4
-MSS--10--- 3
+MTEAR10--- 1
 MSP--10--- 0
 -------------------------
 1673
 
-MSJ--12--- 3
-MWH--12--- 5
-MLST-12--- 2
-MLFSC11--- 0
-MFOM-11--- 4
+YLAW-2CX-- 5
 MFOOD12--- 1
+MLST-12--- 2
 MACLV12--- 6
+MLFSC11--- 0
+MSJ--12--- 3
+MFOM-11--- 4
 -------------------------
 1674
 
-MWH--12--- 5
-MFOOD12--- 2
 MEVSC12C-- 1
-YLRA-2AX-L 7
-YLRA-2AX-L 3
 MTAUT12--- 6
+MENFP12--- 5
+MPGEO12--- 7
+MFOOD12--- 2
 -------------------------
 1675
 
-XLDCB09S-L 5
-XLDCB09S-L 1
-MAE--09--- 3
 MEN--09--- 4
-MADD-09--- 0
 MSS--09--- 7
+MADD-09--- 0
+MAE--09--- 3
 MADIT09--- 2
 -------------------------
 1676
 
 MPHE-09--L 7
-XBA--09C-L 0
-MIMG-12--- 3
-XBA--09C-L 4
 MPHE-09--L 3
+MSS--09--- 0
 MADIT09--- 2
 -------------------------
 1677
 
-MEFWR10--- 6
 MFMP-10H-- 7
+MTEAR10--L 5
+MEFWR10--- 6
+MTDRF10--- 3
 MCMPR11W-- 4
-MSS--10--- 3
-YED--0BX-L 1
+MTEAR10--L 1
 MSP--10--- 0
-YED--0BX-L 5
 -------------------------
 1678
 
-MSP--09--- 3
 MPHE-09B-- 4
-XLDCB09M-- 1
 MMA--09--- 2
+XLDCB09M-- 1
+MSP--09--- 3
 MSS--09--- 0
 MEN--09--- 7
 -------------------------
 1679
 
-MSS--09C-- 0
-MAE--09--- 3
-MMA--09C-- 7
-MPHE-09B-- 6
-XLEAD09--- 4
 MSC--09C-- 2
+MSS--09C-- 0
+XLEAD09--- 4
+MPHE-09B-- 6
+MMA--09C-- 7
+MAE--09--- 3
 -------------------------
 1680
 
 MLST-12--- 2
-MWWK-12--- 5
 MTEAD12--- 7
-MCMCL12--- 4
+MWWK-12--- 5
 MACLV12--- 6
+MCMCL12--- 4
 -------------------------
 1681
 
+MCMPS11--- 6
+MFOOD11--- 5
 MACLV11--- 2
 MLST-12--- 3
-MFOOD11--- 5
-MLFSC11--- 0
 MWPM-11--- 4
-MCMPS11--- 6
+MLFSC11--- 0
 -------------------------
 1682
 
 MMACS11--- 5
+MSP--10--- 7
 YCPA-0AXE- 0
 MSS--10C-- 3
-MCMPS10C-- 4
-MSP--10--- 7
 MSC--10C-- 1
+MCMPS10C-- 4
 MFOOD10--- 6
 -------------------------
 1683
 
-XBA--09G-- 0
-MMUCC10--L 5
-MSC--10--- 4
-MFMP-10--- 3
 MDRM-10--- 2
-MMUCC10--L 1
+MSC--10--- 4
+MPHED10G-- 1
 MCMPS10--- 7
+MFMP-10--- 3
+XBA--09G-- 0
 MFOOD10--- 6
 -------------------------
 1684
 
+MCH--11--- 0
+MCH--12--- 4
 MENFP12--Y 3
 MSPLG11--- 5
-MPH--12--- 7
-MTAUT12--- 1
-MCH--12--- 4
 MLST-12--- 6
-MCH--11--- 0
+MTAUT12--- 1
+MPH--12--- 7
 -------------------------
 1685
 
-MSS--10--- 3
 MSC--10--- 0
 -------------------------
 1686
 
-MMUOR10S-L 3
 MIDS-0C--- 0
-MTEXP10D-- 6
-MMUCC10--L 5
-MMUOR10S-L 7
 MCMPS10C-- 4
-MMUCC10--L 1
+MSC--10C-- 1
+MTEXP10D-- 6
 -------------------------
 1687
 
+MCMPS11--- 0
+MINST12--- 6
 MPH--11--- 1
 MCMPR11W-- 4
-MMACS12--- 5
-MCMPS11--- 0
 MCLE-10--- 3
-MINST12--- 6
+MMACS12--- 5
 -------------------------
 1688
 
-YLRA-2AX-L 7
-YLRA-2AX-L 3
 MTDRF12--- 2
 MCH--12--- 4
+MVAPH11--- 1
 MVAST12--- 5
 -------------------------
 1689
 
 MEN--09--- 4
-MSS--09--- 7
 MADFS09--- 0
-MPHE-09G-- 3
+MSS--09--- 7
 MADIT09--- 2
+MPHE-09G-- 3
 -------------------------
 1690
 
-MMUOR10S-L 3
 MEFWR10--- 6
-YCPA-0AX-L 0
-MPHED10--L 5
-MMUOR10S-L 7
-YCPA-0AX-L 4
 MPHED10--L 1
+MPHED10--L 5
+MFMP-10--- 7
 -------------------------
 1691
 
+MPH--12--- 3
 MINST12--- 5
+MCH--12--- 4
 MPH--11--- 1
 MCALC12--- 7
-MPH--12--- 3
-MCH--12--- 4
 MLST-12--- 6
 -------------------------
 1692
 
+MSS--09C-- 0
+MADER09--- 2
 MFR--09--- 3
 MMA--09C-- 7
-MADER09--- 2
-XBA--09C-L 0
-XBA--09C-L 4
+MEN--09C-- 4
 -------------------------
 1693
 
-MMAP-11--- 4
-MINST12--- 5
+MCMPS11--- 6
 YMIS-1DD-- 2
 MEVSC12C-- 1
-MCMPS11--- 6
-MCLE-10--- 3
+MINST12--- 5
+MMAP-11--- 4
 MAC--11--- 0
+MCLE-10--- 3
 -------------------------
 1694
 
 MCALC12--- 5
-YLRA-2AX-L 7
-YLRA-2AX-L 3
 MCH--12--- 4
 MATPH12--- 6
 -------------------------
 1695
 
-APHM-12--- 3
-MENT-12--- 4
-ACAL-12--- 7
-ASTA-12--- 1
 MTAUT12--- 6
+ACAL-12--- 7
+MENT-12--- 4
+APHM-12--- 3
 MVAST12--- 5
+ASTA-12--- 1
 -------------------------
 1696
 
-MTROB12--L 0
-AELC-12--- 5
-MTROB12--L 4
-MIMCB12--L 3
-MMACS12--- 6
-MIMCB12--L 7
 MLTST12--- 3
+AELC-12--- 5
+MTAUT12--- 1
+MMACS12--- 6
 -------------------------
 1697
 
-MCH--12--- 6
-AELC-12--- 5
-MIMJB12--L 0
-MIMCB12--L 3
-MIMCB12--L 7
-MIMJB12--L 4
 MLTST12--- 3
+AELC-12--- 5
+MCMCL12--- 4
+MATPH12D-- 0
+MCH--12--- 6
 -------------------------
 1698
 
-MPHED10--- 0
-MEFWR10--- 7
+MDRM-10--- 2
 MSC--10--- 4
+MPHED10--- 0
 MFMP-10--- 3
 YPA--0CX-- 1
-MDRM-10--- 2
+MEFWR10--- 7
 MFOOD10--- 6
 -------------------------
 1699
 
-MDNTP10--- 5
-MEFWR10--- 6
-MDNC-10--L 0
-MPHED10G-- 1
-MDNC-10--L 4
-MDCF-10--- 3
 MSP--10--- 7
+MPHED10G-- 1
+MEFWR10--- 6
+MDNTP10--- 5
+MDCF-10--- 3
 -------------------------
 1700
 
 MSPLG10--L 2
+MMEDD11--- 4
 MACLV11G-- 1
 MSPLG10--L 6
 -------------------------
 1701
 
-MCMPS10--- 2
-MPHED10--L 5
-YED--0AX-L 3
-YED--0AX-L 7
-MPHED10--L 1
-MSP--10--- 0
-MFMP-10--- 4
 MSC--10--- 6
+MADEM10--- 3
+MPHED10--L 1
+MPHED10--L 5
+MSP--10--- 0
+MCMPS10--- 2
+MFMP-10--- 4
 -------------------------
 1702
 
-YPSYC1AX-- 0
-MFOM-11--- 4
-MIT--11--- 1
-MFOOD11--- 2
-MEPSS11--- 3
-MCH--11--- 5
 MLFSC11--- 6
+MEPSS11--- 3
+MFOM-11--- 4
+YPSYC1AX-- 0
+MIT--11--- 1
+MCH--11--- 5
 -------------------------
 1703
 
-MWH--12--- 5
-MLST-12--- 3
-MENFP12--- 6
-YPSYC1AX-- 0
 MEVSC12C-- 1
+YLAW-2CX-- 5
+MLST-12--- 3
 MCMCL12--- 4
+YPSYC1AX-- 0
+MENFP12--- 6
 -------------------------
 1704
 
-MENFP12--- 5
 MEVSC12C-- 1
-MENT-12--- 4
-MDMD-12D-- 6
 MEPSS11--- 3
 YED--2CX-- 7
+MDMD-12D-- 6
+MENFP12--- 5
+MENT-12--- 4
 -------------------------
 1705
 
-MAE--09--- 3
-MEN--09--- 4
 XLDCB09LSL 6
+MEN--09--- 4
 MMA--09--- 2
 MSS--09--- 7
+XLDCB09M-- 1
 MADIT09--- 0
+MAE--09--- 3
 -------------------------
 1706
 
+MFOOD12--- 1
+MODED12--- 4
 MMEDD12--- 7
 MSPLG11--- 5
+MPREC11--- 0
 MIMG-12--- 3
-MODED12--- 4
-MFOOD12--- 1
 -------------------------
 1707
 
-MSS--10--- 3
 MSC--10--- 4
 -------------------------
 1708
 
-MPHE-09G-- 0
+MSC--09--- 3
 MADER09--- 2
+XLEAD09--- 4
+MPHE-09G-- 0
 MEN--09--- 7
 MSP--09--- 1
-XLEAD09--- 4
-MSC--09--- 3
 -------------------------
 1709
 
+XLDCB09M-- 1
+MADIT09--- 0
 MFR--09--- 3
 MMA--09C-- 7
-XBA--09C-L 0
 MEN--09C-- 2
-XBA--09C-L 4
 -------------------------
 1710
 
 MSPLG10--L 2
-YPR--0BX-- 5
 MSC--10--- 4
-MSPLG10--L 6
 MFMP-10--- 3
-MPHED10B-- 7
 MVAST10--- 0
+MSPLG10--L 6
+YPR--0BX-- 5
 -------------------------
 1711
 
-MWH--12--- 5
-YCPA-1AX-L 7
-MMACS11--- 4
-YCPA-1AX-L 3
-YED--1EX-L 2
 MCH--11--- 0
-YED--1EX-L 6
+MMACS11--- 4
+MPREC11H-- 5
+MATPH12--- 6
+MCTWR11--- 7
 -------------------------
 1712
 
-APHM-12--- 3
-MENFP12--- 5
-ASTA-12--- 1
-YED--2DX-L 2
-MCH--12--- 7
-MCMCL12--- 4
 MCH--11--- 0
-YED--2DX-L 6
+MENFP12--- 5
+MCMCL12--- 4
+MCH--12--- 7
+APHM-12--- 3
+ASTA-12--- 1
 -------------------------
 1713
 
-YPSYC1AX-- 6
 YCPA-2AXE- 7
-MPH--11--- 2
+YPSYC1AX-- 6
 MDCF-12--- 5
-YED--2FX-L 0
-YED--2FX-L 4
+MLST-12--- 3
+MPH--11--- 2
+MLFSC11--- 4
 -------------------------
 1714
 
-MINST12--- 5
-MLFSC11--- 4
-MCH--11--- 1
 MCMPS11--- 0
-MCLE-10--- 3
+MINST12--- 5
+MPH--11--- 6
 MPREC11H-- 7
 MVAST11--- 2
+MLFSC11--- 4
+MCH--11--- 1
+MCLE-10--- 3
 -------------------------
 1715
 
-MCH--11--- 1
-MPH--11--- 2
-MSP--11--- 5
 MCMPS11--- 0
-MPREC11--- 4
 MEPSS11--- 3
+MPH--11--- 2
+MCH--11--- 1
+MPREC11--- 4
+MSP--11--- 5
 MLST-12--- 6
 -------------------------
 1716
 
 MCALC12--- 5
 MPH--11--- 2
-YLRA-2AX-L 7
 MENT-12--- 4
-YLRA-2AX-L 3
+MCH--12--- 7
 MATPH12--- 6
 -------------------------
 1717
 
-MPHE-09Y-- 2
-MSP--09--- 3
 MEN--09--- 4
-MADW-09--- 1
 MPHE-09G-- 0
+MADW-09--- 1
+MSP--09--- 3
+MPHE-09Y-- 2
 -------------------------
 1718
 
-MDR--09--- 5
-MSP--09--- 3
 MEN--09--- 4
-MADW-09--- 1
 MMA--09--- 2
 MPHE-09G-- 0
+MADW-09--- 1
+MSP--09--- 3
+MDR--09--- 5
 -------------------------
 1719
 
-MLFSC11--- 4
-MCLE-10--- 5
-MCH--11--- 1
-MLST-12--- 3
-MPH--11--- 2
 MCMPS11--- 0
 MACC-12--- 7
+MLST-12--- 3
+MCLE-10--- 5
+MPH--11--- 2
+MLFSC11--- 4
+MCH--11--- 1
 MPREC11--- 6
 -------------------------
 1720
 
-MCMPR11W-- 4
-MPH--11--- 5
-MGMT-12L-- 1
-MLTST11C-- 0
-MCLE-10--- 3
 MINST12C-- 2
+MPH--11--- 5
+MLTST11C-- 0
+MGMT-12L-- 1
 MTDRF11--- 6
+MCMPR11W-- 4
+MCLE-10--- 3
 -------------------------
 1721
 
-MTROB12--L 0
 MPREC12H-- 5
-ACSC-2A--- 6
-MTROB12--L 4
 MEVSC12C-- 1
-ACAL-12--- 7
 MTDRF12--- 2
+ACSC-2A--- 6
+ACAL-12--- 7
 MENST12C-- 3
 -------------------------
 1722
 
-MCH--11--- 1
-YCPA-1AX-L 7
-YCPA-1AX-L 3
-MPREC11H-- 5
 YLAW-2CX-- 0
 MCLE-10--- 4
-MFOOD11--- 2
+MCH--11--- 1
+MPREC11H-- 5
 MLST-12--- 6
+MPH--11--- 7
 -------------------------
 1723
 
+MADGE09D-- 7
 MPHE-09B-- 4
 MADER09--- 2
 MSS--09--- 0
 MMA--09H-- 3
-MADGE09D-- 7
 -------------------------
 1724
 
-MMACS11--- 5
 MIDS-0C--- 0
-MCMPR11W-- 4
+MMACS11--- 5
 MSS--10C-- 3
-MSC--10C-- 1
 MFR--12--- 6
+MCMPR11W-- 4
+MSC--10C-- 1
 -------------------------
 1725
 
-MCMPS10--- 2
+MCMPS11--- 0
 MINST12--- 5
 MLFSC11--- 4
 MACLV11G-- 1
 MPGEO12--- 7
-MCMPS11--- 0
 MCLE-10--- 3
+MCMPS10--- 2
 MPREC11--- 6
 -------------------------
 1726
 
-MMACS12--- 5
-ASTA-12--- 1
-MDNCN12--- 3
 MINST12--- 6
 MACC-12--- 7
+MDNCN12--- 3
+ASTA-12--- 1
+MMACS12--- 5
 -------------------------
 1727
 
-MMACS11--- 5
 MIDS-0C--- 0
-YCPA-0AX-L 0
+MMACS11--- 5
 MSS--10C-- 3
-YCPA-0AX-L 4
-MPHED10B-- 7
-MSC--10C-- 1
 MFR--12--- 6
+MSC--10C-- 1
+MCMPS10C-- 4
 -------------------------
 1728
 
 MSC--09--- 4
-MSP--09--- 3
-MADD-09--- 0
-XLDCB09M-- 1
 MMA--09--- 2
-MEN--09--- 7
+XLDCB09M-- 1
+MSP--09--- 3
 MPHE-09B-- 6
+MADD-09--- 0
+MEN--09--- 7
 -------------------------
 1729
 
-MEFWR10--- 7
 MSC--10--- 4
-MFMP-10--- 3
 MDMD-12D-- 6
-MSP--09--- 1
+MFMP-10--- 3
+MEFWR10--- 7
 MSP--10--- 0
+MSP--09--- 1
 -------------------------
 1730
 
-MACLV11--- 2
+MCMPS11--- 0
 MPH--11--- 5
 MTAUT11--- 3
-MCMPS11--- 0
+MACLV11--- 2
 MPREC11--- 4
 MLST-12--- 6
 -------------------------
 1731
 
 MSC--09--- 4
-MSP--09--- 3
-XLDCB09M-- 1
 MMA--09--- 2
-MEN--09--- 7
-MPHE-09B-- 6
+XLDCB09M-- 1
 MADIT09--- 0
+MSP--09--- 3
+MPHE-09B-- 6
+MEN--09--- 7
 -------------------------
 1732
 
-MFR--09--- 3
-MSS--09C-- 0
-MMA--09C-- 7
-MPHE-09B-- 6
-MEN--09C-- 4
 MSC--09C-- 2
+MSS--09C-- 0
+MFR--09--- 3
+MPHE-09B-- 6
+MMA--09C-- 7
+MEN--09C-- 4
 -------------------------
 1733
 
-MCMPS10--- 2
-MSS--10--- 7
+MSC--10--- 5
 MFMP-10--- 3
 YPA--0CX-- 1
-MSP--10--- 0
-MSC--10--- 5
 MFOOD10--- 6
+MSP--10--- 0
+MCMPS10--- 2
 -------------------------
 1734
 
-MCTWR11--- 6
-MPH--11--- 5
-YED--1DX-- 0
 YMIS-1DD-- 2
-MPREC11--- 4
 MEPSS11--- 3
+MPH--11--- 5
 MAC--11--- 1
+YED--1DX-- 0
+MPREC11--- 4
+MCTWR11--- 6
 -------------------------
 1735
 
-MTDRF10--- 0
-MFMP-10H-- 7
-MTEXP10D-- 6
 MPHED10G-- 1
-MDCF-10--- 3
 MSC--10--- 5
+MTDRF10--- 0
+MTEXP10D-- 6
+MFMP-10H-- 7
+MDCF-10--- 3
 -------------------------
 1736
 
-MWH--12--- 5
-MENFP12--Y 3
-MENT-12--- 4
 YLAW-2CX-- 0
+MENT-12--- 4
+MENFP12--Y 3
 YESFL1CX-- 7
 -------------------------
 1737
 
-MDNC-09M-L 5
-MDNC-09M-L 1
-MAE--09--- 3
-XC---09--L 4
 MMA--09--- 2
+MAE--09--- 3
 MEN--09--- 7
-XC---09--L 0
+MSP--09--- 1
 -------------------------
 1738
 
-MPHED10--L 5
-MTEAR10--- 1
-YED--0AX-L 3
-YED--0AX-L 7
 MMA--09--- 2
 MPHED10--L 1
+MEFWR10--- 7
 MFOOD10--- 6
+MTEAR10--- 1
+MPHED10--L 5
 -------------------------
 1739
 
-MCTWR11--- 6
+MEPSS11--- 3
+MATPH12--- 7
 MPH--11--- 2
 MPREC11--- 4
-MEPSS11--- 3
 MAC--11--- 0
 MCH--11--- 5
+MCTWR11--- 6
 -------------------------
 1740
 
-MCLE-10--- 0
-MINST12--- 5
-MWEX-2A--L 3
 MEVSC12C-- 1
-MWPM-11--- 4
+MINST12--- 5
 MWEX-2A--L 7
 MDMD-12D-- 6
+MCLE-10--- 0
+MWPM-11--- 4
 -------------------------
 1741
 
 XBA--09J-L 6
+MSS--09C-- 0
+MADER09--- 2
 MPHE-09--L 7
-XBA--09C-L 0
-XBA--09C-L 4
-XBA--09J-L 2
 MPHE-09--L 3
+MEN--09C-- 4
 -------------------------
 1742
 
-YCPA-1AXE- 1
-MMACS12--- 5
-YED--1EX-L 2
+MINST12C-- 2
 MLTST11C-- 0
-MCLE-10--- 3
 MPREC11H-- 7
-YED--1EX-L 6
+YCPA-1AXE- 1
+MCLE-10--- 3
+MFR--11--- 6
+MMACS12--- 5
 -------------------------
 1743
 
-XLDCB09S-L 5
 XBA--09J-L 6
-XLDCB09S-L 1
+MSS--09C-- 0
 MPHE-09--L 7
-XBA--09C-L 0
-XBA--09C-L 4
-XBA--09J-L 2
 MPHE-09--L 3
 -------------------------
 1744
 
-YCPA-2AXE- 7
-AELC-12--- 5
-YED--2DX-L 2
-YED--2FX-L 0
-YED--2FX-L 4
-YED--2DX-L 6
 MLTST12--- 3
+AELC-12--- 5
+YCPA-2AXE- 7
+ACAL-12--- 6
 -------------------------
 1745
 
-MEFWR10--- 7
-MPHED10G-- 1
-MMEDD10--- 6
-MFMP-10--- 3
 MDRM-10--- 2
-MSP--10--- 0
+MMEDD10--- 6
+MPHED10G-- 1
 MSC--10--- 5
+MFMP-10--- 3
+MEFWR10--- 7
+MSP--10--- 0
 -------------------------
 1746
 
 MADEM10--- 2
-MTEAR10--- 1
-MEFWR10--- 7
 MMEDD10--- 6
-MFMP-10--- 3
 MBIT-11 5
+MFMP-10--- 3
+MEFWR10--- 7
+MTEAR10--- 1
 -------------------------
 1747
 
-MPH--11--- 2
-YLRA-2AX-L 7
-MENT-12--- 4
-MSP--12--- 5
-YLRA-2AX-L 3
-MATPH12D-- 0
 MLFSC11--- 6
+MPH--11--- 2
+MENT-12--- 4
+MATPH12D-- 0
+MSP--12--- 5
+MCH--12--- 7
 -------------------------
 1748
 
-MCTWR11--- 7
-MIMCB11--L 2
-MIMCB11--L 6
 MCMCL12--- 4
+MCLE-10--L 6
 MPREC11--- 0
+MCTWR11--- 7
+MCLE-10--L 2
 MCH--11--- 5
 -------------------------
 1749
 
-MLFSC11--- 4
-YCPA-1AX-L 7
-MGMT-12L-- 1
-MPH--11--- 2
-YCPA-1AX-L 3
-MPREC11H-- 5
 MCMPS11--- 0
 MINST12--- 6
+MGMT-12L-- 1
+MPH--11--- 2
+MLFSC11--- 4
+MPREC11H-- 5
 -------------------------
 1750
 
 YCPA-2AXE- 7
-MENFP12--- 6
 MCH--12--- 4
+MENFP12--- 6
 MVAST12--- 5
 -------------------------
 1751
 
-APHM-12--- 3
-ACAL-12--- 7
-YED--2DX-L 2
-MCH--12--- 4
 MFOOD12--- 1
-YED--2DX-L 6
+ACAL-12--- 7
+MCH--12--- 4
+APHM-12--- 3
 -------------------------
 1752
 
-MCMPR11W-- 4
 MSC--10C-- 0
-YLRA-0AX-L 3
-YED--0BX-L 1
-YLRA-0AX-L 7
-YED--0BX-L 5
+MCMPR11W-- 4
 MFOOD10--- 6
 -------------------------
 1753
 
-MCALC12--- 5
-MPH--12--- 3
 YLAW-2CX-- 0
+MPH--12--- 3
+MCALC12--- 5
 MCH--12--- 4
 MATPH12--- 6
 -------------------------
 1754
 
-MCMPS10--- 2
+MSC--10--- 6
+MPREC11--- 0
 MFMP-10H-- 7
 MMACS11--- 4
+MCMPS10--- 2
 YPR--0BX-- 5
-MSS--10--- 3
-MPREC11--- 0
-MSC--10--- 6
 -------------------------
 1755
 
 MSC--09--- 4
-MAE--09--- 3
 MPHE-09G-- 0
 MEN--09E-- 2
+MAE--09--- 3
 -------------------------
 1756
 
-MCLE-10--- 5
-MPH--11--- 2
-MGRPR11--L 3
-MGRPR11--L 7
-MFOM-11--- 4
 YLAW-2CX-- 0
 MINST12--- 6
+MCLE-10--- 5
+MPH--11--- 2
+MFOM-11--- 4
 -------------------------
 1757
 
-MMACS11--- 5
 MIDS-0C--- 0
-MTPOW10--- 1
-YLRA-0AX-L 3
+MMACS11--- 5
 MCMPS10C-- 4
-YLRA-0AX-L 7
+MTPOW10--- 1
 -------------------------
 1758
 
-MCH--12--- 6
-MCALC12--- 5
-MGMT-12L-- 1
-MENT-12--- 4
 YLAW-2CX-- 0
 MACC-12--- 7
+MCALC12--- 5
+MGMT-12L-- 1
 MENST12C-- 3
+MENT-12--- 4
+MCH--12--- 6
 -------------------------
 1759
 
-YLRA-2AX-L 7
-YCPA-2AX-L 5
-YLRA-2AX-L 3
 YLAW-2CX-- 0
-YCPA-2AX-L 1
+YCPA-2AXE- 7
+MGMT-12L-- 1
+MSPLG11--- 5
 -------------------------
 1760
 
-MMUOR10S-L 3
-MEFWR10--- 6
-MMUJB10--L 0
-MTEAR10--- 1
-MMUOR10S-L 7
-MMUJB10--L 4
 MSC--10--- 5
+MEFWR10--- 6
+MTEAR10--- 1
+MFR--10--- 7
 -------------------------
 1761
 
-MLFSC11--- 4
-MCLE-10--- 5
-MPREC11--- 0
 MEPSS11--- 3
+MCLE-10--- 5
 MVAST11--- 2
+MLFSC11--- 4
 MVAPH11--- 1
+MPREC11--- 0
 -------------------------
 1762
 
-MSS--10--- 3
 MSC--10--- 5
 -------------------------
 1763
 
 XBA--09J-L 6
 MPHE-09--L 7
-XC---09--L 4
-XBA--09J-L 2
-XC---09--L 0
+MADIT09--- 0
 MPHE-09--L 3
 -------------------------
 1764
 
-MADEM10--- 3
-MMA--09C-- 7
-XC---09--L 4
-XC---09--L 0
 MPHE-09--- 2
+MADEM10--- 3
 MFR--12--- 6
+MMA--09C-- 7
 -------------------------
 1765
 
-YPSYC1AX-- 6
-MGRPR11--L 3
-MGRPR11--L 7
-MMUOR11S-L 1
-MLTST11C-- 0
-MMUOR11S-L 5
 MINST12C-- 2
+YPSYC1AX-- 6
+MATPH12--- 7
+MLTST11C-- 0
+MPREC11H-- 5
 -------------------------
 1766
 
-XLDCB09S-L 5
-XLDCB09S-L 1
 MPHE-09--L 7
-XBA--09C-L 0
-XBA--09C-L 4
 MPHE-09--L 3
+MSS--09--- 0
 MADIT09--- 2
 -------------------------
 1767
 
-MENFP12--Y 3
 YPSYC1AX-- 6
 MGMT-12L-- 1
 MPH--11--- 2
+MENFP12--Y 3
 MPREC12H-- 7
+XBA--09G-- 0
 MSPLG11--- 5
 -------------------------
 1768
 
-MVAPH10--- 2
-MSS--10--- 6
 MPHED10G-- 1
-MDCF-10--- 3
+MVAPH10--- 2
 MSC--10--- 5
+MDCF-10--- 3
 MFMP-10--- 4
 -------------------------
 1769
 
-MMAP-11--- 4
-MCLE-10--- 5
 MSPLG10--L 2
-MSPLG10--L 6
-MPREC11--- 0
 MEPSS11--- 3
+MCLE-10--- 5
+MMAP-11--- 4
 MVAPH11--- 1
+MPREC11--- 0
+MSPLG10--L 6
 -------------------------
 1770
 
-MFMP-10H-- 7
 MSPLG10--L 2
-MSS--10--- 3
-MSPLG10--L 6
-MPREC11--- 0
 MSC--10--- 5
+MPREC11--- 0
+MFMP-10H-- 7
+MSPLG10--L 6
 -------------------------
 1771
 
-MACLV11--- 2
-MMACS11--- 4
-MPH--11--- 5
-MEFWR10--- 7
 MCMPS11--- 0
 MEPSS11--- 3
+MPH--11--- 5
+MACLV11--- 2
+MEFWR10--- 7
+MMACS11--- 4
 MPREC11--- 6
 -------------------------
 1772
 
 MADEM10--- 2
 MSC--09--- 4
-MFR--09--- 3
 MPHE-09G-- 0
+MFR--09--- 3
 MEN--09--- 7
 -------------------------
 1773
 
-MEN--09--- 7
-XLDCE09NM- 1
-XLDCB09LS- 0
 MPHE-09--- 2
 MSC--09--- 3
+XLDCB09LS- 0
+MEN--09--- 7
+XLDCE09NM- 1
 -------------------------
 1774
 
-MCTWR11--- 6
 MODED11--- 5
 MACLV11G-- 1
 MPGEO12--- 7
-MCLE-10--- 3
 MPREC11--- 4
 MAC--11--- 0
+MCLE-10--- 3
+MCTWR11--- 6
 -------------------------
 1775
 
-MSJ--12--- 3
-MCTWR11--- 7
 YPSYC1AX-- 6
 MPH--11--- 2
+MSJ--12--- 3
 MPREC11--- 4
 MAC--11--- 0
+MCTWR11--- 7
 MCH--11--- 5
 -------------------------
 1776
 
-MPHED10--L 5
-YED--0AX-L 3
-YED--0AX-L 7
-MPHED10--L 1
 MWPM-10--- 4
+MPHED10--L 1
+MTDRF10--- 0
+MEFWR10--- 7
 MFOOD10--- 6
+MPHED10--L 5
 -------------------------
 1777
 
-MEVSC11--- 7
-MSPLG11--- 5
 YLAW-2CX-- 0
-MPREC11--- 4
-YMIS-2DD-- 3
 MACLV12--- 6
+YMIS-2DD-- 3
 MVAPH11--- 1
+MPREC11--- 4
+MSPLG11--- 5
+MEVSC11--- 7
 -------------------------
 1778
 
 YPSYC1AX-- 6
 MENFP12--- 5
-MFOM-11--- 4
 MATPH12D-- 0
+MFOM-11--- 4
+MTAUT12--- 1
 -------------------------
 1779
 
+MDMD-12D-- 6
 MDRM-12--- 3
 MCALC12--- 5
-MDMD-12D-- 6
+MENT-12--- 4
 MPH--11--- 7
 MTROB12--- 2
 -------------------------
 1780
 
-MDNCM11--L 0
-MDNC-11--L 6
-MEVSC11--- 7
-MDNCM11--L 4
 MDNTP11--- 3
-MDNC-11--L 2
+MDNCM11--L 4
+MDNCM11--L 0
 MBIT-11 5
+MEVSC11--- 7
 -------------------------
 1781
 
-MMAP-11--- 4
 YPSYC1AX-- 6
+MMAP-11--- 4
 MACLV11G-- 1
 MPGEO12--- 7
 -------------------------
 1782
 
 XBA--09J-L 6
+MSS--09C-- 0
 MFR--09--- 3
 MMA--09C-- 7
-XBA--09C-L 0
-XBA--09C-L 4
-XBA--09J-L 2
 -------------------------
 1783
 
-MMAP-11--- 4
 MODED11--- 5
-MCMCC11--L 2
 MCMCC11--L 6
+MMAP-11--- 4
+MVAPH11--- 1
 MAC--11--- 0
 -------------------------
 1784
 
-MTDRF10--- 0
-MTPOW10--- 1
-MSS--10--- 6
-MPHED10B-- 7
-MWWK-10--- 3
 MSC--10--- 5
+MTDRF10--- 0
+MEFWR10--- 7
+MTPOW10--- 1
+MWWK-10--- 3
 MFMP-10--- 4
 -------------------------
 1785
 
-MMAP-11--- 4
-MENFP12--- 5
 MFOOD12--- 1
-MATPH12D-- 0
+MATPH12--- 7
+MENFP12--- 5
+MMAP-11--- 4
 MACLV12--- 6
+MATPH12D-- 0
 -------------------------
 1786
 
-MCTWR11--- 6
-MACLV11--- 2
-MEVSC11--- 7
-MFOOD11--- 5
 MTAUT11--- 3
+MFOOD11--- 5
+MACLV11--- 2
 MCMCL12--- 4
 MPREC11--- 0
+MEVSC11--- 7
+MCTWR11--- 6
 -------------------------
 1787
 
-MCALC12--- 7
+MLTST12--- 3
 AELC-12--- 5
 MINST12--- 6
-MLTST12--- 3
+MCALC12--- 7
 -------------------------
 1788
 
-YLRA-1AX-L 6
-MFOOD11--- 5
-MPREC11--- 4
-YLRA-1AX-L 2
+MCMPS11--- 6
 MEPSS11--- 3
+MFOOD11--- 5
+MACLV11--- 2
+MPREC11--- 4
 MAC--11--- 0
+MPH--11--- 7
 -------------------------
 1789
 
-MLFSC11--- 4
-MPH--11--- 2
-MWEX-2A--L 3
-MMUOR11S-L 1
 MWEX-2A--L 7
-MLST-12--- 6
+MPH--11--- 2
+MLFSC11--- 4
 MAC--11--- 0
-MMUOR11S-L 5
+MLST-12--- 6
+MCH--11--- 5
 -------------------------
 1790
 
-XBA--09G-- 0
-MCALC12--- 5
 MPH--12--- 3
 MTDRF12--- 2
+MCALC12--- 5
 MCH--12--- 4
+XBA--09G-- 0
 -------------------------
 1791
 
-MPHED10--- 0
-MSS--10--- 6
-MMA--09--- 2
-MWWK-10--- 3
 MSP--10--- 7
+MPHED10--- 0
 MSC--10--- 5
+MMA--09--- 2
+MTEAR10--- 1
+MWWK-10--- 3
 MFMP-10--- 4
 -------------------------
 1792
 
 MADEM10--- 2
-MSC--09--- 4
 MSP--09--- 3
+MPHE-09B-- 6
+MSC--09--- 4
 MSS--09--- 0
 MEN--09--- 7
-MPHE-09B-- 6
 XLDCE09NM- 1
 -------------------------
 1793
 
-MCMPS10--- 2
-MTEAR10--- 1
-MPHED10B-- 7
-MWWK-10--- 3
-MSC--10--- 5
 MWPM-10--- 4
+MSC--10--- 5
+MTDRF10--- 0
 MFOOD10--- 6
+MTEAR10--- 1
+MCMPS10--- 2
+MWWK-10--- 3
 -------------------------
 1794
 
-MDNCM11--L 0
-MDNC-11--L 6
+MCMPS11--- 6
+MDNTP11--- 3
 MDNCM11--L 4
 MFOOD11--- 5
-MDNTP11--- 3
-MDNC-11--L 2
+MDNCM11--L 0
 -------------------------
 1795
 
-APHM-12--- 3
 ACSC-2A--- 6
-MPREC12H-- 7
-ASTA-12--- 1
-YCPA-2AX-L 5
 MCH--12--- 4
-YCPA-2AX-L 1
+MPREC12H-- 7
+APHM-12--- 3
+ASTA-12--- 1
 -------------------------
 1796
 
@@ -7824,206 +7348,184 @@ MVAST12--- 5
 -------------------------
 1797
 
-MTROB11--L 5
-MPH--11--- 2
 MCMPS11--- 0
+MPH--11--- 2
 MPREC11--- 4
 MWWK-11--- 3
-MTROB11--L 1
+MTROB11--- 1
 -------------------------
 1798
 
-XLDCB09S-L 5
-XLDCB09S-L 1
-MMA--09C-- 7
-XC---09--L 4
-MDNC-09F-- 1
-MFR--11--- 6
-XC---09--L 0
 MPHE-09--- 2
+MMA--09C-- 7
+MAE--09--- 3
+MFR--11--- 6
 -------------------------
 1799
 
-MFMP-10H-- 7
-MTEAR10--- 1
-MMACS11--- 4
-MSS--10--- 3
 MDRM-10--- 2
 MSC--10--- 5
+MTDRF10--- 0
+MFMP-10H-- 7
+MMACS11--- 4
+MTEAR10--- 1
 -------------------------
 1800
 
-YLRA-1AX-L 6
-MLFSC11--- 4
+MINST12C-- 2
 YLAW-2CX-- 5
-MPH--11--- 7
 MLTST11C-- 0
-YLRA-1AX-L 2
+MLFSC11--- 4
+MPH--11--- 7
 -------------------------
 1801
 
-MMAP-11--- 4
-MSP--11--- 5
 MCMPS11--- 0
-MCLE-10--- 3
 MINST12--- 6
 MACC-12--- 7
+MMAP-11--- 4
+MCLE-10--- 3
+MSP--11--- 5
 -------------------------
 1802
 
-MPHE-09--L 7
+MSS--09C-- 0
 MADER09--- 2
-XBA--09C-L 0
-XBA--09C-L 4
+MPHE-09--L 7
 MPHE-09--L 3
 -------------------------
 1803
 
 MDRM-12--- 3
+MODED12--- 4
 MSPLG11--- 5
 MPH--12--- 7
-MODED12--- 4
 -------------------------
 1804
 
-MENFP12--Y 3
-YCPA-2AXE- 7
 MTDRF12--- 2
+YCPA-2AXE- 7
 MINST12--- 6
+MENFP12--Y 3
 MVAST12--- 5
 -------------------------
 1805
 
-MSC--09--- 4
-MFR--09--- 3
-MPHE-09Y-- 2
 MPHE-09G-- 0
+MPHE-09Y-- 2
+MFR--09--- 3
+MSC--09--- 4
 MEN--09--- 7
 -------------------------
 1806
 
-MWH--12--- 5
-YCPA-1AXE- 1
-YPSYC1AX-- 6
-XBA--09G-- 0
-MPH--11--- 2
-MPREC11H-- 7
 MMEDD11--- 4
+YPSYC1AX-- 6
+MPREC11H-- 7
+MENFP12--- 5
+MPH--11--- 2
+XBA--09G-- 0
+YCPA-1AXE- 1
 -------------------------
 1807
 
+MINST12C-- 2
 MPH--11--- 6
-YCPA-1AX-L 7
-YCPA-1AX-L 3
+MCLE-10--- 4
+MLTST11C-- 0
 MPREC11H-- 5
 ASTA-12--- 1
-MLTST11C-- 0
-MCLE-10--- 4
-MINST12C-- 2
 -------------------------
 1808
 
-MPH--11--- 6
-YCPA-1AX-L 7
-MMACS12--- 5
-YCPA-1AX-L 3
-ASTA-12--- 1
-MLTST11C-- 0
 MINST12C-- 2
+MPH--11--- 6
+MLTST11C-- 0
+MLST-12--- 3
+MPREC11H-- 7
+ASTA-12--- 1
+MMACS12--- 5
 -------------------------
 1809
 
 XBA--09J-L 6
-MPHE-09--L 7
+MSS--09C-- 0
 XLDCB09M-- 1
-XBA--09C-L 0
-XBA--09C-L 4
-XBA--09J-L 2
+MPHE-09--L 7
 MPHE-09--L 3
 -------------------------
 1810
 
 MADEM10--- 2
-MSS--09--- 0
-MMA--09H-- 3
-MEN--09--- 7
-MPHE-09B-- 6
-MSP--09--- 1
 XLEAD09--- 4
+MPHE-09B-- 6
+MSS--09--- 0
+MEN--09--- 7
+MSP--09--- 1
+MMA--09H-- 3
 -------------------------
 1811
 
-YLRA-1AX-L 6
-MMACS11--- 4
-MGRPR11--L 3
-MGRPR11--L 7
-MPREC11H-- 5
-ASTA-12--- 1
+MINST12C-- 2
 MLTST11C-- 0
-YLRA-1AX-L 2
+MMACS11--- 4
+MPREC11H-- 5
+MPH--11--- 7
+MATPH12--- 6
+ASTA-12--- 1
 -------------------------
 1812
 
-MMUCB10--L 4
-MTEAR10--- 1
-MMUCB10--L 0
-MEFWR10--- 7
-MSS--10--- 3
 MSC--10--- 5
+MEFWR10--- 7
 MFOOD10--- 6
+MTEAR10--- 1
+MWBDV10IT- 2
 -------------------------
 1813
 
-MSJ--12--- 3
-MEVSC11--- 7
-MPREC11H-- 5
-MCMPS11--- 6
 YLAW-2CX-- 0
+MCMPS11--- 6
+MSJ--12--- 3
 MCMCL12--- 4
-MFOOD11--- 2
+MPREC11H-- 5
+MEVSC11--- 7
 -------------------------
 1814
 
-MWBDV10IT- 2
-MMAP-11--- 4
-MSS--10--- 3
-MCMPS10--- 7
 MSC--10--- 5
+MMAP-11--- 4
+MCMPS10--- 7
 MFOOD10--- 6
+MWBDV10IT- 2
 -------------------------
 1815
 
+MLTST12--- 3
 AELC-12--- 5
 ACSC-2A--- 6
-MIMCB12--L 3
-YED--2FX-L 0
-MIMCB12--L 7
-YED--2FX-L 4
-MLTST12--- 3
 -------------------------
 1816
 
 XBA--09J-L 6
-XBA--09C-L 0
-XBA--09C-L 4
-XBA--09J-L 2
-MMA--09H-- 3
+MADIT09--- 0
 MEN--09--- 7
 MSP--09--- 1
+MMA--09H-- 3
 -------------------------
 1817
 
-MCMPR11W-- 4
-MPH--11--- 2
 MCMPS11--- 0
 MINST12--- 6
+MPH--11--- 2
+MCMPR11W-- 4
 MCH--11--- 5
 -------------------------
 1818
 
-MSC--09--- 4
-MFR--09--- 3
 MMA--09--- 2
+MFR--09--- 3
+MSC--09--- 4
 MSS--09--- 0
 MDNC-09H-- 1
 MEN--09--- 7
@@ -8032,450 +7534,403 @@ MEN--09--- 7
 
 XBA--09J-L 6
 MPHE-09--L 7
-XBA--09C-L 0
-XBA--09C-L 4
-XBA--09J-L 2
-MSP--09--- 1
+MADIT09--- 0
 MPHE-09--L 3
+MSP--09--- 1
 -------------------------
 1820
 
-MPH--11--- 2
-MGRPR12--L 1
-MPREC12H-- 7
 ACAL-12--- 6
-MIT--11--- 1
-MGRPR12--L 5
-YED--2FX-L 0
 MENST12C-- 3
-YED--2FX-L 4
+MPH--11--- 2
+MPREC12H-- 7
+MIT--11--- 1
 -------------------------
 1821
 
 MMACS11--- 5
 MSS--10C-- 3
 MSC--10C-- 0
-MFMP-10C-- 1
-MPHED10B-- 7
-MCMPS10C-- 4
 YESFL0AX-- 2
+MCMPS10C-- 4
+MFMP-10C-- 1
 -------------------------
 1822
 
-MVAPH10--- 2
-MSS--10--- 3
-MPHED10B-- 7
-MFMP-10--- 4
 MSC--10--- 6
+MADEM10--- 3
+MVAPH10--- 2
+MFMP-10--- 4
 -------------------------
 1823
 
-MSC--09--- 4
-XBA--09B-L 7
 MADER09--- 2
-XBA--09B-L 3
 MADIT09--- 0
+MSC--09--- 4
+MEN--09--- 7
+MMA--09H-- 3
 -------------------------
 1824
 
-MCTWR11--- 7
-MCLE-10--- 5
-MWPM-11--- 4
 YLAW-2CX-- 0
 MINST12--- 6
-MFOOD11--- 2
+MCLE-10--- 5
+MWPM-11--- 4
+MCTWR11--- 7
 MWWK-11--- 3
 -------------------------
 1825
 
 MSPLG10--L 2
-MSS--10--- 3
-MSPLG10--L 6
-MPHED10B-- 7
+MSC--10--- 7
 MVAST10--- 0
+MSPLG10--L 6
 MFMP-10--- 4
 -------------------------
 1826
 
-MPH--11--- 6
-MMACS12--- 5
-ASTA-12--- 1
-MLTST11C-- 0
-MCLE-10--- 3
-MPREC11H-- 7
 MINST12C-- 2
+MPH--11--- 6
+MLTST11C-- 0
+MPREC11H-- 7
+MCLE-10--- 3
+ASTA-12--- 1
+MMACS12--- 5
 -------------------------
 1827
 
-MPH--11--- 5
-MGMT-12L-- 1
-MCMCC11--L 2
-MCMCC11--L 6
 MCMPS11--- 0
-MTROB12--- 2
-MCLE-10--- 4
 MEPSS11--- 3
+MPH--11--- 5
+MCLE-10--- 4
+MCMCC11--L 6
+MGMT-12L-- 1
 -------------------------
 1828
 
-XBA--09G-- 0
+ACAL-12--- 6
 MWWK-12--- 5
 MENT-12--- 4
-ACAL-12--- 6
+XBA--09G-- 0
 -------------------------
 1829
 
-YLRA-1AX-L 6
-MFOOD11--- 5
-MDCF-11--- 3
 YLAW-2CX-- 0
+MCMPS11--- 6
+MFOOD11--- 5
 MPREC11--- 4
-YLRA-1AX-L 2
+MDCF-11--- 3
 -------------------------
 1830
 
-MCTWR11--- 7
-MPH--11--- 2
-MPREC11H-- 5
-ASTA-12--- 1
-MCLE-10--- 3
-MINST12--- 6
 MCH--11--- 0
+MINST12--- 6
+MPH--11--- 2
+MCLE-10--- 3
+MPREC11H-- 5
+MCTWR11--- 7
+ASTA-12--- 1
 -------------------------
 1831
 
-MGRPR11--L 3
-MGRPR11--L 7
+MINST12C-- 2
+MPH--11--- 6
+MCLE-10--- 4
+MATPH12--- 7
+MLTST11C-- 0
 MPREC11H-- 5
 ASTA-12--- 1
-YED--1EX-L 2
-MLTST11C-- 0
-MCLE-10--- 4
-YED--1EX-L 6
 -------------------------
 1832
 
 MADEM10--- 2
-MMUCB10--L 4
-MPHED10--L 5
-MMUCB10--L 0
-YCPA-0AXE- 0
+MIDS-0C--- 0
 MSS--10C-- 3
 MPHED10--L 1
+MPHED10--L 5
 -------------------------
 1833
 
 MMACS11--- 5
-MPHED10--- 0
 MSS--10C-- 3
-MCMPS10C-- 4
-MSC--10C-- 1
+MPHED10--- 0
 MFR--12--- 6
+MSC--10C-- 1
+MCMPS10C-- 4
 -------------------------
 1834
 
-MWBDV10IT- 2
 MMACS11--- 5
 MSC--10C-- 0
-MFMP-10C-- 1
-YLRA-0AX-L 3
 MCMPS10C-- 4
-YLRA-0AX-L 7
+MFMP-10C-- 1
+MWBDV10IT- 2
 -------------------------
 1835
 
-MWH--12--- 5
-YCPA-1AXE- 1
-MLFSC11--- 4
-MINST12--- 6
-MPREC11H-- 7
 MCH--11--- 0
+MINST12--- 6
+MFOOD11--- 5
+MPREC11H-- 7
 MVAST11--- 2
+MLFSC11--- 4
+YCPA-1AXE- 1
 -------------------------
 1836
 
-MENFP12--Y 3
 MWWK-12--- 5
+MENFP12--Y 3
 YESFL1CX-- 7
 -------------------------
 1837
 
 MIDS-0C--- 0
-MCLE-10--- 5
 MMEDD10--- 6
-YLRA-0AX-L 3
-MCMPS10C-- 4
+MCLE-10--- 5
 MSC--10C-- 1
-YLRA-0AX-L 7
+MCMPS10C-- 4
 -------------------------
 1838
 
-XLDCB09S-L 5
-XLDCB09S-L 1
-XBA--09C-L 0
-XBA--09C-L 4
-MMA--09H-- 3
 MFR--12--- 6
+MSS--09--- 0
 MEN--09--- 2
+MMA--09H-- 3
 -------------------------
 1839
 
-MPHED10B-- 7
+MFR--12--- 6
+MSC--10C-- 1
+MCMPS10C-- 4
 MVAST10--- 0
 MWWK-10--- 3
-MCMPS10C-- 4
-MSC--10C-- 1
-MFR--12--- 6
 -------------------------
 1840
 
-ACSC-2A--- 6
-MPREC11H-- 5
-MLTST11C-- 0
-MATPH12--- 7
 MINST12C-- 2
+ACSC-2A--- 6
+MATPH12--- 7
+MLTST11C-- 0
+MPREC11H-- 5
 -------------------------
 1841
 
 XBA--09J-L 6
 MPHE-09--L 7
-XBA--09C-L 0
-XBA--09C-L 4
-XBA--09J-L 2
+MADIT09--- 0
 MPHE-09--L 3
 -------------------------
 1842
 
-MLFSC11--- 4
-MODED11--- 5
 YLAW-2CX-- 0
-MATPH12--- 6
+MODED11--- 5
 MEPSS11--- 3
+MSP--10--- 7
+MLFSC11--- 4
+MATPH12--- 6
 -------------------------
 1843
 
-AELC-12--- 5
-MINST12--- 6
-YED--2FX-L 0
-YED--2FX-L 4
 MLTST12--- 3
+YLAW-2CX-- 0
+AELC-12--- 5
+MACLV12G-- 4
+MINST12--- 6
 -------------------------
 1844
 
-MWBDV10IT- 2
 MTDRF10--- 0
+MEFWR10--- 7
 MTEAR10--- 1
-MSS--10--- 3
-MPHED10B-- 7
+MWBDV10IT- 2
 MFMP-10--- 4
 -------------------------
 1845
 
 MADEM10--- 2
-MMUJB10--L 0
-MPHED10--L 5
+YCPA-0AXE- 0
 MSS--10C-- 3
 MPHED10--L 1
-MMUJB10--L 4
+MPHED10--L 5
 -------------------------
 1846
 
 ACSC-2A--- 6
-YLRA-2AX-L 7
-YLRA-2AX-L 3
+MTDRF12--- 2
+MPREC12H-- 7
 MVAST12--- 5
 -------------------------
 1847
 
-MAE--09--- 3
-XC---09--L 4
-XC---09--L 0
+MADIT09--- 0
 MEN--09E-- 2
+MAE--09--- 3
 -------------------------
 1848
 
-YCPA-0AX-L 0
-YCPA-0AX-L 4
-YED--0BX-L 1
 MSP--10--- 7
-YED--0BX-L 5
 MTDRF10--- 3
+MMACS11--- 4
 -------------------------
 1849
 
+MADEM10--- 3
 MVAPH10--- 2
 MFMP-10H-- 7
-MSS--10--- 6
-MADEM10--- 3
 -------------------------
 1850
 
-MENFP12--Y 3
 MPREC12H-- 5
+ACAL-12--- 6
 MGMT-12L-- 1
 MPH--11--- 2
-ACAL-12--- 6
+MENFP12--Y 3
 YESFL1CX-- 7
 -------------------------
 1851
 
-APHM-12--- 3
+YLAW-2CX-- 0
 MPREC12H-- 7
-YED--2DX-L 2
-YCPA-2AX-L 5
-YED--2FX-L 0
-YCPA-2AX-L 1
-YED--2FX-L 4
-YED--2DX-L 6
+APHM-12--- 3
+MATPH12--- 6
 -------------------------
 1852
 
-MSC--09--- 4
-MAE--09--- 3
 MADW-09--- 1
+MSC--09--- 4
 MSS--09--- 0
 MEN--09E-- 2
+MAE--09--- 3
 -------------------------
 1853
 
-MSC--09--- 4
-MMA--09H-- 3
-MPHE-09B-- 6
-MADIT09--- 0
-MEN--09--- 2
 MADGE09D-- 7
+MADIT09--- 0
+MPHE-09B-- 6
+MSC--09--- 4
+MEN--09--- 2
+MMA--09H-- 3
 -------------------------
 1854
 
+MSC--09C-- 2
+MADIT09--- 0
 MFR--09--- 3
 MMA--09C-- 7
-XBA--09C-L 0
-XBA--09C-L 4
-MSC--09C-- 2
 -------------------------
 1855
 
 MFMP-10H-- 7
-MTEAR10--- 1
-MSS--10--- 3
 MAC--11--- 0
+MTEAR10--- 1
 -------------------------
 1856
 
 MADEM10--- 3
+MADIT09--- 0
 MPHE-09B-- 6
 MSC--09--- 4
-MADIT09--- 0
 MEN--09E-- 2
 -------------------------
 1857
 
-MAE--09--- 3
+MADIT09--- 0
 MPHE-09B-- 6
 MSC--09--- 4
-MADIT09--- 0
 MEN--09E-- 2
+MAE--09--- 3
 -------------------------
 1858
 
 MSPLG10--L 2
-MFMP-10--- 7
 MPHED10G-- 1
-YPR--0BX-- 5
-MSS--10--- 3
+MTDRF10--- 3
 MSPLG10--L 6
+MFMP-10--- 7
+YPR--0BX-- 5
 -------------------------
 1859
 
-MDNTP10--- 5
-MFMP-10H-- 7
-MPHED10G-- 1
-MSS--10--- 3
 MDRM-10--- 2
+MPHED10G-- 1
+MTDRF10--- 3
+MFMP-10H-- 7
+MDNTP10--- 5
 -------------------------
 1860
 
-MFMP-10H-- 7
 MSPLG10--L 2
 MADEM10--- 3
+MFMP-10H-- 7
+MTEAR10--- 1
 MSPLG10--L 6
 -------------------------
 1861
 
-MCMPS10--- 2
-MMAP-11--- 4
 MMACS11--- 5
-MSS--10--- 3
-MPHED10B-- 7
+MMAP-11--- 4
 MVAST10--- 0
+MCMPS10--- 2
+MFMP-10--- 7
 -------------------------
 1862
 
 MPH--12--- 3
-ASTA-12--- 1
-ACAL-12--- 6
-YCPA-2AX-L 5
-YCPA-2AX-L 1
-MATPH12--- 7
 MCH--11--- 0
+ACAL-12--- 6
+MATPH12--- 7
+MENFP12--- 5
+ASTA-12--- 1
 -------------------------
 1863
 
-MSJ--12--- 3
 MCALC12--- 5
-MPH--11--- 7
 MACLV12--- 6
+MSJ--12--- 3
+MPH--11--- 7
 -------------------------
 1864
 
 MPH--12--- 3
-ASTA-12--- 1
-YCPA-2AX-L 5
 MTDRF12--- 2
-MCH--12--- 4
-YCPA-2AX-L 1
 MTAUT12--- 6
+MENFP12--- 5
+MCH--12--- 4
+ASTA-12--- 1
 -------------------------
 1865
 
 MADEM10--- 2
-MMUCB10--L 4
-MPHED10--L 5
-MMUCB10--L 0
-YCPA-0AXE- 0
+MIDS-0C--- 0
 MSS--10C-- 3
 MPHED10--L 1
+MPHED10--L 5
 -------------------------
 1866
 
-MCTWR11--- 7
-MLST-12--- 3
-MPH--11--- 5
 YLAW-2CX-- 0
-MPREC11--- 6
 MMEDD11--- 4
+MPH--11--- 5
+MLST-12--- 3
+MCTWR11--- 7
+MPREC11--- 6
 -------------------------
 1867
 
-MVAPH10--- 2
-MSS--10--- 3
 MMEDD10--- 6
-MPHED10B-- 7
+MVAPH10--- 2
+MFMP-10--- 7
 -------------------------
 1868
 
-MSJ--12--- 3
 MMAP-11--- 4
+MSJ--12--- 3
 MMEDD12--- 7
 MVAST12--- 5
 -------------------------
 1869
 
-MDNCM10--L 2
-MDNC-10--L 0
 MPHED10G-- 1
-MDNC-10--L 4
 MDCF-10--- 3
 MFR--10--- 7
-MDNCM10--L 6
 -------------------------

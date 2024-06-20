@@ -4,20 +4,31 @@ public class Section {
 	private String name; // course name
 	private int enrolled; // number of students enrolled
 	private int maxCap; // max capacity of course
+	private int block;
 	
 	public Section() {
 		name = "Default";
 		enrolled = -1;
 		maxCap = -1;
+		block = -1;
 	}
 	
-	public Section(String n, int max) {
+	public Section(String n, int max, int block) {
 		name = n;
 		enrolled = 0;
 		maxCap = max;
+		this.block = block;
 	}
 	
 	
+	public int getBlock() {
+		return block;
+	}
+
+	public void setBlock(int block) {
+		this.block = block;
+	}
+
 	public void addStudent() {
 		enrolled++;
 	}

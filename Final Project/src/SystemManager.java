@@ -10,13 +10,16 @@ public class SystemManager {
 	private ArrayList<Courses> courses;
 	private Timetable timetable;
 
-	public SystemManager(boolean preMadeTable, boolean inclAlts) throws IOException {
+	public SystemManager(boolean preMadeTable, boolean inclAlts, boolean changeTable) throws IOException {
 		students = initStudents();
 		courses = initCourses();
-		timetable = createTable(preMadeTable);
-		// initializeStudentTables(inclAlts);
+		timetable = createTable(preMadeTable, changeTable);
 
-		//initializeStudentTablesIterative(inclAlts);
+		initializeStudentTables(inclAlts);
+
+		// longer time but gives one of the best results
+		// in a linear fashion
+		// initializeStudentTablesIterative(inclAlts);
 
 		// removeInvalidSections(inclAlts);
 		// fillGapsWithAlts();
@@ -24,19 +27,24 @@ public class SystemManager {
 
 	// Constructs a SystemManager without using a premade table by default
 	public SystemManager() throws IOException {
-		this(false, false);
+		this(false, false, false);
+	}
+
+	public void changeTimetable() {
+
 	}
 
 	public Timetable getTimetable() {
 		return this.timetable;
 	}
 
-	private Timetable createTable(boolean preMade) throws IOException {
+	private Timetable createTable(boolean preMade, boolean changeTable) throws IOException {
 		Timetable table = new Timetable(courses, students);
 
 		if (preMade) {
-			table.initializePreMade(); // initializes the pre made table. switch back to tables.initialize() after the
-										// timetable class has been modified
+			table.initializePreMade(changeTable); // initializes the pre made table. switch back to tables.initialize()
+													// after the
+			// timetable class has been modified
 		} else {
 			table.initialize();
 			// System.out.println(table);
@@ -134,15 +142,13 @@ public class SystemManager {
 			for (int i = 0; i < 8; i++) {
 				for (int k = 0; k < size; k++) {
 					students.get((j + k) % students.size()).createTableForBlock(timetable, courses, i, inclAlts);
-					System.out.println("current student: " + k);
 				} // for k
-				
+
 			} // for i
 			if (currentPercentage < percentStudentsSatisfied(8, false)) {
 				currentPercentage = percentStudentsSatisfied(8, false);
 				bestList = (ArrayList<Student>) students.clone();
 			} // if
-			System.out.println("additive: " + j);
 			students = initStudents();
 		} // for j
 
@@ -286,6 +292,44 @@ public class SystemManager {
 	}
 
 	// Prints the master timetable in tabular form
+	public String getReadableTable() {
+
+		String output = "";
+
+		ArrayList<Section>[] table = timetable.getTimetable();
+		boolean hasCourses = true;
+		boolean[] hasBlock = new boolean[8];
+
+		// Print courses
+		int i = 0; // i iterates through courses
+		String[] printBlock = new String[8]; // What to print for each block in each column
+		while (hasCourses) {
+
+			// j iterates through blocks
+			hasCourses = false; // Stops the loop if no more courses are found
+			for (int j = 0; j < 8; j++) {
+
+				// If there is still a course left in this block's ArrayList
+				if (table[j].size() > i) {
+					hasBlock[j] = true;
+					hasCourses = true;
+					printBlock[j] = table[j].get(i).getName() + " " + table[j].get(i).getEnrolled();
+				} else {
+					printBlock[j] = "* *";
+				} // else
+			} // for
+
+			output += printBlock[0] + " " + printBlock[1] + " " + printBlock[2] + " " + printBlock[3] + " "
+					+ printBlock[4] + " " + printBlock[5] + " " + printBlock[6] + " " + printBlock[7] + "\n";
+
+			i++;
+		} // while
+
+		return output;
+
+	} // getReadableTable
+
+	// Prints the master timetable in tabular form
 	public String getFormattedTable() {
 
 		ArrayList<Section>[] table = timetable.getTimetable();
@@ -419,6 +463,74 @@ public class SystemManager {
 //		+ n + "/8 or more " + (inclAlts ? "including alternates " : "") + ": " + satisfied);
 		return (double) satisfied / studentNum * 100;
 	} // percentStudentsSatisfied
+
+	// Returns the percent of students with between n and max course requests
+	// fulfilled
+	// n = minimum number of requested courses a student must get to be considered
+	// satisfied.
+	// Precondition: 0 <= n <= 8
+	public double percentStudentsSatisfied(int n, int max, boolean inclAlts, boolean print) {
+		int studentNum = 0; // number of students
+		int satisfied = 0; // number of students satisfied
+
+		for (Student i : students) {
+
+			// Skip students who did not request 8 non alternate courses for this dataset
+			int requests = 0;
+			// HashMap for each loop copied from StackOverflow
+			// Loops over all courses this student requested
+			for (Map.Entry<String, Boolean> entry : i.getCourses().entrySet()) {
+
+				// If this course is not an alternate OR if we should include alternates
+				if (inclAlts || !entry.getValue()) {
+					requests++;
+				} // if
+
+			} // for
+			if (requests < 8) { // TEMPORARY change. Used to be != 8 but many people have more than 8 courses
+				continue;
+			} // if
+
+			studentNum++;
+			int fills = 0; // number of requested courses this student got
+
+			// HashMap for each loop copied from StackOverflow
+			// Loops over all courses this student requested
+			for (Map.Entry<String, Boolean> entry : i.getCourses().entrySet()) {
+
+				// If this course is not an alternate and the student got it OR if we include
+				// alternates
+				if ((inclAlts || !entry.getValue()) && i.inCourse(entry.getKey())) {
+					fills++;
+				} // if
+
+			} // for
+
+			if (fills >= n && fills <= max) {
+				satisfied++;
+			} // if
+		} // for
+
+		if (print) {
+			System.out.println("\nTotal Students: " + students.size() + "\tStudents with 8 or more requests"
+					+ (inclAlts ? " including alternates " : "") + ": " + studentNum + "\tStudents with between " + n
+					+ "/8 and " + max + "/8 " + (inclAlts ? "including alternates " : "") + ": " + satisfied);
+		} // if
+
+		return (double) satisfied / studentNum * 100;
+	} // percentStudentsSatisfied
+
+	// Returns whether the number of courses in each block exceeds 3
+	public boolean validVariance() {
+
+		for (int i = 0; i < 7; i++) {
+			if (Math.abs(timetable.getTimetable()[i].size() - timetable.getTimetable()[i + 1].size()) > 3) {
+				return false;
+			} // if
+		} // for
+
+		return true;
+	}
 
 	public int printStudentTables(int n) { // prints and returns number of students with n courses
 		int count = 0;
