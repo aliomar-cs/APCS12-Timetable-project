@@ -17,7 +17,7 @@ public class TestDriver {
 		String[] lines = in.lines().toArray(String[]::new);
 		prevBest = Double.parseDouble(lines[0]);
 		
-		SystemManager s = new SystemManager(preMadeTable, includeAlternates, changeTable);
+//		SystemManager s = new SystemManager(preMadeTable, includeAlternates, changeTable);
 //		
 //		System.out.println(s.getStudentTables());
 //		System.out.println(s.percentStudentsSatisfied(8, false));
@@ -26,17 +26,17 @@ public class TestDriver {
 //			System.out.print(i + "/8: " + s.percentStudentsSatisfied(i, false) + "%\n");
 //		} // for
 //		
-		System.out.println(s.percentStudentsSatisfied(0, 5, false, true));
-		System.out.println(s.percentStudentsSatisfied(6, 7, false, true));
-		System.out.println();
+//		System.out.println(s.percentStudentsSatisfied(0, 5, false, true));
+//		System.out.println(s.percentStudentsSatisfied(6, 7, false, true));
+//		System.out.println();
 		
-		for (int i = 8; i >= 0; i--) {
-			System.out.print(i + "/8: " + s.percentStudentsSatisfied(i, false) + "%\n");
-		} // for
+//		for (int i = 8; i >= 0; i--) {
+//			System.out.print(i + "/8: " + s.percentStudentsSatisfied(i, false) + "%\n");
+//		} // for
+//		
+//		s.printTable();
 		
-		s.printTable();
-		
-		for (int j = 0; j < 00; j++) {
+		for (int j = 0; j < 1000; j++) {
 						
 			SystemManager sm = new SystemManager(preMadeTable, includeAlternates, changeTable);
 			
@@ -62,8 +62,10 @@ public class TestDriver {
 				for (int i = 7; i >= 0; i--) {
 					myWriter.write(i + "/8: " + sm.percentStudentsSatisfied(i, false) + "%\n");
 				} // for
-
+				
 				myWriter.write("\n");
+				myWriter.write("" + sm.percentStudentsSatisfied(0, 5, false, true) + "\n");
+				myWriter.write("" + sm.percentStudentsSatisfied(0, 5, false, true) + "\n");
 				myWriter.write(sm.getFormattedTable() + "\n");
 				myWriter.write(sm.getWaste() + "\n");
 				myWriter.write(sm.removeInvalidSections(includeAlternates));
