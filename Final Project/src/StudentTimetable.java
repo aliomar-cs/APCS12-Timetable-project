@@ -17,6 +17,11 @@ public class StudentTimetable {
 	// inclAlts - whether or not to include alternates in the search
 	public void createStudentTableForBlock(Timetable timetable, ArrayList<Courses> courses, int block, boolean inclAlts) {
 		
+		// If this student already has a course in this block
+		if (studentTable.containsValue(block)) {
+			return;
+		} // if
+		
 		ArrayList<Section> blockTable = timetable.getTimetable()[block];
 		Section best = null;
 		int bestPop = Integer.MAX_VALUE;
@@ -38,6 +43,28 @@ public class StudentTimetable {
 		if (best != null) {
 			best.addStudent();
 			studentTable.put(best, block);
+			
+			// If this is a linear course
+			/*
+			if (best.getName().contains("-L")) {
+				if (block > 3) {
+					block -= 4;
+				} else {
+					block += 4;
+				} // else
+				
+				blockTable = timetable.getTimetable()[block];
+				for (Section i : blockTable) {
+					
+					if (i.getName().equals(best.getName()) && i.hasSpace()) {
+						best.addStudent();
+						studentTable.put(best, block);
+						break;
+					} // if
+					
+				} // for
+			} // if
+			*/
 		} // if
 	} // createStudentTable
 	

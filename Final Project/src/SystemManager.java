@@ -6,6 +6,7 @@ import java.util.*;
 public class SystemManager {
 
 	private static final int LAST_ID = 1869;
+	private static final String[] BLOCK_NAMES = {"S1 A", "S1 B", "S1 C", "S1 D", "S2 A", "S2 B", "S2 C", "S2 D"};
 	private ArrayList<Student> students;
 	private ArrayList<Courses> courses;
 	private Timetable timetable;
@@ -479,7 +480,7 @@ public class SystemManager {
 				} // else
 			} // for
 			
-			System.out.printf("%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s%n"
+			System.out.printf("%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s|%-25.25s " + (i + 1) + "%n"
 					, printBlock[0], printBlock[1], printBlock[2], printBlock[3], printBlock[4], printBlock[5], printBlock[6], printBlock[7]);
 			
 			i++;
@@ -624,21 +625,34 @@ public class SystemManager {
 	} // percentStudentsSatisfied
 	
 	
-	// Returns whether the number of courses in each block exceeds 3
+	// Returns whether the variance in number of courses in each block exceeds 3 (false if it does and true if it doesn't)
 	public boolean validVariance() {
+		int biggest = Integer.MIN_VALUE;
+		int smallest = Integer.MAX_VALUE;
 		
-		for (int i = 0; i < 7; i++) {
-			if (Math.abs(timetable.getTimetable()[i].size() - timetable.getTimetable()[i + 1].size()) > 3) {
-				return false;
-			} // if
+		int bInd = 0;
+		int sInd = 0;
+		
+		for (int i = 0; i < 8; i++) {
+			biggest = Math.max(biggest, timetable.getTimetable()[i].size());
+			smallest = Math.min(smallest, timetable.getTimetable()[i].size());
+			
+			if (biggest == Math.max(biggest, timetable.getTimetable()[i].size())) {
+				bInd = i;
+			}
+			if (smallest == Math.min(smallest, timetable.getTimetable()[i].size())) {
+				sInd = i;
+			}
+			// System.out.println(timetable.getTimetable()[i].size());
 		} // for
 		
-		return true;
+		// System.out.println(biggest + " " + bInd + "|" + smallest + " " + sInd);
+		return !(biggest - smallest > 3);
 	}
 	
 	public void printColumnLengths() {
 		for (int i = 0; i < 8; i++) {
-			System.out.println("Block " + i + " has " + timetable.getTimetable()[i].size() + " courses");
+			System.out.println("Block " + BLOCK_NAMES[i] + " has " + timetable.getTimetable()[i].size() + " courses");
 		} // for
 	}
 	

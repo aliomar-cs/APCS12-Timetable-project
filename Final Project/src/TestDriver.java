@@ -29,7 +29,7 @@ public class TestDriver {
 		sm.printWaste();
 		System.out.println();
 		
-		sm.printOneStudentTable(1537);
+		// sm.printOneStudentTable(1537);
 		
 		// sm.printEights();
 		

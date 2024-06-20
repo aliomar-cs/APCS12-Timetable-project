@@ -86,7 +86,18 @@ public class Timetable {
 			} // for
 			
 			// Add course and set current class to the new course
+			/*
 			timetable[currentBlock].add(new Section(maxOverlapClass.getCourse(), maxOverlapClass.getSize()));
+			
+			// If this is a linear course
+			if (maxOverlapClass.getCourse().contains("-L")) {
+				if (currentBlock > 3) {
+					timetable[currentBlock - 4].add(new Section(maxOverlapClass.getCourse(), maxOverlapClass.getSize()));
+				} else {
+					timetable[currentBlock + 4].add(new Section(maxOverlapClass.getCourse(), maxOverlapClass.getSize()));
+				} // else
+			} // if
+			*/
 			currentClass = maxOverlapClass;
 			
 			// find current class in removable list and remove it if it is out of sections now
